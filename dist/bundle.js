@@ -204,268 +204,268 @@
     {
       id: "decoy_shop_steam",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_shop_steam",
-      title: "\u304A\u5E97\u306E\u524D\u304B\u3089\u767D\u3044\u6E6F\u6C17\u304C\u51FA\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5546\u5E97\u8857\u306E\u8089\u307E\u3093\u5C4B\u3055\u3093\u30FB\u713C\u304D\u9CE5\u5C4B\u3055\u3093\u306E\u8ED2\u5148\u304B\u3089\u767D\u3044\u6E6F\u6C17\u304C\u3075\u308F\u3075\u308F\u51FA\u3066\u3044\u307E\u3059\u3002\u7126\u3052\u305F\u306B\u304A\u3044\u3084\u708E\u306F\u306A\u304F\u3001\u304A\u5BA2\u3055\u3093\u304C\u7B11\u9854\u3067\u8CB7\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u3053\u308C\u306F\u304A\u5E97\u306E\u304A\u3044\u3057\u3044\u6599\u7406\u306E\u6E6F\u6C17\u3060\u304B\u3089\u3001\u706B\u4E8B\u3067\u306F\u306A\u3044\u3088\u3002",
-      wrongCallHint: "\u3061\u3087\u3063\u3068\u5F85\u3063\u3066\uFF01\u3088\u304F\u898B\u308B\u3068\u708E\u3082\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u3082\u306A\u304F\u3001\u304A\u5E97\u3067\u3075\u3064\u3046\u306B\u6599\u7406\u3092\u3057\u3066\u3044\u308B\u6E6F\u6C17\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u7159\u306E\u3088\u3046\u306B\u898B\u3048\u3066\u3082\u3001\u304A\u5E97\u304B\u3089\u51FA\u308B\u767D\u3044\u6E6F\u6C17\u3084\u3044\u3044\u306B\u304A\u3044\u306F\u65E5\u5E38\u306E\u98A8\u666F\u3067\u3059\u3002\u708E\u3084\u9ED2\u7159\u3001\u9A12\u304E\u304C\u306A\u3044\u304B\u843D\u3061\u7740\u3044\u3066\u898B\u6975\u3081\u3088\u3046\uFF01"
+      title: "お店の前から白い湯気が出ている",
+      sceneDesc: "よく見ると、商店街の肉まん屋さん・焼き鳥屋さんの軒先から白い湯気がふわふわ出ています。焦げたにおいや炎はなく、お客さんが笑顔で買っています。",
+      safeFeedback: "よく観察できたね！これはお店のおいしい料理の湯気だから、火事ではないよ。",
+      wrongCallHint: "ちょっと待って！よく見ると炎も焦げくさいにおいもなく、お店でふつうに料理をしている湯気だよ。通報はいらないね！",
+      explanation: "煙のように見えても、お店から出る白い湯気やいいにおいは日常の風景です。炎や黒煙、騒ぎがないか落ち着いて見極めよう！"
     },
     {
       id: "decoy_roadwork",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "safe_roadwork",
-      title: "\u9053\u8DEF\u306B\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u3068\u4F5C\u696D\u54E1\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u30D8\u30EB\u30E1\u30C3\u30C8\u3092\u304B\u3076\u3063\u305F\u4F5C\u696D\u54E1\u3055\u3093\u304C\u300C\u5DE5\u4E8B\u4E2D\u300D\u306E\u770B\u677F\u3068\u8D64\u3044\u30B3\u30FC\u30F3\u3092\u7ACB\u3066\u3066\u3001\u5B89\u5168\u306B\u9053\u8DEF\u3092\u76F4\u3057\u3066\u3044\u307E\u3059\u3002\u8A98\u5C0E\u54E1\u3055\u3093\u3082\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u30D0\u30C3\u30C1\u30EA\u898B\u6975\u3081\u305F\u306D\uFF01\u770B\u677F\u3084\u8A98\u5C0E\u54E1\u3055\u3093\u304C\u3044\u308B\u5B89\u5168\u306A\u9053\u8DEF\u5DE5\u4E8B\u3060\u304B\u3089\u3001\u901A\u5831\u306F\u4E0D\u8981\u3060\u3088\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u4E8B\u6545\u3084\u843D\u3057\u7269\u3067\u306F\u306A\u304F\u3001\u770B\u677F\u3068\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u3067\u5B89\u5168\u306B\u533A\u5207\u3089\u308C\u305F\u3075\u3064\u3046\u306E\u9053\u8DEF\u5DE5\u4E8B\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u3084\u770B\u677F\u3001\u8A98\u5C0E\u54E1\u304C\u3044\u308B\u5DE5\u4E8B\u306F\u5B89\u5168\u306A\u4F5C\u696D\u3067\u3059\u3002\u5DE5\u4E8B\u73FE\u5834\u306B\u306F\u8FD1\u3065\u304D\u3059\u304E\u305A\u3001\u6848\u5185\u306B\u3057\u305F\u304C\u3063\u3066\u901A\u308D\u3046\u3002"
+      title: "道路にカラーコーンと作業員がいる",
+      sceneDesc: "よく見ると、ヘルメットをかぶった作業員さんが「工事中」の看板と赤いコーンを立てて、安全に道路を直しています。誘導員さんもいます。",
+      safeFeedback: "バッチリ見極めたね！看板や誘導員さんがいる安全な道路工事だから、通報は不要だよ。",
+      wrongCallHint: "よく見てみよう！事故や落し物ではなく、看板とカラーコーンで安全に区切られたふつうの道路工事だよ。通報はいらないね！",
+      explanation: "カラーコーンや看板、誘導員がいる工事は安全な作業です。工事現場には近づきすぎず、案内にしたがって通ろう。"
     },
     {
       id: "decoy_bbq",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "safe_bbq_smoke",
-      title: "\u6CB3\u5DDD\u6577\u304B\u3089\u767D\u3044\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u6CB3\u5DDD\u6577\u306E\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u5E83\u5834\u3067\u5BB6\u65CF\u304C\u30B3\u30F3\u30ED\u3092\u4F7F\u3063\u3066\u6599\u7406\u3057\u3066\u3044\u307E\u3059\u3002\u305D\u3070\u306B\u6C34\u306E\u5165\u3063\u305F\u30D0\u30B1\u30C4\u3082\u3042\u308A\u3001\u5927\u4EBA\u306E\u4EBA\u304C\u3057\u3063\u304B\u308A\u898B\u5B88\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3059\u3070\u3089\u3057\u3044\u89B3\u5BDF\u529B\uFF01\u6C34\u30D0\u30B1\u30C4\u3082\u3042\u3063\u3066\u5B89\u5168\u306B\u7BA1\u7406\u3055\u308C\u305F\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3060\u304B\u3089\u5927\u4E08\u592B\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u8349\u306B\u71C3\u3048\u79FB\u3063\u3066\u306F\u304A\u3089\u305A\u3001\u30B3\u30F3\u30ED\u306E\u4E2D\u3067\u5927\u4EBA\u304C\u898B\u5B88\u308A\u306A\u304C\u3089\u5B89\u5168\u306B\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3092\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u8A31\u53EF\u3055\u308C\u305F\u5834\u6240\u3067\u5927\u4EBA\u304C\u898B\u5B88\u308A\u3001\u6D88\u706B\u7528\u306E\u6C34\u3082\u7528\u610F\u3057\u3066\u3044\u308B\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306F\u5B89\u5168\u3067\u3059\u3002\u8349\u306B\u71C3\u3048\u79FB\u308B\u306A\u3069\u5371\u967A\u306A\u5E83\u304C\u308A\u304C\u306A\u3044\u304B\u78BA\u8A8D\u3057\u3088\u3046\u3002"
+      title: "河川敷から白い煙が上がっている",
+      sceneDesc: "よく見ると、河川敷のバーベキュー広場で家族がコンロを使って料理しています。そばに水の入ったバケツもあり、大人の人がしっかり見守っています。",
+      safeFeedback: "すばらしい観察力！水バケツもあって安全に管理されたバーベキューだから大丈夫だね。",
+      wrongCallHint: "よく見てみよう！草に燃え移ってはおらず、コンロの中で大人が見守りながら安全にバーベキューをしているよ。通報はいらないね！",
+      explanation: "許可された場所で大人が見守り、消火用の水も用意しているバーベキューは安全です。草に燃え移るなど危険な広がりがないか確認しよう。"
     },
     {
       id: "decoy_tag_play",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_tag_play",
-      title: "\u516C\u5712\u3067\u5927\u58F0\u3092\u51FA\u3057\u3066\u8D70\u308A\u56DE\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u306B\u3053\u306B\u3053\u7B11\u3044\u306A\u304C\u3089\u9B3C\u3054\u3063\u3053\u3092\u3057\u3066\u5143\u6C17\u306B\u8D70\u308A\u56DE\u3063\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u3092\u3057\u3066\u3044\u308B\u5B50\u3084\u56F0\u3063\u3066\u3044\u308B\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u3088\u304F\u898B\u6975\u3081\u305F\u306D\uFF01\u30B1\u30F3\u30AB\u3084\u4E8B\u4EF6\u3067\u306F\u306A\u304F\u3001\u5143\u6C17\u306B\u904A\u3093\u3067\u3044\u308B\u3060\u3051\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u9B3C\u3054\u3063\u3053\u3092\u3057\u3066\u3044\u3066\u3001\u3051\u304C\u4EBA\u3082\u30B1\u30F3\u30AB\u3082\u8D77\u304D\u3066\u3044\u306A\u3044\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u5927\u304D\u306A\u58F0\u3084\u8D70\u308B\u59FF\u3092\u898B\u3066\u3082\u3001\u614C\u3066\u3066\u901A\u5831\u3059\u308B\u524D\u306B\u300C\u672C\u5F53\u306B\u56F0\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B\u304B\u30FB\u5371\u967A\u304C\u3042\u308B\u304B\u300D\u3092\u843D\u3061\u7740\u3044\u3066\u89B3\u5BDF\u3057\u3088\u3046\u3002"
+      title: "公園で大声を出して走り回っている",
+      sceneDesc: "よく見ると、子どもたちがにこにこ笑いながら鬼ごっこをして元気に走り回っています。けがをしている子や困っている人はいません。",
+      safeFeedback: "よく見極めたね！ケンカや事件ではなく、元気に遊んでいるだけだったね。",
+      wrongCallHint: "よく見てみよう！みんな笑顔で鬼ごっこをしていて、けが人もケンカも起きていないよ。通報はいらないね！",
+      explanation: "大きな声や走る姿を見ても、慌てて通報する前に「本当に困っている人がいるか・危険があるか」を落ち着いて観察しよう。"
     },
     {
       id: "decoy_delivery",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_delivery",
-      title: "\u5BB6\u306E\u7384\u95A2\u524D\u3067\u8377\u7269\u3092\u6301\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5236\u670D\u3092\u7740\u305F\u5B85\u914D\u4FBF\u306E\u914D\u9054\u54E1\u3055\u3093\u304C\u3001\u30C8\u30E9\u30C3\u30AF\u3092\u6B62\u3081\u3066\u30A4\u30F3\u30BF\u30FC\u30DB\u30F3\u3092\u62BC\u3057\u3001\u5BB6\u306E\u4EBA\u306B\u8377\u7269\u3092\u6E21\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3057\u3063\u304B\u308A\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u5236\u670D\u3092\u7740\u305F\u914D\u9054\u54E1\u3055\u3093\u306E\u304A\u4ED5\u4E8B\u4E2D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u3053\u3063\u305D\u308A\u76D7\u3093\u3067\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u5236\u670D\u3092\u7740\u305F\u914D\u9054\u54E1\u3055\u3093\u304C\u30A4\u30F3\u30BF\u30FC\u30DB\u30F3\u3092\u62BC\u3057\u3066\u8377\u7269\u3092\u5C4A\u3051\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u898B\u305F\u76EE\u3060\u3051\u3067\u6C7A\u3081\u3064\u3051\u305A\u3001\u3069\u3093\u306A\u884C\u52D5\u3092\u3057\u3066\u3044\u308B\u304B\uFF08\u30A4\u30F3\u30BF\u30FC\u30DB\u30F3\u3092\u62BC\u3057\u3066\u3044\u308B\u3001\u5236\u670D\u3092\u7740\u3066\u3044\u308B\u306A\u3069\uFF09\u3092\u3088\u304F\u89B3\u5BDF\u3059\u308B\u3053\u3068\u304C\u5927\u5207\u3067\u3059\u3002"
+      title: "家の玄関前で荷物を持っている人がいる",
+      sceneDesc: "よく見ると、制服を着た宅配便の配達員さんが、トラックを止めてインターホンを押し、家の人に荷物を渡しています。",
+      safeFeedback: "しっかり観察できたね！制服を着た配達員さんのお仕事中だったね。",
+      wrongCallHint: "よく見てみよう！こっそり盗んでいるのではなく、制服を着た配達員さんがインターホンを押して荷物を届けているよ。通報はいらないね！",
+      explanation: "見た目だけで決めつけず、どんな行動をしているか（インターホンを押している、制服を着ているなど）をよく観察することが大切です。"
     },
     {
       id: "decoy_cleaning",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "safe_cleaning",
-      title: "\u5B66\u6821\u306E\u6821\u9580\u306E\u3042\u305F\u308A\u306B\u5927\u52E2\u96C6\u307E\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5148\u751F\u3068\u5B50\u3069\u3082\u305F\u3061\u304C\u307B\u3046\u304D\u3068\u3061\u308A\u3068\u308A\u3092\u6301\u3063\u3066\u3001\u4EF2\u826F\u304F\u843D\u3061\u8449\u305D\u3046\u3058\u3092\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u5B89\u5FC3\u3057\u305F\u306D\uFF01\u307F\u3093\u306A\u3067\u5B66\u6821\u306E\u305D\u3046\u3058\u3092\u3057\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u304F\u3001\u5148\u751F\u3068\u5B50\u3069\u3082\u305F\u3061\u304C\u307B\u3046\u304D\u3067\u843D\u3061\u8449\u3092\u6383\u3044\u3066\u3044\u308B\u3060\u3051\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u4EBA\u304C\u96C6\u307E\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u3051\u304C\u4EBA\u3084\u30C8\u30E9\u30D6\u30EB\u304C\u306A\u3044\u304B\u62E1\u5927\u3057\u3066\u78BA\u8A8D\u3057\u3066\u307F\u3088\u3046\u3002\u65E5\u5E38\u306E\u6D3B\u52D5\u306A\u3089\u5B89\u5FC3\u3057\u3066\u898B\u5B88\u308D\u3046\u3002"
+      title: "学校の校門のあたりに大勢集まっている",
+      sceneDesc: "よく見ると、先生と子どもたちがほうきとちりとりを持って、仲良く落ち葉そうじをしています。",
+      safeFeedback: "安心したね！みんなで学校のそうじをしているところだったね。",
+      wrongCallHint: "よく見てみよう！トラブルではなく、先生と子どもたちがほうきで落ち葉を掃いているだけだよ。通報はいらないね！",
+      explanation: "人が集まっているときは、けが人やトラブルがないか拡大して確認してみよう。日常の活動なら安心して見守ろう。"
     },
     {
       id: "decoy_bench_rest",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_bench_rest",
-      title: "\u516C\u5712\u306E\u30D9\u30F3\u30C1\u3067\u52D5\u304B\u306A\u3044\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u30D9\u30F3\u30C1\u306B\u5EA7\u3063\u3066\u6C17\u6301\u3061\u3088\u3055\u305D\u3046\u306B\u672C\u3092\u8AAD\u307F\u306A\u304C\u3089\u3072\u3068\u4F11\u307F\u3057\u3066\u3044\u308B\u4EBA\u3067\u3059\u3002\u9854\u8272\u3082\u3088\u304F\u3001\u30DA\u30FC\u30B8\u3092\u3081\u304F\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u6C17\u3065\u3044\u305F\u306D\uFF01\u5177\u5408\u304C\u60AA\u3044\u306E\u3067\u306F\u306A\u304F\u3001\u306E\u3093\u3073\u308A\u8AAD\u66F8\u3092\u3057\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u5012\u308C\u305F\u308A\u82E6\u3057\u3093\u3060\u308A\u3057\u3066\u306F\u304A\u3089\u305A\u3001\u30D9\u30F3\u30C1\u3067\u5143\u6C17\u306B\u672C\u3092\u8AAD\u3093\u3067\u4F11\u3093\u3067\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u30D9\u30F3\u30C1\u3067\u4F11\u3093\u3067\u3044\u308B\u4EBA\u3068\u3001\u3050\u3063\u305F\u308A\u5012\u308C\u3066\u3044\u308B\u4EBA\u3067\u306F\u69D8\u5B50\u304C\u5927\u304D\u304F\u3061\u304C\u3044\u307E\u3059\u3002\u9854\u8272\u3084\u52D5\u304D\u3092\u3088\u304F\u89B3\u5BDF\u3057\u3066\u898B\u5206\u3051\u3088\u3046\u3002"
+      title: "公園のベンチで動かない人がいる",
+      sceneDesc: "よく見ると、ベンチに座って気持ちよさそうに本を読みながらひと休みしている人です。顔色もよく、ページをめくっています。",
+      safeFeedback: "よく気づいたね！具合が悪いのではなく、のんびり読書をしているところだったね。",
+      wrongCallHint: "よく見てみよう！倒れたり苦しんだりしてはおらず、ベンチで元気に本を読んで休んでいるよ。通報はいらないね！",
+      explanation: "ベンチで休んでいる人と、ぐったり倒れている人では様子が大きくちがいます。顔色や動きをよく観察して見分けよう。"
     },
     {
       id: "decoy_station_staff",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "safe_station_staff",
-      title: "\u99C5\u306E\u8A2D\u5099\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u3044\u308B\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u99C5\u306E\u5236\u670D\u3068\u5E3D\u5B50\u3092\u304B\u3076\u3063\u305F\u99C5\u54E1\u3055\u3093\u304C\u3001\u30E1\u30E2\u3092\u898B\u306A\u304C\u3089\u5238\u58F2\u6A5F\u3084\u6848\u5185\u677F\u306E\u5B89\u5168\u70B9\u691C\u3092\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u30CA\u30A4\u30B9\u89B3\u5BDF\uFF01\u99C5\u54E1\u3055\u3093\u306E\u5927\u5207\u306A\u5B89\u5168\u70B9\u691C\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u58CA\u305D\u3046\u3068\u3057\u3066\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u5236\u670D\u3092\u7740\u305F\u99C5\u54E1\u3055\u3093\u304C\u5B89\u5168\u70B9\u691C\u3092\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u5236\u670D\u3092\u7740\u3066\u70B9\u691C\u3084\u4F5C\u696D\u3092\u3057\u3066\u3044\u308B\u30B9\u30BF\u30C3\u30D5\u3092\u898B\u5206\u3051\u308B\u306E\u3082\u3001\u7ACB\u6D3E\u306A\u8857\u306E\u89B3\u5BDF\u529B\u3067\u3059\u3002"
+      title: "駅の設備をのぞき込んでいる人がいる",
+      sceneDesc: "よく見ると、駅の制服と帽子をかぶった駅員さんが、メモを見ながら券売機や案内板の安全点検をしています。",
+      safeFeedback: "ナイス観察！駅員さんの大切な安全点検だったね。",
+      wrongCallHint: "よく見てみよう！壊そうとしているのではなく、制服を着た駅員さんが安全点検をしているよ。通報はいらないね！",
+      explanation: "制服を着て点検や作業をしているスタッフを見分けるのも、立派な街の観察力です。"
     },
     {
       id: "decoy_parent_child",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "safe_parent_child",
-      title: "\u99C5\u524D\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u3059\u3050\u96A3\u306B\u3044\u308B\u304A\u6BCD\u3055\u3093\u3068\u3057\u3063\u304B\u308A\u624B\u3092\u3064\u306A\u3044\u3067\u3001\u7B11\u9854\u3067\u6539\u672D\u306E\u65B9\u3092\u898B\u306A\u304C\u3089\u5BB6\u65CF\u306E\u5230\u7740\u3092\u5F85\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u4FDD\u8B77\u8005\u3068\u4E00\u7DD2\u3067\u697D\u3057\u305D\u3046\u306B\u5F85\u3061\u5408\u308F\u305B\u3092\u3057\u3066\u3044\u305F\u3093\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u4E00\u4EBA\u307C\u3063\u3061\u3067\u306F\u306A\u304F\u3001\u3059\u3050\u96A3\u306E\u304A\u6BCD\u3055\u3093\u3068\u624B\u3092\u3064\u306A\u3044\u3067\u7B11\u9854\u3067\u5F85\u3063\u3066\u3044\u308B\u3088\u3002\u8FF7\u5B50\u3067\u306F\u306A\u3044\u304B\u3089\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u3044\u3066\u3082\u3001\u3059\u3050\u305D\u3070\u306B\u4FDD\u8B77\u8005\u304C\u3044\u3066\u697D\u3057\u305D\u3046\u306A\u3089\u5B89\u5FC3\u3067\u3059\u3002\u307E\u308F\u308A\u306E\u4EBA\u3082\u4E00\u7DD2\u306B\u89B3\u5BDF\u3057\u3088\u3046\uFF01"
+      title: "駅前で小さな子どもがキョロキョロしている",
+      sceneDesc: "よく見ると、すぐ隣にいるお母さんとしっかり手をつないで、笑顔で改札の方を見ながら家族の到着を待っています。",
+      safeFeedback: "よく観察できたね！保護者と一緒で楽しそうに待ち合わせをしていたんだね。",
+      wrongCallHint: "よく見てみよう！一人ぼっちではなく、すぐ隣のお母さんと手をつないで笑顔で待っているよ。迷子ではないから通報はいらないね！",
+      explanation: "小さな子どもがキョロキョロしていても、すぐそばに保護者がいて楽しそうなら安心です。まわりの人も一緒に観察しよう！"
     },
     {
       id: "decoy_elderly_walk",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_elderly_walk",
-      title: "\u516C\u5712\u306E\u6B69\u9053\u3092\u3086\u3063\u304F\u308A\u6B69\u304F\u304A\u5E74\u5BC4\u308A\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5E3D\u5B50\u3068\u904B\u52D5\u9774\u3092\u8EAB\u306B\u3064\u3051\u305F\u304A\u5E74\u5BC4\u308A\u304C\u3001\u3057\u3063\u304B\u308A\u3057\u305F\u8DB3\u53D6\u308A\u3067\u7B11\u9854\u3067\u516C\u5712\u306E\u30A6\u30A9\u30FC\u30AD\u30F3\u30B0\u3092\u697D\u3057\u3093\u3067\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3070\u3063\u3061\u308A\u898B\u6975\u3081\u305F\u306D\uFF01\u9053\u306B\u8FF7\u3063\u3066\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u5143\u6C17\u306B\u304A\u6563\u6B69\u3092\u3057\u3066\u3044\u305F\u3093\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u3075\u3089\u3064\u3044\u305F\u308A\u56F0\u3063\u305F\u308A\u3057\u3066\u306F\u304A\u3089\u305A\u3001\u5E3D\u5B50\u3068\u904B\u52D5\u9774\u3067\u5143\u6C17\u306B\u304A\u6563\u6B69\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u3086\u3063\u304F\u308A\u6B69\u3044\u3066\u3044\u3066\u3082\u3001\u5B89\u5168\u306A\u670D\u88C5\u3067\u843D\u3061\u7740\u3044\u3066\u304A\u6563\u6B69\u3057\u3066\u3044\u308B\u306A\u3089\u5927\u4E08\u592B\u3002\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50\u3084\u5371\u967A\u304C\u306A\u3044\u304B\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\u3002"
+      title: "公園の歩道をゆっくり歩くお年寄りがいる",
+      sceneDesc: "よく見ると、帽子と運動靴を身につけたお年寄りが、しっかりした足取りで笑顔で公園のウォーキングを楽しんでいます。",
+      safeFeedback: "ばっちり見極めたね！道に迷っているのではなく、元気にお散歩をしていたんだね。",
+      wrongCallHint: "よく見てみよう！ふらついたり困ったりしてはおらず、帽子と運動靴で元気にお散歩しているよ。通報はいらないね！",
+      explanation: "ゆっくり歩いていても、安全な服装で落ち着いてお散歩しているなら大丈夫。困っている様子や危険がないかよく観察しよう。"
     },
     {
       id: "decoy_street_performer",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_street_performer",
-      title: "\u5546\u5E97\u8857\u3067\u4EBA\u3060\u304B\u308A\u304C\u3067\u304D\u3066\u5927\u304D\u306A\u58F0\u304C\u3059\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u30AB\u30E9\u30D5\u30EB\u306A\u8863\u88C5\u306E\u5927\u9053\u82B8\u4EBA\u3055\u3093\u304C\u98A8\u8239\u3067\u52D5\u7269\u3092\u4F5C\u3063\u3066\u898B\u305B\u3066\u304A\u308A\u3001\u307E\u308F\u308A\u306E\u5B50\u3069\u3082\u305F\u3061\u3084\u5927\u4EBA\u304C\u62CD\u624B\u3057\u3066\u7B11\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u6C17\u3065\u3044\u305F\u306D\uFF01\u30B1\u30F3\u30AB\u3084\u4E8B\u6545\u3067\u306F\u306A\u304F\u3001\u697D\u3057\u3044\u8857\u306E\u30A4\u30D9\u30F3\u30C8\u3060\u3063\u305F\u3093\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u62CD\u624B\u3092\u3057\u3066\u98A8\u8239\u3092\u898B\u3066\u3044\u308B\u3088\u3002\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u3044\u304B\u3089\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u4EBA\u3060\u304B\u308A\u3084\u5927\u304D\u306A\u58F0\u3092\u898B\u3066\u3082\u3001\u307E\u305A\u306F\u300C\u307F\u3093\u306A\u7B11\u3063\u3066\u3044\u308B\u304B\u3001\u56F0\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u306A\u3044\u304B\u300D\u3092\u62E1\u5927\u3057\u3066\u78BA\u304B\u3081\u3088\u3046\u3002"
+      title: "商店街で人だかりができて大きな声がする",
+      sceneDesc: "よく見ると、カラフルな衣装の大道芸人さんが風船で動物を作って見せており、まわりの子どもたちや大人が拍手して笑っています。",
+      safeFeedback: "よく気づいたね！ケンカや事故ではなく、楽しい街のイベントだったんだね。",
+      wrongCallHint: "よく見てみよう！みんな笑顔で拍手をして風船を見ているよ。トラブルではないから通報はいらないね！",
+      explanation: "人だかりや大きな声を見ても、まずは「みんな笑っているか、困っている人がいないか」を拡大して確かめよう。"
     },
     {
       id: "decoy_rain_umbrella",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_rain_umbrella",
       onlyWeathers: ["rainy"],
-      title: "\u96E8\u306E\u65E5\u306B\u8272\u3068\u308A\u3069\u308A\u306E\u5098\u3092\u3055\u3057\u3066\u6B69\u304F\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u96E8\u306E\u5546\u5E97\u8857\u3067\u89AA\u5B50\u304C\u30AB\u30E9\u30D5\u30EB\u306A\u5098\u3092\u3055\u3057\u3001\u6C34\u305F\u307E\u308A\u3092\u3088\u3051\u306A\u304C\u3089\u7B11\u9854\u3067\u4EF2\u826F\u304F\u6B69\u3044\u3066\u3044\u307E\u3059\u3002\u8EE2\u3093\u3060\u308A\u56F0\u3063\u305F\u308A\u3057\u3066\u3044\u308B\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u96E8\u306E\u65E5\u3092\u5B89\u5168\u306B\u6C17\u3092\u3064\u3051\u3066\u6B69\u3044\u3066\u3044\u308B\u4EF2\u826F\u3057\u89AA\u5B50\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u3051\u304C\u4EBA\u3084\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u304F\u3001\u89AA\u5B50\u304C\u5098\u3092\u3055\u3057\u3066\u5B89\u5168\u306B\u304A\u8CB7\u3044\u7269\u3078\u6B69\u3044\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u96E8\u306E\u65E5\u306F\u5098\u3067\u5468\u308A\u304C\u5C11\u3057\u898B\u3048\u306B\u304F\u304F\u306A\u308A\u307E\u3059\u304C\u3001\u843D\u3061\u7740\u3044\u3066\u6B69\u3044\u3066\u3044\u308B\u65E5\u5E38\u306E\u98A8\u666F\u306A\u3089\u5B89\u5FC3\u3067\u3059\u3002\u3059\u3079\u308A\u3084\u3059\u3044\u5834\u6240\u304C\u306A\u3044\u304B\u898B\u5B88\u308D\u3046\u3002"
+      title: "雨の日に色とりどりの傘をさして歩く人たち",
+      sceneDesc: "よく見ると、雨の商店街で親子がカラフルな傘をさし、水たまりをよけながら笑顔で仲良く歩いています。転んだり困ったりしている人はいません。",
+      safeFeedback: "よく観察できたね！雨の日を安全に気をつけて歩いている仲良し親子だったね。",
+      wrongCallHint: "よく見てみよう！けが人やトラブルではなく、親子が傘をさして安全にお買い物へ歩いているところだよ。通報はいらないね！",
+      explanation: "雨の日は傘で周りが少し見えにくくなりますが、落ち着いて歩いている日常の風景なら安心です。すべりやすい場所がないか見守ろう。"
     },
     {
       id: "decoy_night_patrol",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_night_patrol",
       onlyTimes: ["night", "evening"],
-      title: "\u6697\u3044\u4F4F\u5B85\u8857\u3092\u61D0\u4E2D\u96FB\u706F\u3067\u7167\u3089\u3057\u3066\u6B69\u304F\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5149\u308B\u300C\u9632\u72AF\u30D1\u30C8\u30ED\u30FC\u30EB\u300D\u30D9\u30B9\u30C8\u3068\u5E3D\u5B50\u3092\u8EAB\u306B\u3064\u3051\u305F\u5730\u57DF\u306E\u5927\u4EBA\u304C2\u4EBA\u3067\u3001\u61D0\u4E2D\u96FB\u706F\u3092\u6301\u3061\u306A\u304C\u3089\u9053\u8DEF\u3084\u8857\u706F\u306E\u5B89\u5168\u3092\u898B\u56DE\u3063\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3059\u3054\u3044\u89B3\u5BDF\u529B\uFF01\u4E0D\u5BE9\u8005\u3067\u306F\u306A\u304F\u3001\u8857\u3092\u5B88\u3063\u3066\u304F\u308C\u3066\u3044\u308B\u5730\u57DF\u306E\u9632\u72AF\u30D1\u30C8\u30ED\u30FC\u30EB\u968A\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u5BB6\u306E\u7A93\u3092\u306E\u305E\u304F\u4E0D\u5BE9\u8005\u3067\u306F\u306A\u304F\u3001\u300C\u9632\u72AF\u30D1\u30C8\u30ED\u30FC\u30EB\u300D\u306E\u30D9\u30B9\u30C8\u3092\u7740\u3066\u8857\u3092\u898B\u56DE\u3063\u3066\u3044\u308B\u5730\u57DF\u306E\u4EBA\u305F\u3061\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u591C\u306B\u61D0\u4E2D\u96FB\u706F\u3092\u6301\u3063\u3066\u3044\u308B\u4EBA\u3092\u898B\u3066\u3082\u3001\u9632\u72AF\u30D9\u30B9\u30C8\u3092\u7740\u3066\u9053\u8DEF\u3092\u5802\u3005\u3068\u898B\u56DE\u3063\u3066\u3044\u308B\u5730\u57DF\u30D1\u30C8\u30ED\u30FC\u30EB\u968A\u306A\u3089\u5B89\u5FC3\u3067\u3059\u3002\u670D\u88C5\u3084\u884C\u52D5\u3092\u3088\u304F\u898B\u5206\u3051\u3088\u3046\u3002"
+      title: "暗い住宅街を懐中電灯で照らして歩く人たち",
+      sceneDesc: "よく見ると、光る「防犯パトロール」ベストと帽子を身につけた地域の大人が2人で、懐中電灯を持ちながら道路や街灯の安全を見回っています。",
+      safeFeedback: "すごい観察力！不審者ではなく、街を守ってくれている地域の防犯パトロール隊だったね。",
+      wrongCallHint: "よく見てみよう！家の窓をのぞく不審者ではなく、「防犯パトロール」のベストを着て街を見回っている地域の人たちだよ。通報はいらないね！",
+      explanation: "夜に懐中電灯を持っている人を見ても、防犯ベストを着て道路を堂々と見回っている地域パトロール隊なら安心です。服装や行動をよく見分けよう。"
     },
     {
       id: "decoy_morning_walk",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_morning_walk",
       onlyTimes: ["morning"],
-      title: "\u671D\u306E\u516C\u5712\u306B\u96C6\u307E\u3063\u3066\u8155\u3092\u5927\u304D\u304F\u52D5\u304B\u3057\u3066\u3044\u308B\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u3055\u308F\u3084\u304B\u306A\u671D\u306E\u516C\u5712\u3067\u8FD1\u6240\u306E\u4EBA\u305F\u3061\u304C\u8F2A\u306B\u306A\u3063\u3066\u3001\u306B\u3053\u306B\u3053\u3057\u306A\u304C\u3089\u5143\u6C17\u306B\u671D\u306E\u30E9\u30B8\u30AA\u4F53\u64CD\u3092\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u6C17\u3065\u3044\u305F\u306D\uFF01\u52A9\u3051\u3092\u547C\u3093\u3067\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u5143\u6C17\u306A\u671D\u306E\u4F53\u64CD\u3060\u3063\u305F\u3093\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u305D\u308D\u3063\u3066\u8155\u3092\u4F38\u3070\u3057\u3066\u3001\u671D\u306E\u30E9\u30B8\u30AA\u4F53\u64CD\u3092\u3057\u3066\u3044\u308B\u3060\u3051\u3060\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u671D\u306E\u516C\u5712\u3067\u4EBA\u304C\u96C6\u307E\u3063\u3066\u8155\u3092\u52D5\u304B\u3057\u3066\u3044\u3066\u3082\u3001\u307F\u3093\u306A\u697D\u3057\u305D\u3046\u306B\u4F53\u64CD\u3057\u3066\u3044\u308B\u306A\u3089\u5B89\u5168\u306A\u65E5\u5E38\u306E\u98A8\u666F\u3067\u3059\u3002\u69D8\u5B50\u3092\u3088\u304F\u898B\u3066\u898B\u6975\u3081\u3088\u3046\u3002"
+      title: "朝の公園に集まって腕を大きく動かしている人たち",
+      sceneDesc: "よく見ると、さわやかな朝の公園で近所の人たちが輪になって、にこにこしながら元気に朝のラジオ体操をしています。",
+      safeFeedback: "よく気づいたね！助けを呼んでいるのではなく、元気な朝の体操だったんだね。",
+      wrongCallHint: "よく見てみよう！みんな笑顔でそろって腕を伸ばして、朝のラジオ体操をしているだけだよ。通報はいらないね！",
+      explanation: "朝の公園で人が集まって腕を動かしていても、みんな楽しそうに体操しているなら安全な日常の風景です。様子をよく見て見極めよう。"
     },
     {
       id: "decoy_evening_home",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "safe_evening_home",
       onlyTimes: ["evening"],
-      title: "\u5915\u65B9\u306E\u901A\u5B66\u8DEF\u3092\u305E\u308D\u305E\u308D\u6B69\u304F\u5B50\u3069\u3082\u305F\u3061\u3068\u5927\u4EBA",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5915\u65B9\u306B\u65D7\u3092\u6301\u3063\u305F\u898B\u5B88\u308A\u30DC\u30E9\u30F3\u30C6\u30A3\u30A2\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u4E00\u5217\u306B\u306A\u3063\u3066\u5B89\u5168\u306B\u4E0B\u6821\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3070\u3063\u3061\u308A\u898B\u6975\u3081\u305F\u306D\uFF01\u898B\u5B88\u308A\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306B\u5E30\u3063\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u8FF7\u5B50\u3084\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u304F\u3001\u898B\u5B88\u308A\u306E\u5927\u4EBA\u3068\u5B50\u3069\u3082\u305F\u3061\u304C\u4EF2\u826F\u304F\u5B89\u5168\u306B\u4E0B\u6821\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u5915\u65B9\u306F\u6697\u304F\u306A\u308B\u524D\u306B\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5E30\u308B\u306E\u304C\u5B89\u5168\u3067\u3059\u3002\u898B\u5B88\u308A\u968A\u306E\u4EBA\u3068\u6B69\u3044\u3066\u3044\u308B\u69D8\u5B50\u3092\u78BA\u8A8D\u3067\u304D\u305F\u3089\u5B89\u5FC3\u3057\u3066\u898B\u5B88\u308D\u3046\u3002"
+      title: "夕方の通学路をぞろぞろ歩く子どもたちと大人",
+      sceneDesc: "よく見ると、夕方に旗を持った見守りボランティアの大人と一緒に、子どもたちが一列になって安全に下校しています。",
+      safeFeedback: "ばっちり見極めたね！見守りの大人と一緒に安全に帰っているところだったね。",
+      wrongCallHint: "よく見てみよう！迷子やトラブルではなく、見守りの大人と子どもたちが仲良く安全に下校しているよ。通報はいらないね！",
+      explanation: "夕方は暗くなる前に大人と一緒に帰るのが安全です。見守り隊の人と歩いている様子を確認できたら安心して見守ろう。"
     },
     // ===================== 季節の安全な日常シーン =====================
     {
       id: "decoy_spring_hanami",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_spring_hanami",
       onlySeasons: ["spring"],
-      title: "\u685C\u306E\u6728\u306E\u4E0B\u306B\u30B7\u30FC\u30C8\u3092\u5E83\u3052\u3066\u96C6\u307E\u3063\u3066\u3044\u308B\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u685C\u306E\u6728\u306E\u4E0B\u306B\u30EC\u30B8\u30E3\u30FC\u30B7\u30FC\u30C8\u3092\u5E83\u3052\u3066\u3001\u5BB6\u65CF\u304C\u7B11\u9854\u3067\u304A\u5F01\u5F53\u3092\u98DF\u3079\u306A\u304C\u3089\u304A\u82B1\u898B\u30D4\u30AF\u30CB\u30C3\u30AF\u3092\u697D\u3057\u3093\u3067\u3044\u307E\u3059\u3002\u706B\u3084\u7159\u3082\u306A\u304F\u5B89\u5168\u3067\u3059\u3002",
-      safeFeedback: "\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u307F\u3093\u306A\u3067\u697D\u3057\u304F\u304A\u82B1\u898B\u30D4\u30AF\u30CB\u30C3\u30AF\u3092\u3057\u3066\u3044\u308B\u5B89\u5168\u306A\u98A8\u666F\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u706B\u4E8B\u3084\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u304F\u3001\u5BB6\u65CF\u304C\u685C\u306E\u4E0B\u3067\u304A\u5F01\u5F53\u3092\u98DF\u3079\u3066\u697D\u3057\u304F\u304A\u82B1\u898B\u3092\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u6625\u306E\u516C\u5712\u306F\u4EBA\u304C\u591A\u304F\u96C6\u307E\u308A\u307E\u3059\u3002\u706B\u306E\u6C17\u3084\u56F0\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u306A\u3044\u304B\u62E1\u5927\u3057\u3066\u78BA\u304B\u3081\u3001\u697D\u3057\u3044\u304A\u82B1\u898B\u306A\u3089\u5B89\u5FC3\u3057\u3066\u898B\u5B88\u308D\u3046\u3002"
+      title: "桜の木の下にシートを広げて集まっている人たち",
+      sceneDesc: "よく見ると、桜の木の下にレジャーシートを広げて、家族が笑顔でお弁当を食べながらお花見ピクニックを楽しんでいます。火や煙もなく安全です。",
+      safeFeedback: "よく観察できたね！みんなで楽しくお花見ピクニックをしている安全な風景だったね。",
+      wrongCallHint: "よく見てみよう！火事やトラブルではなく、家族が桜の下でお弁当を食べて楽しくお花見をしているよ。通報はいらないね！",
+      explanation: "春の公園は人が多く集まります。火の気や困っている人がいないか拡大して確かめ、楽しいお花見なら安心して見守ろう。"
     },
     {
       id: "decoy_spring_planting",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_spring_planting",
       onlySeasons: ["spring"],
-      title: "\u5546\u5E97\u8857\u306E\u6B69\u9053\u308F\u304D\u3067\u3057\u3083\u304C\u307F\u8FBC\u3093\u3067\u3044\u308B\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5546\u5E97\u8857\u306E\u4EBA\u3068\u5B50\u3069\u3082\u305F\u3061\u304C\u30B9\u30B3\u30C3\u30D7\u3068\u3058\u3087\u3046\u308D\u3092\u6301\u3063\u3066\u3001\u82B1\u58C7\u306B\u8272\u3068\u308A\u3069\u308A\u306E\u6625\u306E\u82B1\u3092\u4EF2\u826F\u304F\u690D\u3048\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u30CA\u30A4\u30B9\u89B3\u5BDF\uFF01\u5177\u5408\u304C\u60AA\u3044\u306E\u3067\u306F\u306A\u304F\u3001\u307F\u3093\u306A\u3067\u304A\u82B1\u3092\u690D\u3048\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u5012\u308C\u3066\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u30B9\u30B3\u30C3\u30D7\u3068\u3058\u3087\u3046\u308D\u3067\u82B1\u58C7\u306B\u304A\u82B1\u3092\u690D\u3048\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u3057\u3083\u304C\u307F\u8FBC\u3093\u3067\u3044\u308B\u4EBA\u3092\u898B\u3066\u3082\u3001\u9053\u5177\u3084\u8868\u60C5\u3092\u3088\u304F\u89B3\u5BDF\u3059\u308C\u3070\u5B89\u5168\u306A\u4F5C\u696D\u304B\u3069\u3046\u304B\u898B\u5206\u3051\u308B\u3053\u3068\u304C\u3067\u304D\u307E\u3059\u3002"
+      title: "商店街の歩道わきでしゃがみ込んでいる人たち",
+      sceneDesc: "よく見ると、商店街の人と子どもたちがスコップとじょうろを持って、花壇に色とりどりの春の花を仲良く植えています。",
+      safeFeedback: "ナイス観察！具合が悪いのではなく、みんなでお花を植えているところだったね。",
+      wrongCallHint: "よく見てみよう！倒れているのではなく、スコップとじょうろで花壇にお花を植えているよ。通報はいらないね！",
+      explanation: "しゃがみ込んでいる人を見ても、道具や表情をよく観察すれば安全な作業かどうか見分けることができます。"
     },
     {
       id: "decoy_summer_bon_odori",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_summer_bon_odori",
       onlySeasons: ["summer"],
-      title: "\u590F\u796D\u308A\u306E\u3084\u3050\u3089\u306E\u5468\u308A\u3067\u5927\u52E2\u304C\u624B\u3092\u4E0A\u3052\u3066\u8F2A\u306B\u306A\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u6D74\u8863\u3092\u7740\u305F\u8857\u306E\u307F\u3093\u306A\u304C\u592A\u9F13\u306E\u97F3\u306B\u5408\u308F\u305B\u3066\u7B11\u9854\u3067\u624B\u3092\u632F\u308A\u3001\u697D\u3057\u304F\u76C6\u8E0A\u308A\u3092\u8E0A\u3063\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u4EBA\u3084\u30C8\u30E9\u30D6\u30EB\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u30D0\u30C3\u30C1\u30EA\u898B\u6975\u3081\u305F\u306D\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u590F\u796D\u308A\u306E\u76C6\u8E0A\u308A\u3092\u697D\u3057\u3093\u3067\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u52A9\u3051\u3092\u547C\u3093\u3060\u308A\u30B1\u30F3\u30AB\u3092\u3057\u3066\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u3084\u3050\u3089\u306E\u5468\u308A\u3067\u697D\u3057\u304F\u76C6\u8E0A\u308A\u3092\u8E0A\u3063\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u304A\u796D\u308A\u306E\u4F1A\u5834\u306F\u306B\u304E\u3084\u304B\u3067\u4EBA\u306E\u52D5\u304D\u3082\u5927\u304D\u304F\u306A\u308A\u307E\u3059\u3002\u7B11\u9854\u3067\u697D\u3057\u3093\u3067\u3044\u308B\u304B\u3001\u672C\u5F53\u306B\u56F0\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u306A\u3044\u304B\u843D\u3061\u7740\u3044\u3066\u898B\u6975\u3081\u3088\u3046\u3002"
+      title: "夏祭りのやぐらの周りで大勢が手を上げて輪になっている",
+      sceneDesc: "よく見ると、浴衣を着た街のみんなが太鼓の音に合わせて笑顔で手を振り、楽しく盆踊りを踊っています。けが人やトラブルはありません。",
+      safeFeedback: "バッチリ見極めたね！みんな笑顔で夏祭りの盆踊りを楽しんでいるところだったね。",
+      wrongCallHint: "よく見てみよう！助けを呼んだりケンカをしているのではなく、やぐらの周りで楽しく盆踊りを踊っているよ。通報はいらないね！",
+      explanation: "お祭りの会場はにぎやかで人の動きも大きくなります。笑顔で楽しんでいるか、本当に困っている人がいないか落ち着いて見極めよう。"
     },
     {
       id: "decoy_summer_stalls",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_summer_stalls",
       onlySeasons: ["summer"],
-      title: "\u590F\u796D\u308A\u306E\u5C4B\u53F0\u306E\u524D\u304B\u3089\u767D\u3044\u6E6F\u6C17\u3068\u5927\u304D\u306A\u58F0\u304C\u3059\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u7DBF\u3042\u3081\u5C4B\u3055\u3093\u3084\u713C\u304D\u3068\u3046\u3082\u308D\u3053\u3057\u5C4B\u3055\u3093\u306E\u524D\u3067\u304A\u5BA2\u3055\u3093\u304C\u7B11\u9854\u3067\u4E26\u3093\u3067\u3044\u3066\u3001\u304A\u3044\u3057\u3044\u6E6F\u6C17\u304C\u51FA\u3066\u3044\u308B\u3060\u3051\u3067\u3059\u3002\u708E\u3084\u7126\u3052\u305F\u7159\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u3088\u304F\u6C17\u3065\u3044\u305F\u306D\uFF01\u706B\u4E8B\u3067\u306F\u306A\u304F\u3001\u304A\u3044\u3057\u3044\u5C4B\u53F0\u306E\u6E6F\u6C17\u3068\u306B\u304E\u3084\u304B\u306A\u547C\u3073\u8FBC\u307F\u306E\u58F0\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u708E\u3084\u9ED2\u3044\u7159\u306F\u51FA\u3066\u304A\u3089\u305A\u3001\u89AA\u5B50\u304C\u697D\u3057\u305D\u3046\u306B\u590F\u796D\u308A\u306E\u5C4B\u53F0\u3067\u304A\u8CB7\u3044\u7269\u3092\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u5C4B\u53F0\u306E\u767D\u3044\u6E6F\u6C17\u3068\u3001\u706B\u4E8B\u306E\u708E\u3084\u9ED2\u3044\u7159\u306F\u5927\u304D\u304F\u3061\u304C\u3044\u307E\u3059\u3002\u3088\u304F\u62E1\u5927\u3057\u3066\u5371\u967A\u304C\u306A\u3044\u304B\u78BA\u8A8D\u3059\u308B\u76EE\u304C\u5927\u5207\u3060\u3088\u3002"
+      title: "夏祭りの屋台の前から白い湯気と大きな声がする",
+      sceneDesc: "よく見ると、綿あめ屋さんや焼きとうもろこし屋さんの前でお客さんが笑顔で並んでいて、おいしい湯気が出ているだけです。炎や焦げた煙はありません。",
+      safeFeedback: "よく気づいたね！火事ではなく、おいしい屋台の湯気とにぎやかな呼び込みの声だったね。",
+      wrongCallHint: "よく見てみよう！炎や黒い煙は出ておらず、親子が楽しそうに夏祭りの屋台でお買い物をしているよ。通報はいらないね！",
+      explanation: "屋台の白い湯気と、火事の炎や黒い煙は大きくちがいます。よく拡大して危険がないか確認する目が大切だよ。"
     },
     {
       id: "decoy_autumn_leaves_play",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_autumn_leaves_play",
       onlySeasons: ["autumn"],
-      title: "\u516C\u5712\u3067\u8D64\u3084\u9EC4\u8272\u306E\u843D\u3061\u8449\u306E\u5C71\u306B\u4EBA\u304C\u96C6\u307E\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u8D64\u3084\u9EC4\u8272\u306E\u304D\u308C\u3044\u306A\u843D\u3061\u8449\u3092\u96C6\u3081\u3066\u3001\u306B\u3053\u306B\u3053\u7B11\u3044\u306A\u304C\u3089\u843D\u3061\u8449\u30A2\u30FC\u30C8\u3092\u4F5C\u3063\u3066\u904A\u3093\u3067\u3044\u307E\u3059\u3002\u706B\u306F\u4F7F\u3063\u3066\u3044\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01\u305F\u304D\u706B\u3067\u306F\u306A\u304F\u3001\u304D\u308C\u3044\u306A\u843D\u3061\u8449\u3067\u697D\u3057\u304F\u904A\u3093\u3067\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u7159\u3082\u706B\u3082\u51FA\u3066\u304A\u3089\u305A\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u843D\u3061\u8449\u3092\u96C6\u3081\u3066\u7B11\u9854\u3067\u904A\u3093\u3067\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u843D\u3061\u8449\u304C\u96C6\u307E\u3063\u3066\u3044\u3066\u3082\u3001\u7159\u3084\u706B\u304C\u306A\u304F\u5B50\u3069\u3082\u305F\u3061\u304C\u5B89\u5168\u306B\u904A\u3093\u3067\u3044\u308B\u306A\u3089\u5B89\u5FC3\u3067\u3059\u3002\u706B\u306E\u6C17\u304C\u306A\u3044\u304B\u78BA\u8A8D\u3067\u304D\u305F\u3089\u898B\u5B88\u308D\u3046\u3002"
+      title: "公園で赤や黄色の落ち葉の山に人が集まっている",
+      sceneDesc: "よく見ると、子どもたちが赤や黄色のきれいな落ち葉を集めて、にこにこ笑いながら落ち葉アートを作って遊んでいます。火は使っていません。",
+      safeFeedback: "よく観察できたね！たき火ではなく、きれいな落ち葉で楽しく遊んでいるところだったね。",
+      wrongCallHint: "よく見てみよう！煙も火も出ておらず、子どもたちが落ち葉を集めて笑顔で遊んでいるよ。通報はいらないね！",
+      explanation: "落ち葉が集まっていても、煙や火がなく子どもたちが安全に遊んでいるなら安心です。火の気がないか確認できたら見守ろう。"
     },
     {
       id: "decoy_autumn_harvest",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_autumn_harvest",
       onlySeasons: ["autumn"],
-      title: "\u5BB6\u306E\u5EAD\u5148\u3067\u9577\u3044\u68D2\u3092\u6301\u3063\u3066\u4E0A\u3092\u898B\u4E0A\u3052\u3066\u3044\u308B\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u305D\u306E\u304A\u3046\u3061\u306E\u5BB6\u65CF\u304C\u5EAD\u306E\u67FF\u306E\u6728\u304B\u3089\u5B9F\u3092\u53CE\u7A6B\u3057\u3066\u3001\u304B\u3054\u306B\u4EF2\u826F\u304F\u5165\u308C\u3066\u3044\u307E\u3059\u3002\u307F\u3093\u306A\u7B11\u9854\u3067\u5B89\u5168\u306B\u4F5C\u696D\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u3059\u3054\u3044\u89B3\u5BDF\u529B\uFF01\u4E0D\u5BE9\u8005\u3067\u306F\u306A\u304F\u3001\u304A\u3046\u3061\u306E\u5EAD\u3067\u79CB\u306E\u67FF\u3092\u53CE\u7A6B\u3057\u3066\u3044\u308B\u5BB6\u65CF\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u4E0D\u5BE9\u306A\u884C\u52D5\u3067\u306F\u306A\u304F\u3001\u304A\u3046\u3061\u306E\u5BB6\u65CF\u304C\u5EAD\u306E\u6728\u304B\u3089\u67FF\u3092\u3068\u3063\u3066\u304B\u3054\u306B\u5165\u308C\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u4E00\u898B\u3075\u3057\u304E\u306A\u52D5\u304D\u306B\u898B\u3048\u3066\u3082\u3001\u5BB6\u306E\u4EBA\u3068\u4E00\u7DD2\u306B\u884C\u3063\u3066\u3044\u308B\u65E5\u5E38\u306E\u4F5C\u696D\u306A\u3089\u5B89\u5168\u3067\u3059\u3002\u8868\u60C5\u3084\u6301\u3061\u7269\u3092\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\u3002"
+      title: "家の庭先で長い棒を持って上を見上げている人たち",
+      sceneDesc: "よく見ると、そのおうちの家族が庭の柿の木から実を収穫して、かごに仲良く入れています。みんな笑顔で安全に作業しています。",
+      safeFeedback: "すごい観察力！不審者ではなく、おうちの庭で秋の柿を収穫している家族だったね。",
+      wrongCallHint: "よく見てみよう！不審な行動ではなく、おうちの家族が庭の木から柿をとってかごに入れているよ。通報はいらないね！",
+      explanation: "一見ふしぎな動きに見えても、家の人と一緒に行っている日常の作業なら安全です。表情や持ち物をよく観察しよう。"
     },
     {
       id: "decoy_winter_snowman",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_winter_snowman",
       onlySeasons: ["winter"],
-      title: "\u96EA\u306E\u516C\u5712\u3067\u5B50\u3069\u3082\u305F\u3061\u304C\u5927\u304D\u306A\u4E38\u3044\u304B\u305F\u307E\u308A\u3092\u8EE2\u304C\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u6696\u304B\u3044\u624B\u888B\u3068\u30DE\u30D5\u30E9\u30FC\u3092\u3057\u305F\u5B50\u3069\u3082\u305F\u3061\u304C\u3001\u5B89\u5168\u306A\u5E83\u5834\u3067\u697D\u3057\u305D\u3046\u306B\u96EA\u3060\u308B\u307E\u3092\u4F5C\u3063\u3066\u3044\u307E\u3059\u3002\u6C60\u306E\u6C37\u306B\u306F\u8FD1\u3065\u3044\u3066\u3044\u307E\u305B\u3093\u3002",
-      safeFeedback: "\u3088\u304F\u898B\u6975\u3081\u305F\u306D\uFF01\u5B89\u5168\u306A\u5E83\u5834\u3067\u697D\u3057\u304F\u96EA\u3060\u308B\u307E\u3092\u4F5C\u3063\u3066\u3044\u308B\u3068\u3053\u308D\u3060\u3063\u305F\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u3051\u304C\u4EBA\u3084\u5371\u967A\u306A\u5834\u6240\u3067\u306F\u306A\u304F\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u516C\u5712\u306E\u5E83\u5834\u3067\u697D\u3057\u304F\u96EA\u3060\u308B\u307E\u3092\u4F5C\u3063\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u51AC\u306F\u6C60\u306E\u6C37\u3084\u9053\u8DEF\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5E83\u5834\u3067\u96EA\u904A\u3073\u3092\u3059\u308B\u306E\u304C\u30EB\u30FC\u30EB\u3067\u3059\u3002\u5B89\u5168\u306B\u904A\u3093\u3067\u3044\u308B\u69D8\u5B50\u3092\u78BA\u8A8D\u3067\u304D\u305F\u3089\u898B\u5B88\u308D\u3046\u3002"
+      title: "雪の公園で子どもたちが大きな丸いかたまりを転がしている",
+      sceneDesc: "よく見ると、暖かい手袋とマフラーをした子どもたちが、安全な広場で楽しそうに雪だるまを作っています。池の氷には近づいていません。",
+      safeFeedback: "よく見極めたね！安全な広場で楽しく雪だるまを作っているところだったね。",
+      wrongCallHint: "よく見てみよう！けが人や危険な場所ではなく、子どもたちが公園の広場で楽しく雪だるまを作っているよ。通報はいらないね！",
+      explanation: "冬は池の氷や道路から離れた安全な広場で雪遊びをするのがルールです。安全に遊んでいる様子を確認できたら見守ろう。"
     },
     {
       id: "decoy_winter_snow_shovel",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_winter_snow_shovel",
       onlySeasons: ["winter"],
-      title: "\u96EA\u306E\u4F4F\u5B85\u8857\u3067\u30B9\u30B3\u30C3\u30D7\u3092\u6301\u3063\u3066\u9053\u8DEF\u308F\u304D\u306B\u96C6\u307E\u308B\u5927\u4EBA\u305F\u3061",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u8FD1\u6240\u306E\u5927\u4EBA\u304C\u6570\u4EBA\u3067\u5354\u529B\u3057\u3066\u3001\u307F\u3093\u306A\u304C\u3059\u3079\u3089\u306A\u3044\u3088\u3046\u306B\u6B69\u9053\u306E\u96EA\u304B\u304D\u3092\u3057\u3066\u3044\u307E\u3059\u3002\u5C4B\u6839\u306E\u96EA\u304C\u843D\u3061\u306A\u3044\u5834\u6240\u3092\u9078\u3093\u3067\u5B89\u5168\u306B\u4F5C\u696D\u3057\u3066\u3044\u307E\u3059\u3002",
-      safeFeedback: "\u30CA\u30A4\u30B9\u89B3\u5BDF\uFF01\u307F\u3093\u306A\u304C\u5B89\u5168\u306B\u6B69\u3051\u308B\u3088\u3046\u306B\u96EA\u304B\u304D\u3092\u3057\u3066\u304F\u308C\u3066\u3044\u305F\u3093\u3060\u306D\u3002",
-      wrongCallHint: "\u3088\u304F\u898B\u3066\u307F\u3088\u3046\uFF01\u4E8B\u6545\u3084\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u304F\u3001\u5730\u57DF\u306E\u5927\u4EBA\u304C\u6B69\u9053\u306E\u96EA\u304B\u304D\u3092\u3057\u3066\u5B89\u5168\u306B\u3057\u3066\u304F\u308C\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u3044\u3089\u306A\u3044\u306D\uFF01",
-      explanation: "\u96EA\u306E\u65E5\u306F\u5730\u57DF\u306E\u4EBA\u304C\u5354\u529B\u3057\u3066\u6B69\u9053\u3092\u304D\u308C\u3044\u306B\u3057\u307E\u3059\u3002\u4F5C\u696D\u306E\u90AA\u9B54\u306B\u306A\u3089\u306A\u3044\u3088\u3046\u6C17\u3092\u3064\u3051\u3066\u611F\u8B1D\u3057\u3088\u3046\u3002"
+      title: "雪の住宅街でスコップを持って道路わきに集まる大人たち",
+      sceneDesc: "よく見ると、近所の大人が数人で協力して、みんながすべらないように歩道の雪かきをしています。屋根の雪が落ちない場所を選んで安全に作業しています。",
+      safeFeedback: "ナイス観察！みんなが安全に歩けるように雪かきをしてくれていたんだね。",
+      wrongCallHint: "よく見てみよう！事故やトラブルではなく、地域の大人が歩道の雪かきをして安全にしてくれているよ。通報はいらないね！",
+      explanation: "雪の日は地域の人が協力して歩道をきれいにします。作業の邪魔にならないよう気をつけて感謝しよう。"
     }
   ];
 
@@ -474,1239 +474,1239 @@
     {
       id: "fire_01",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "smoke_house",
-      title: "\u5BB6\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u7A93\u304B\u3089\u3001\u3082\u304F\u3082\u304F\u3068\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "家から煙が出ている",
+      sceneDesc: "住宅街の家の窓から、もくもくと煙が上がっています。",
       correctNumber: "119",
-      numberHint: "\u706B\u4E8B\u3084\u7159\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u6D88\u9632\u7F72\u306B\u3064\u306A\u304C\u308B\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "火事や煙を見つけたときは、消防署につながる「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5BB6\u304B\u3089\u7159\u304C\u51FA\u3066\u706B\u4E8B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r2", label: "\u5834\u6240\u306F\u4F4F\u5B85\u8857\u306E\u897F\u5074\u306E\u5BB6", required: true },
-        { id: "r3", label: "\u4E2D\u306B\u4EBA\u304C\u3044\u308B\u304B\u5206\u304B\u3089\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5834\u6240\u304C\u307E\u3063\u305F\u304F\u5206\u304B\u3089\u306A\u3044", required: false }
+        { id: "r1", label: "家から煙が出て火事かもしれない", required: true },
+        { id: "r2", label: "場所は住宅街の西側の家", required: true },
+        { id: "r3", label: "中に人がいるか分からない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "場所がまったく分からない", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u306B\u907F\u96E3\u3057\u3066\u5927\u4EBA\u306E\u4EBA\u306B\u3082\u77E5\u3089\u305B\u308B",
+          label: "近づかず、安全な場所に避難して大人の人にも知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7159\u3084\u706B\u306F\u6025\u306B\u5E83\u304C\u308B\u304B\u3089\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！煙や火は急に広がるから、安全な場所から助けを呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u30D0\u30B1\u30C4\u306B\u6C34\u3092\u304F\u3093\u3067\u4E00\u4EBA\u3067\u6D88\u3057\u306B\u884C\u304F",
+          label: "バケツに水をくんで一人で消しに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u3060\u3051\u3067\u706B\u306B\u8FD1\u3065\u304F\u3068\u3001\u7159\u3092\u5438\u3063\u305F\u308A\u3084\u3051\u3069\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！子どもだけで火に近づくと、煙を吸ったりやけどをするよ。"
         },
         {
           id: "a3",
-          label: "\u5BB6\u306E\u4E2D\u306B\u5165\u3063\u3066\u3060\u308C\u304B\u3044\u306A\u3044\u304B\u78BA\u304B\u3081\u308B",
+          label: "家の中に入ってだれかいないか確かめる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7159\u304C\u3053\u3082\u3063\u305F\u5EFA\u7269\u306E\u4E2D\u306B\u5165\u308B\u306E\u306F\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！煙がこもった建物の中に入るのはとても危険だよ。"
         }
       ],
-      explanation: "\u7159\u3092\u898B\u305F\u3089\u3059\u3050119\u756A\uFF01\u5834\u6240\u30FB\u72B6\u6CC1\u30FB\u4EBA\u306E\u6709\u7121\u30FB\u805E\u304B\u308C\u305F\u9023\u7D61\u5148\u3092\u4F1D\u3048\u3001\u81EA\u5206\u306F\u8FD1\u3065\u304B\u305A\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+      explanation: "煙を見たらすぐ119番！場所・状況・人の有無・聞かれた連絡先を伝え、自分は近づかず安全な場所へ避難しよう。"
     },
     {
       id: "fire_02",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "fire_house",
-      title: "\u4F4F\u5B85\u304B\u3089\u708E\u304C\u898B\u3048\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E2\u968E\u5EFA\u3066\u306E\u5BB6\u304B\u3089\u8D64\u3044\u708E\u3068\u9ED2\u3044\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "住宅から炎が見えている",
+      sceneDesc: "住宅街の2階建ての家から赤い炎と黒い煙が上がっています！",
       correctNumber: "119",
-      numberHint: "\u706B\u4E8B\u306E\u3068\u304D\u306F\u3001\u3059\u3050\u306B\u6D88\u9632\u8ECA\u3092\u547C\u3079\u308B\u300C119\u756A\u300D\u306B\u304B\u3051\u3088\u3046\uFF01",
+      numberHint: "火事のときは、すぐに消防車を呼べる「119番」にかけよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u4F4F\u5B85\u304B\u3089\u708E\u3068\u9ED2\u3044\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5357\u5074\u306E\u5BB6", required: true },
-        { id: "r3", label: "\u9003\u3052\u9045\u308C\u305F\u4EBA\u304C\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u805E\u304B\u308C\u305F\u81EA\u5206\u306E\u540D\u524D\u30FB\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6628\u65E5\u306E\u5929\u6C17\u306B\u3064\u3044\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "住宅から炎と黒い煙が出ている", required: true },
+        { id: "r2", label: "住宅街の南側の家", required: true },
+        { id: "r3", label: "逃げ遅れた人がいるかもしれない", required: true },
+        { id: "r4", label: "聞かれた自分の名前・連絡先を伝える", required: true },
+        { id: "r5", label: "昨日の天気について伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u98A8\u4E0A\uFF08\u7159\u304C\u6765\u306A\u3044\u65B9\uFF09\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u5468\u56F2\u306B\u300C\u706B\u4E8B\u3060\uFF01\u300D\u3068\u77E5\u3089\u305B\u308B",
+          label: "風上（煙が来ない方）の安全な場所へ離れ、周囲に「火事だ！」と知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u7159\u3092\u907F\u3051\u306A\u304C\u3089\u5468\u308A\u306E\u4EBA\u306B\u3082\u77E5\u3089\u305B\u308B\u306E\u304C\u5B89\u5168\u3060\u3088\u3002"
+          feedback: "大正解！煙を避けながら周りの人にも知らせるのが安全だよ。"
         },
         {
           id: "a2",
-          label: "\u30B9\u30DE\u30DB\u3067\u8FD1\u304F\u304B\u3089\u5199\u771F\u3092\u64AE\u308B",
+          label: "スマホで近くから写真を撮る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u706B\u306E\u7C89\u3084\u7206\u767A\u3001\u6D88\u9632\u8ECA\u306E\u3058\u3083\u307E\u306B\u306A\u308B\u3053\u3068\u3082\u3042\u308B\u3088\u3002"
+          feedback: "きけん！火の粉や爆発、消防車のじゃまになることもあるよ。"
         },
         {
           id: "a3",
-          label: "\u5FD8\u308C\u7269\u3092\u53D6\u308A\u306B\u5EFA\u7269\u3078\u623B\u308B",
+          label: "忘れ物を取りに建物へ戻る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u547D\u304C\u3044\u3061\u3070\u3093\u5927\u5207\u3002\u7D76\u5BFE\u306B\u71C3\u3048\u3066\u3044\u308B\u5EFA\u7269\u3078\u623B\u3089\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！命がいちばん大切。絶対に燃えている建物へ戻らないで！"
         }
       ],
-      explanation: "\u708E\u304C\u898B\u3048\u308B\u5927\u304D\u306A\u706B\u4E8B\u306F\u4E00\u523B\u3092\u4E89\u3044\u307E\u3059\u3002119\u756A\u306B\u901A\u5831\u3057\u3001\u7159\u3092\u5438\u308F\u306A\u3044\u98A8\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "炎が見える大きな火事は一刻を争います。119番に通報し、煙を吸わない風上の安全な場所へ避難しましょう。"
     },
     {
       id: "fire_03",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "smoke_shop",
-      title: "\u5546\u5E97\u8857\u306E\u304A\u5E97\u304B\u3089\u7159",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u98F2\u98DF\u5E97\u306E\u63DB\u6C17\u53E3\u304B\u3089\u6FC3\u3044\u7159\u3068\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u304C\u51FA\u3066\u3044\u307E\u3059\u3002",
+      title: "商店街のお店から煙",
+      sceneDesc: "商店街の飲食店の換気口から濃い煙と焦げくさいにおいが出ています。",
       correctNumber: "119",
-      numberHint: "\u304A\u5E97\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B\u3068\u304D\u306F\u6D88\u9632\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "お店から煙が出ているときは消防の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E97\u304B\u3089\u6FC3\u3044\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u4E2D\u307B\u3069\u306E\u304A\u5E97", required: true },
-        { id: "r3", label: "\u304A\u5BA2\u3055\u3093\u304C\u5916\u3078\u907F\u96E3\u3057\u3066\u3044\u308B\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u7B54\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u5E97\u306E\u30E1\u30CB\u30E5\u30FC\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "お店から濃い煙が出ている", required: true },
+        { id: "r2", label: "商店街の中ほどのお店", required: true },
+        { id: "r3", label: "お客さんが外へ避難している様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を答える", required: true },
+        { id: "r5", label: "お店のメニューを説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u304A\u5E97\u304B\u3089\u96E2\u308C\u3066\u5B89\u5168\u306A\u5E83\u5834\u3078\u79FB\u52D5\u3057\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "お店から離れて安全な広場へ移動し、近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5546\u5E97\u8857\u306F\u304A\u5E97\u304C\u4E26\u3093\u3067\u3044\u308B\u304B\u3089\u3001\u65E9\u304F\u96E2\u308C\u3066\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "正解！商店街はお店が並んでいるから、早く離れて知らせよう。"
         },
         {
           id: "a2",
-          label: "\u5E97\u306E\u4E2D\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u706B\u5143\u3092\u3055\u304C\u3059",
+          label: "店の中をのぞき込んで火元をさがす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u708E\u304C\u5674\u304D\u51FA\u3057\u305F\u308A\u7159\u3092\u5438\u3063\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！急に炎が噴き出したり煙を吸ってしまうおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u5546\u5E97\u8857\u306E\u5165\u308A\u53E3\u306B\u7ACB\u3063\u3066\u898B\u7269\u3059\u308B",
+          label: "商店街の入り口に立って見物する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6D88\u9632\u8ECA\u306E\u901A\u308A\u9053\u3092\u3075\u3055\u3044\u3067\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！消防車の通り道をふさいでしまうよ。"
         }
       ],
-      explanation: "\u5546\u5E97\u8857\u306F\u5EFA\u7269\u304C\u8FD1\u3044\u306E\u3067\u71C3\u3048\u5E83\u304C\u308A\u3084\u3059\u3044\u3067\u3059\u3002\u3059\u3050119\u756A\u3057\u3001\u6D88\u9632\u8ECA\u304C\u901A\u308C\u308B\u3088\u3046\u306B\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "商店街は建物が近いので燃え広がりやすいです。すぐ119番し、消防車が通れるように安全な場所へ避難しましょう。"
     },
     {
       id: "fire_04",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "smoke_school",
-      title: "\u5B66\u6821\u306E\u6821\u820E\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B",
-      sceneDesc: "\u653E\u8AB2\u5F8C\u306E\u5B66\u6821\u306E\u6821\u820E\u306E\u7A93\u304B\u3089\u767D\u3044\u7159\u304C\u6D41\u308C\u51FA\u3066\u3044\u307E\u3059\u3002",
+      title: "学校の校舎から煙が出ている",
+      sceneDesc: "放課後の学校の校舎の窓から白い煙が流れ出ています。",
       correctNumber: "119",
-      numberHint: "\u5EFA\u7269\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B\u3068\u304D\u306F\u300C119\u756A\u300D\u3067\u6D88\u9632\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "建物から煙が出ているときは「119番」で消防を呼ぼう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5B66\u6821\u306E\u6821\u820E\u306E\u7A93\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5834\u6240\u306F\u5C0F\u5B66\u6821\u306E\u6821\u820E", required: true },
-        { id: "r3", label: "\u6821\u5EAD\u306B\u6570\u4EBA\u306E\u4EBA\u304C\u3044\u308B\u304C\u6821\u820E\u5185\u306F\u4E0D\u660E", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3084\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5B66\u6821\u306E\u6642\u9593\u5272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "学校の校舎の窓から煙が出ている", required: true },
+        { id: "r2", label: "場所は小学校の校舎", required: true },
+        { id: "r3", label: "校庭に数人の人がいるが校舎内は不明", required: true },
+        { id: "r4", label: "自分の名前や連絡先を伝える", required: true },
+        { id: "r5", label: "学校の時間割を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6821\u820E\u304B\u3089\u96E2\u308C\u305F\u6821\u5EAD\u306E\u7AEF\u3078\u907F\u96E3\u3057\u3001\u5148\u751F\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "校舎から離れた校庭の端へ避難し、先生や大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5E83\u3044\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3066\u3001\u3059\u3050\u5927\u4EBA\u306B\u4F1D\u3048\u3088\u3046\u3002"
+          feedback: "正解！広い安全な場所へ避難して、すぐ大人に伝えよう。"
         },
         {
           id: "a2",
-          label: "\u6559\u5BA4\u306B\u30E9\u30F3\u30C9\u30BB\u30EB\u3092\u53D6\u308A\u306B\u884C\u304F",
+          label: "教室にランドセルを取りに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8377\u7269\u3088\u308A\u3082\u547D\u304C\u5927\u5207\u3002\u6821\u820E\u306E\u4E2D\u306B\u306F\u623B\u3089\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！荷物よりも命が大切。校舎の中には戻らないで！"
         },
         {
           id: "a3",
-          label: "\u7159\u304C\u51FA\u3066\u3044\u308B\u7A93\u306E\u4E0B\u306B\u96C6\u307E\u308B",
+          label: "煙が出ている窓の下に集まる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5272\u308C\u305F\u30AC\u30E9\u30B9\u304C\u843D\u3061\u3066\u304D\u305F\u308A\u7159\u3092\u5438\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！割れたガラスが落ちてきたり煙を吸う危険があるよ。"
         }
       ],
-      explanation: "\u5B66\u6821\u3067\u7159\u3092\u898B\u305F\u3089\u3001\u5148\u751F\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066119\u756A\uFF01\u8377\u7269\u3092\u53D6\u308A\u306B\u623B\u3089\u305A\u3001\u6821\u820E\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+      explanation: "学校で煙を見たら、先生や近くの大人に知らせて119番！荷物を取りに戻らず、校舎から離れた安全な場所へ避難しよう。"
     },
     {
       id: "fire_05",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "trash_fire",
-      title: "\u516C\u5712\u306E\u30B4\u30DF\u7BB1\u304B\u3089\u706B\u304C\u51FA\u3066\u3044\u308B",
-      sceneDesc: "\u516C\u5712\u306E\u30D9\u30F3\u30C1\u6A2A\u306E\u30B4\u30DF\u7BB1\u304B\u3089\u706B\u3068\u7159\u304C\u7ACB\u3061\u4E0A\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "公園のゴミ箱から火が出ている",
+      sceneDesc: "公園のベンチ横のゴミ箱から火と煙が立ち上っています。",
       correctNumber: "119",
-      numberHint: "\u5C0F\u3055\u306A\u706B\u3067\u3082\u71C3\u3048\u5E83\u304C\u308B\u524D\u306B\u6D88\u9632\u306E\u300C119\u756A\u300D\u3078\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "小さな火でも燃え広がる前に消防の「119番」へ連絡しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u516C\u5712\u306E\u30B4\u30DF\u7BB1\u304C\u71C3\u3048\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u30D9\u30F3\u30C1\u306E\u8FD1\u304F", required: true },
-        { id: "r3", label: "\u8FD1\u304F\u306B\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u901A\u5831\u3057\u3066\u3044\u308B\u81EA\u5206\u306E\u540D\u524D\u30FB\u9023\u7D61\u5148", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u30D6\u30E9\u30F3\u30B3\u306E\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "公園のゴミ箱が燃えている", required: true },
+        { id: "r2", label: "公園のベンチの近く", required: true },
+        { id: "r3", label: "近くにけが人はいない", required: true },
+        { id: "r4", label: "通報している自分の名前・連絡先", required: true },
+        { id: "r5", label: "公園のブランコの数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u706B\u304B\u3089\u96E2\u308C\u3066\u5B89\u5168\u306A\u5834\u6240\u3078\u884C\u304D\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "火から離れて安全な場所へ行き、近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u30B4\u30DF\u7BB1\u306E\u4E2D\u306B\u306F\u30B9\u30D7\u30EC\u30FC\u7F36\u306A\u3069\u7834\u88C2\u3059\u308B\u3082\u306E\u304C\u3042\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u3088\u3002"
+          feedback: "正解！ゴミ箱の中にはスプレー缶など破裂するものがあるかもしれないよ。"
         },
         {
           id: "a2",
-          label: "\u8DB3\u3067\u8E0F\u307F\u6D88\u305D\u3046\u3068\u3059\u308B",
+          label: "足で踏み消そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9774\u3084\u670D\u306B\u706B\u304C\u79FB\u3063\u305F\u308A\u3001\u4E2D\u8EAB\u304C\u7834\u88C2\u3057\u3066\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！靴や服に火が移ったり、中身が破裂してけがをするよ。"
         },
         {
           id: "a3",
-          label: "\u305D\u306E\u3046\u3061\u6D88\u3048\u308B\u3068\u601D\u3063\u3066\u653E\u3063\u3066\u304A\u304F",
+          label: "そのうち消えると思って放っておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u98A8\u3067\u843D\u3061\u8449\u3084\u6728\u306B\u71C3\u3048\u5E83\u304C\u308B\u3068\u5927\u304D\u306A\u706B\u4E8B\u306B\u306A\u308B\u3088\u3002"
+          feedback: "きけん！風で落ち葉や木に燃え広がると大きな火事になるよ。"
         }
       ],
-      explanation: "\u30B4\u30DF\u7BB1\u306E\u706B\u306F\u4E2D\u306E\u30B9\u30D7\u30EC\u30FC\u7F36\u306A\u3069\u304C\u7834\u88C2\u3059\u308B\u5371\u967A\u3082\u3042\u308A\u307E\u3059\u3002\u8FD1\u3065\u304B\u305A119\u756A\u3057\u3001\u5468\u56F2\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "ゴミ箱の火は中のスプレー缶などが破裂する危険もあります。近づかず119番し、周囲の大人に知らせましょう。"
     },
     {
       id: "fire_06",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "forest_fire",
-      title: "\u88CF\u5C71\u304B\u3089\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u8857\u306E\u5317\u897F\u306B\u3042\u308B\u88CF\u5C71\u306E\u6728\u3005\u304B\u3089\u3001\u5927\u304D\u306A\u7159\u304C\u7ACB\u3061\u4E0A\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "裏山から煙が上がっている",
+      sceneDesc: "街の北西にある裏山の木々から、大きな煙が立ち上っています！",
       correctNumber: "119",
-      numberHint: "\u5C71\u3084\u6797\u306E\u706B\u4E8B\u3082\u3001\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3059\u308B\u3088\uFF01",
+      numberHint: "山や林の火事も、消防の「119番」に通報するよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u88CF\u5C71\u306E\u6797\u304B\u3089\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5317\u897F\u306B\u3042\u308B\u88CF\u5C71", required: true },
-        { id: "r3", label: "\u5C71\u306E\u4E2D\u306B\u4EBA\u304C\u3044\u308B\u304B\u5206\u304B\u3089\u306A\u3044", required: true },
-        { id: "r4", label: "\u805E\u304B\u308C\u305F\u81EA\u5206\u306E\u540D\u524D\u30FB\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8ECA\u306E\u53F0\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "裏山の林から煙が上がっている", required: true },
+        { id: "r2", label: "街の北西にある裏山", required: true },
+        { id: "r3", label: "山の中に人がいるか分からない", required: true },
+        { id: "r4", label: "聞かれた自分の名前・連絡先を伝える", required: true },
+        { id: "r5", label: "車の台数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5C71\u306B\u306F\u8FD1\u3065\u304B\u305A\u3001\u8857\u306E\u5B89\u5168\u306A\u5834\u6240\u306B\u3044\u308B",
+          label: "山には近づかず、街の安全な場所にいる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5C71\u6797\u706B\u707D\u306F\u98A8\u3067\u6025\u306B\u5E83\u304C\u308B\u304B\u3089\u3001\u7D76\u5BFE\u306B\u5C71\u3078\u8FD1\u3065\u304B\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！山林火災は風で急に広がるから、絶対に山へ近づかないでね。"
         },
         {
           id: "a2",
-          label: "\u3069\u3053\u304C\u71C3\u3048\u3066\u3044\u308B\u304B\u5C71\u9053\u3092\u767B\u3063\u3066\u898B\u306B\u884C\u304F",
+          label: "どこが燃えているか山道を登って見に行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7159\u306B\u5DFB\u304B\u308C\u305F\u308A\u3001\u706B\u306B\u56F2\u307E\u308C\u3066\u9003\u3052\u3089\u308C\u306A\u304F\u306A\u308B\u3088\u3002"
+          feedback: "きけん！煙に巻かれたり、火に囲まれて逃げられなくなるよ。"
         },
         {
           id: "a3",
-          label: "\u843D\u3061\u8449\u3092\u96C6\u3081\u3066\u706B\u3092\u6B62\u3081\u3088\u3046\u3068\u3059\u308B",
+          label: "落ち葉を集めて火を止めようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u3060\u3051\u3067\u5C71\u706B\u4E8B\u306B\u8FD1\u3065\u304F\u306E\u306F\u7D76\u5BFE\u306B\u3060\u3081\u3060\u3088\u3002"
+          feedback: "きけん！子どもだけで山火事に近づくのは絶対にだめだよ。"
         }
       ],
-      explanation: "\u5C71\u6797\u706B\u707D\u306F\u4E7E\u71E5\u3084\u98A8\u3067\u4E00\u6C17\u306B\u5E83\u304C\u308A\u307E\u3059\u3002\u9060\u304F\u304B\u3089\u3067\u3082\u7159\u3092\u898B\u3064\u3051\u305F\u3089\u3059\u3050119\u756A\u3057\u3001\u5C71\u306B\u306F\u8FD1\u3065\u304B\u306A\u3044\u3088\u3046\u306B\u3057\u3088\u3046\u3002"
+      explanation: "山林火災は乾燥や風で一気に広がります。遠くからでも煙を見つけたらすぐ119番し、山には近づかないようにしよう。"
     },
     {
       id: "fire_07",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "grass_fire",
-      title: "\u99C5\u8FD1\u304F\u306E\u7A7A\u304D\u5730\u3067\u67AF\u308C\u8349\u304C\u71C3\u3048\u3066\u3044\u308B",
-      sceneDesc: "\u99C5\u524D\u306E\u7A7A\u304D\u5730\u3067\u67AF\u308C\u8349\u304B\u3089\u706B\u304C\u51FA\u3066\u3001\u98A8\u3067\u5C11\u3057\u305A\u3064\u5E83\u304C\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "駅近くの空き地で枯れ草が燃えている",
+      sceneDesc: "駅前の空き地で枯れ草から火が出て、風で少しずつ広がっています。",
       correctNumber: "119",
-      numberHint: "\u67AF\u308C\u8349\u304C\u71C3\u3048\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u65E9\u304F\u300C119\u756A\u300D\u3067\u6D88\u9632\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "枯れ草が燃えているときは、早く「119番」で消防を呼ぼう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u7A7A\u304D\u5730\u306E\u67AF\u308C\u8349\u304C\u71C3\u3048\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u3059\u3050\u8FD1\u304F\u306E\u7A7A\u304D\u5730", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u898B\u3048\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96FB\u8ECA\u306E\u51FA\u767A\u6642\u523B\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "空き地の枯れ草が燃えている", required: true },
+        { id: "r2", label: "駅のすぐ近くの空き地", required: true },
+        { id: "r3", label: "今のところけが人は見えない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "電車の出発時刻を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u98A8\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "風上の安全な場所へ離れ、駅員さんや大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u99C5\u54E1\u3055\u3093\u306A\u3069\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u3082\u4F1D\u3048\u308B\u3068\u5B89\u5168\u306B\u8A98\u5C0E\u3057\u3066\u3082\u3089\u3048\u308B\u3088\u3002"
+          feedback: "正解！駅員さんなど近くの大人にも伝えると安全に誘導してもらえるよ。"
         },
         {
           id: "a2",
-          label: "\u6728\u306E\u679D\u3067\u706B\u3092\u305F\u305F\u3044\u3066\u6D88\u305D\u3046\u3068\u3059\u308B",
+          label: "木の枝で火をたたいて消そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u706B\u306E\u7C89\u304C\u98DB\u3093\u3067\u670D\u306B\u71C3\u3048\u79FB\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！火の粉が飛んで服に燃え移るおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u7A7A\u304D\u5730\u306E\u3059\u3050\u305D\u3070\u3067\u7ACB\u3061\u6B62\u307E\u3063\u3066\u898B\u3066\u3044\u308B",
+          label: "空き地のすぐそばで立ち止まって見ている",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u98A8\u5411\u304D\u304C\u5909\u308F\u308B\u3068\u6025\u306B\u7159\u3084\u708E\u304C\u3053\u3061\u3089\u306B\u6765\u308B\u3088\u3002"
+          feedback: "きけん！風向きが変わると急に煙や炎がこちらに来るよ。"
         }
       ],
-      explanation: "\u67AF\u308C\u8349\u706B\u707D\u306F\u98A8\u306B\u3042\u304A\u3089\u308C\u308B\u3068\u4EBA\u306E\u8D70\u308B\u901F\u3055\u3088\u308A\u65E9\u304F\u5E83\u304C\u308B\u3053\u3068\u304C\u3042\u308A\u307E\u3059\u3002\u3059\u3050119\u756A\u3057\u3001\u98A8\u4E0A\u3078\u907F\u96E3\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "枯れ草火災は風にあおられると人の走る速さより早く広がることがあります。すぐ119番し、風上へ避難しましょう。"
     },
     {
       id: "fire_08",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "smoke_house",
-      title: "\u7269\u7F6E\u304B\u3089\u7159\u3068\u30D1\u30C1\u30D1\u30C1\u97F3",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u5EAD\u306B\u3042\u308B\u7269\u7F6E\u304B\u3089\u7159\u304C\u51FA\u3066\u3001\u30D1\u30C1\u30D1\u30C1\u3068\u97F3\u304C\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "物置から煙とパチパチ音",
+      sceneDesc: "住宅街の家の庭にある物置から煙が出て、パチパチと音がしています。",
       correctNumber: "119",
-      numberHint: "\u7159\u3068\u30D1\u30C1\u30D1\u30C1\u97F3\u304C\u3059\u308B\u3068\u304D\u306F\u706B\u4E8B\u306E\u30B5\u30A4\u30F3\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\u3002",
+      numberHint: "煙とパチパチ音がするときは火事のサイン！すぐ「119番」だよ。",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5EAD\u306E\u7269\u7F6E\u304B\u3089\u7159\u3068\u71C3\u3048\u308B\u97F3\u304C\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u5EAD", required: true },
-        { id: "r3", label: "\u5BB6\u306E\u4EBA\u304C\u307E\u3060\u6C17\u3065\u3044\u3066\u3044\u306A\u3044\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5BB6\u306E\u5C4B\u6839\u306E\u8272\u306F\u5206\u304B\u3089\u306A\u3044\u3068\u7B54\u3048\u308B", required: false }
+        { id: "r1", label: "庭の物置から煙と燃える音がしている", required: true },
+        { id: "r2", label: "住宅街の家の庭", required: true },
+        { id: "r3", label: "家の人がまだ気づいていないかもしれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "家の屋根の色は分からないと答える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u8DDD\u96E2\u3092\u4FDD\u3063\u3066\u5927\u304D\u306A\u58F0\u3067\u5468\u56F2\u306B\u77E5\u3089\u305B\u308B",
+          label: "安全な距離を保って大きな声で周囲に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8FD1\u3065\u304D\u3059\u304E\u305A\u3001\u5927\u304D\u306A\u58F0\u3067\u5927\u4EBA\u3084\u8FD1\u6240\u306E\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "正解！近づきすぎず、大きな声で大人や近所の人に知らせよう。"
         },
         {
           id: "a2",
-          label: "\u7269\u7F6E\u306E\u30C9\u30A2\u3092\u958B\u3051\u3066\u4E2D\u3092\u78BA\u8A8D\u3059\u308B",
+          label: "物置のドアを開けて中を確認する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u7A7A\u6C17\u304C\u5165\u308B\u3068\u708E\u304C\u4E00\u6C17\u306B\u5674\u304D\u51FA\u3059\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！急に空気が入ると炎が一気に噴き出すことがあるよ。"
         },
         {
           id: "a3",
-          label: "\u5EAD\u306E\u30DB\u30FC\u30B9\u3067\u6C34\u3092\u304B\u3051\u306B\u8FD1\u3065\u304F",
+          label: "庭のホースで水をかけに近づく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7269\u7F6E\u306E\u4E2D\u306B\u706F\u6CB9\u3084\u5857\u6599\u304C\u3042\u308B\u3068\u5371\u967A\u3002\u5B50\u3069\u3082\u3060\u3051\u3067\u8FD1\u3065\u304B\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！物置の中に灯油や塗料があると危険。子どもだけで近づかないで！"
         }
       ],
-      explanation: "\u9589\u3058\u3089\u308C\u305F\u7269\u7F6E\u306E\u30C9\u30A2\u3092\u958B\u3051\u308B\u3068\u3001\u7A7A\u6C17\u304C\u5165\u3063\u3066\u6025\u306B\u71C3\u3048\u4E0A\u304C\u308B\u3053\u3068\u304C\u3042\u308A\u307E\u3059\u3002119\u756A\u3057\u3066\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "閉じられた物置のドアを開けると、空気が入って急に燃え上がることがあります。119番して安全な場所から知らせよう。"
     },
     {
       id: "fire_09",
       category: "fire",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "spark_pole",
-      title: "\u304A\u5E97\u306E\u770B\u677F\u4ED8\u8FD1\u304B\u3089\u706B\u82B1\u3068\u7159",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u304A\u5E97\u306E\u770B\u677F\u306E\u914D\u7DDA\u304B\u3089\u30D0\u30C1\u30D0\u30C1\u3068\u706B\u82B1\u304C\u98DB\u3073\u3001\u7159\u304C\u51FA\u3066\u3044\u307E\u3059\u3002",
+      title: "お店の看板付近から火花と煙",
+      sceneDesc: "商店街のお店の看板の配線からバチバチと火花が飛び、煙が出ています。",
       correctNumber: "119",
-      numberHint: "\u706B\u82B1\u3068\u7159\u304C\u51FA\u3066\u3044\u308B\u3068\u304D\u306F\u96FB\u6C17\u706B\u707D\u306E\u5371\u967A\uFF01\u307E\u305A\u300C119\u756A\u300D\u3060\u3088\u3002",
+      numberHint: "火花と煙が出ているときは電気火災の危険！まず「119番」だよ。",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u770B\u677F\u306E\u914D\u7DDA\u304B\u3089\u706B\u82B1\u3068\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u6771\u5074\u306E\u304A\u5E97", required: true },
-        { id: "r3", label: "\u901A\u884C\u4EBA\u306F\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u306A\u3057", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u7B54\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u5E97\u306E\u55B6\u696D\u6642\u9593\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "看板の配線から火花と煙が出ている", required: true },
+        { id: "r2", label: "商店街の東側のお店", required: true },
+        { id: "r3", label: "通行人は今のところけがなし", required: true },
+        { id: "r4", label: "自分の名前と連絡先を答える", required: true },
+        { id: "r5", label: "お店の営業時間だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u770B\u677F\u306E\u4E0B\u304B\u3089\u96E2\u308C\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u8FD1\u3065\u304B\u306A\u3044\u3088\u3046\u77E5\u3089\u305B\u308B",
+          label: "看板の下から離れ、周りの人にも近づかないよう知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u611F\u96FB\u3084\u843D\u4E0B\u7269\u306E\u5371\u967A\u3082\u3042\u308B\u304B\u3089\u3001\u3057\u3063\u304B\u308A\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！感電や落下物の危険もあるから、しっかり離れよう。"
         },
         {
           id: "a2",
-          label: "\u6C34\u3092\u304B\u3051\u3066\u706B\u82B1\u3092\u6B62\u3081\u3088\u3046\u3068\u3059\u308B",
+          label: "水をかけて火花を止めようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u96FB\u6C17\u306E\u706B\u4E8B\u306B\u6C34\u3092\u304B\u3051\u308B\u3068\u611F\u96FB\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\uFF01"
+          feedback: "きけん！電気の火事に水をかけると感電するおそれがあるよ！"
         },
         {
           id: "a3",
-          label: "\u914D\u7DDA\u3092\u68D2\u3067\u3064\u3064\u3044\u3066\u307F\u308B",
+          label: "配線を棒でつついてみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7D76\u5BFE\u306B\u96FB\u6C17\u306E\u7DDA\u3084\u770B\u677F\u306B\u89E6\u308C\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "きけん！絶対に電気の線や看板に触れてはいけないよ。"
         }
       ],
-      explanation: "\u96FB\u6C17\u306E\u706B\u82B1\u3084\u7159\u306B\u306F\u7D76\u5BFE\u306B\u6C34\u3092\u304B\u3051\u305F\u308A\u89E6\u3063\u305F\u308A\u3057\u3066\u306F\u3044\u3051\u307E\u305B\u3093\u3002\u3059\u3050119\u756A\u3057\u3001\u5468\u56F2\u306E\u4EBA\u3068\u4E00\u7DD2\u306B\u96E2\u308C\u307E\u3057\u3087\u3046\u3002"
+      explanation: "電気の火花や煙には絶対に水をかけたり触ったりしてはいけません。すぐ119番し、周囲の人と一緒に離れましょう。"
     },
     {
       id: "fire_10",
       category: "fire",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "fire_house",
-      title: "\u30D9\u30E9\u30F3\u30C0\u304B\u3089\u9ED2\u3044\u7159\u304C\u51FA\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E2\u968E\u30D9\u30E9\u30F3\u30C0\u304B\u3089\u9ED2\u3044\u7159\u304C\u4E0A\u304C\u308A\u3001\u6D17\u6FEF\u7269\u304C\u71C3\u3048\u59CB\u3081\u3066\u3044\u307E\u3059\u3002",
+      title: "ベランダから黒い煙が出ている",
+      sceneDesc: "住宅街の2階ベランダから黒い煙が上がり、洗濯物が燃え始めています。",
       correctNumber: "119",
-      numberHint: "\u706B\u3068\u9ED2\u3044\u7159\u304C\u898B\u3048\u305F\u3089\u8FF7\u308F\u305A\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "火と黒い煙が見えたら迷わず消防の「119番」に通報しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "2\u968E\u30D9\u30E9\u30F3\u30C0\u304B\u3089\u9ED2\u3044\u7159\u3068\u706B\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u89D2\u306E\u5BB6\u306E2\u968E", required: true },
-        { id: "r3", label: "\u5BB6\u306E\u4E2D\u306B\u4EBA\u304C\u3044\u308B\u304B\u5206\u304B\u3089\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6D17\u6FEF\u7269\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "2階ベランダから黒い煙と火が出ている", required: true },
+        { id: "r2", label: "住宅街の角の家の2階", required: true },
+        { id: "r3", label: "家の中に人がいるか分からない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "洗濯物の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u9053\u8DEF\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "道路の安全な場所へ離れ、近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u71C3\u3048\u305F\u7269\u304C\u843D\u3061\u3066\u304F\u308B\u3053\u3068\u3082\u3042\u308B\u304B\u3089\u3001\u5EFA\u7269\u304B\u3089\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！燃えた物が落ちてくることもあるから、建物から離れよう。"
         },
         {
           id: "a2",
-          label: "\u30D9\u30E9\u30F3\u30C0\u306E\u4E0B\u306B\u7ACB\u3063\u3066\u5927\u58F0\u3067\u547C\u3073\u7D9A\u3051\u308B",
+          label: "ベランダの下に立って大声で呼び続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u71C3\u3048\u3066\u3044\u308B\u7269\u304C\u771F\u4E0B\u306B\u843D\u3061\u3066\u304F\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！燃えている物が真下に落ちてくる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u7384\u95A2\u304B\u3089\u4E2D\u306B\u5165\u3063\u3066\u69D8\u5B50\u3092\u898B\u308B",
+          label: "玄関から中に入って様子を見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7159\u304C\u5145\u6E80\u3057\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u4E2D\u306B\u5165\u3089\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！煙が充満しているかもしれないから中に入らないで！"
         }
       ],
-      explanation: "2\u968E\u304B\u3089\u306E\u706B\u4E8B\u3067\u306F\u71C3\u3048\u305F\u7269\u304C\u843D\u3061\u3066\u304F\u308B\u5371\u967A\u3082\u3042\u308A\u307E\u3059\u3002\u5EFA\u7269\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3067119\u756A\u3057\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "2階からの火事では燃えた物が落ちてくる危険もあります。建物から離れた安全な場所で119番し、大人に知らせましょう。"
     },
     {
       id: "fire_11",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "exhaust_smoke",
       subtle: true,
-      title: "\u5BB6\u306E\u63DB\u6C17\u6247\u304B\u3089\u9ED2\u3044\u6CB9\u7159\u3068\u30D1\u30C1\u30D1\u30C1\u97F3",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u63DB\u6C17\u6247\u304B\u3089\u666E\u901A\u306E\u6599\u7406\u306E\u6E6F\u6C17\u3068\u306F\u3061\u304C\u3046\u9ED2\u3044\u7159\u304C\u51FA\u3066\u3044\u3066\u3001\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u3068\u30D1\u30C1\u30D1\u30C1\u97F3\u304C\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "家の換気扇から黒い油煙とパチパチ音",
+      sceneDesc: "よく見ると、住宅街の家の換気扇から普通の料理の湯気とはちがう黒い煙が出ていて、焦げくさいにおいとパチパチ音がしています！",
       correctNumber: "119",
-      numberHint: "\u6599\u7406\u306E\u767D\u3044\u6E6F\u6C17\u3067\u306F\u306A\u304F\u3001\u9ED2\u3044\u7159\u3084\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u304C\u3059\u308B\u3068\u304D\u306F\u706B\u4E8B\u306E\u30B5\u30A4\u30F3\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\u3002",
+      numberHint: "料理の白い湯気ではなく、黒い煙や焦げくさいにおいがするときは火事のサイン！すぐ「119番」だよ。",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5BB6\u306E\u63DB\u6C17\u6247\u304B\u3089\u9ED2\u3044\u7159\u3068\u7126\u3052\u305F\u306B\u304A\u3044\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5317\u5074\u306E\u5BB6", required: true },
-        { id: "r3", label: "\u5BB6\u306E\u4E2D\u306B\u4EBA\u304C\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6599\u7406\u306E\u30EC\u30B7\u30D4\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "家の換気扇から黒い煙と焦げたにおいが出ている", required: true },
+        { id: "r2", label: "住宅街の北側の家", required: true },
+        { id: "r3", label: "家の中に人がいるかもしれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "料理のレシピを予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u300C\u706B\u4E8B\u304B\u3082\u3057\u308C\u306A\u3044\uFF01\u300D\u3068\u77E5\u3089\u305B\u308B",
+          label: "近づかず安全な場所へ離れ、近くの大人に「火事かもしれない！」と知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u53F0\u6240\u306E\u6CB9\u706B\u707D\u306F\u6025\u306B\u5927\u304D\u304F\u306A\u308B\u304B\u3089\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3068\u6D88\u9632\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！台所の油火災は急に大きくなるから、安全な場所から大人と消防を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u5BB6\u306E\u30C9\u30A2\u3092\u958B\u3051\u3066\u53F0\u6240\u3092\u306E\u305E\u304D\u8FBC\u3080",
+          label: "家のドアを開けて台所をのぞき込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u708E\u3084\u6FC3\u3044\u7159\u304C\u5674\u304D\u51FA\u3059\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！急に炎や濃い煙が噴き出すことがあるよ。"
         },
         {
           id: "a3",
-          label: "\u6599\u7406\u306E\u7159\u3060\u3068\u601D\u3044\u8FBC\u3093\u3067\u305D\u306E\u307E\u307E\u5E30\u308B",
+          label: "料理の煙だと思い込んでそのまま帰る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9ED2\u3044\u7159\u3084\u7126\u3052\u305F\u306B\u304A\u3044\u306F\u706B\u4E8B\u306E\u5927\u4E8B\u306A\u30B5\u30A4\u30F3\u3060\u3088\u3002"
+          feedback: "きけん！黒い煙や焦げたにおいは火事の大事なサインだよ。"
         }
       ],
-      explanation: "\u767D\u3044\u6E6F\u6C17\u3068\u3061\u304C\u3044\u3001\u9ED2\u304F\u6FC3\u3044\u7159\u3084\u30D1\u30C1\u30D1\u30C1\u97F3\u30FB\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u306F\u706B\u4E8B\u306E\u30B5\u30A4\u30F3\u3002\u898B\u3064\u3051\u305F\u3089\u3059\u3050119\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "白い湯気とちがい、黒く濃い煙やパチパチ音・焦げくさいにおいは火事のサイン。見つけたらすぐ119番しましょう。"
     },
     {
       id: "fire_12",
       category: "fire",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "lab_smoke",
       subtle: true,
-      title: "\u5B66\u6821\u306E\u7406\u79D1\u5BA4\u306E\u7A93\u304B\u3089\u304D\u3044\u308D\u3063\u307D\u3044\u7159",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5B66\u6821\u306E\u6821\u820E\u306E\u7406\u79D1\u5BA4\u3089\u3057\u3044\u7A93\u304B\u3089\u3001\u3075\u3060\u3093\u306F\u898B\u306A\u3044\u304D\u3044\u308D\u3063\u307D\u3044\u7159\u304C\u6D41\u308C\u51FA\u3066\u3001\u4E2D\u3067\u8B66\u5831\u97F3\u304C\u9CF4\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "学校の理科室の窓からきいろっぽい煙",
+      sceneDesc: "よく見ると、学校の校舎の理科室らしい窓から、ふだんは見ないきいろっぽい煙が流れ出て、中で警報音が鳴っています！",
       correctNumber: "119",
-      numberHint: "\u5EFA\u7269\u304B\u3089\u7570\u5E38\u306A\u7159\u3068\u8B66\u5831\u97F3\u304C\u51FA\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u6D88\u9632\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "建物から異常な煙と警報音が出ているときは、消防の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5B66\u6821\u306E\u7406\u79D1\u5BA4\u306E\u7A93\u304B\u3089\u304D\u3044\u308D\u3063\u307D\u3044\u7159\u304C\u51FA\u3066\u8B66\u5831\u304C\u9CF4\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6821\u820E\u306E2\u968E\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u4E2D\u306B\u4EBA\u304C\u6B8B\u3063\u3066\u3044\u308B\u304B\u5206\u304B\u3089\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7406\u79D1\u306E\u30C6\u30B9\u30C8\u306E\u70B9\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "学校の理科室の窓からきいろっぽい煙が出て警報が鳴っている", required: true },
+        { id: "r2", label: "小学校の校舎の2階あたり", required: true },
+        { id: "r3", label: "中に人が残っているか分からない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "理科のテストの点数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7159\u3092\u5438\u308F\u306A\u3044\u3088\u3046\u98A8\u4E0A\u306E\u6821\u5EAD\u3078\u96E2\u308C\u3001\u3059\u3050\u5148\u751F\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "煙を吸わないよう風上の校庭へ離れ、すぐ先生や大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u85AC\u54C1\u306E\u7159\u306F\u4F53\u306B\u60AA\u3044\u3053\u3068\u3082\u3042\u308B\u304B\u3089\u3001\u7D76\u5BFE\u306B\u5438\u3044\u8FBC\u307E\u306A\u3044\u3088\u3046\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！薬品の煙は体に悪いこともあるから、絶対に吸い込まないよう離れよう。"
         },
         {
           id: "a2",
-          label: "\u3069\u3093\u306A\u5B9F\u9A13\u304B\u898B\u306B\u7406\u79D1\u5BA4\u307E\u3067\u884C\u304F",
+          label: "どんな実験か見に理科室まで行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u85AC\u54C1\u306E\u7159\u3084\u706B\u3067\u4F53\u3092\u50B7\u3081\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！薬品の煙や火で体を傷めるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u7A93\u306E\u771F\u4E0B\u306B\u7ACB\u3063\u3066\u306B\u304A\u3044\u3092\u304B\u3044\u3067\u307F\u308B",
+          label: "窓の真下に立ってにおいをかいでみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6709\u6BD2\u306A\u7159\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u7D76\u5BFE\u306B\u306B\u304A\u3044\u3092\u304B\u3044\u3067\u306F\u3060\u3081\u3060\u3088\u3002"
+          feedback: "きけん！有毒な煙かもしれないから絶対ににおいをかいではだめだよ。"
         }
       ],
-      explanation: "\u7406\u79D1\u5BA4\u306A\u3069\u304B\u3089\u306E\u7570\u5E38\u306A\u7159\u3084\u8B66\u5831\u97F3\u3092\u898B\u805E\u304D\u3057\u305F\u3089\u3001\u7159\u3092\u5438\u308F\u306A\u3044\u98A8\u4E0A\u3078\u96E2\u308C\u3066\u5148\u751F\u3068119\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "理科室などからの異常な煙や警報音を見聞きしたら、煙を吸わない風上へ離れて先生と119番に知らせましょう。"
     },
     {
       id: "fire_13",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "kitchen_oil_fire",
-      title: "\u304A\u5F01\u5F53\u5C4B\u3055\u3093\u306E\u53A8\u623F\u3067\u934B\u304B\u3089\u708E",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u304A\u5F01\u5F53\u5C4B\u3055\u3093\u306E\u5965\u3067\u3001\u63DA\u3052\u7269\u306E\u934B\u304B\u3089\u5927\u304D\u306A\u708E\u304C\u4E0A\u304C\u3063\u3066\u5E97\u54E1\u3055\u3093\u304C\u614C\u3066\u3066\u3044\u307E\u3059\uFF01",
+      title: "お弁当屋さんの厨房で鍋から炎",
+      sceneDesc: "商店街のお弁当屋さんの奥で、揚げ物の鍋から大きな炎が上がって店員さんが慌てています！",
       correctNumber: "119",
-      numberHint: "\u304A\u5E97\u306E\u934B\u304B\u3089\u708E\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B\u706B\u4E8B\u306F\u3001\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "お店の鍋から炎が上がっている火事は、すぐ消防の「119番」を呼ぼう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5F01\u5F53\u5C4B\u3055\u3093\u306E\u53A8\u623F\u3067\u6CB9\u306E\u934B\u304B\u3089\u708E\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u4E2D\u307B\u3069\u306E\u304A\u5F01\u5F53\u5C4B\u3055\u3093", required: true },
-        { id: "r3", label: "\u304A\u5E97\u306E\u4EBA\u304C\u5916\u3078\u51FA\u3088\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304B\u3089\u3042\u3052\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お弁当屋さんの厨房で油の鍋から炎が上がっている", required: true },
+        { id: "r2", label: "商店街の中ほどのお弁当屋さん", required: true },
+        { id: "r3", label: "お店の人が外へ出ようとしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "からあげの値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u304A\u5E97\u304B\u3089\u96E2\u308C\u3066\u5B89\u5168\u306A\u5E83\u5834\u3078\u79FB\u52D5\u3057\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u77E5\u3089\u305B\u308B",
+          label: "お店から離れて安全な広場へ移動し、周りの人にも知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u6CB9\u306E\u706B\u4E8B\u306F\u4E00\u6C17\u306B\u71C3\u3048\u4E0A\u304C\u308B\u304B\u3089\u3001\u5B50\u3069\u3082\u306F\u3059\u3050\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！油の火事は一気に燃え上がるから、子どもはすぐ離れよう。"
         },
         {
           id: "a2",
-          label: "\u30B3\u30C3\u30D7\u3084\u30D0\u30B1\u30C4\u306E\u6C34\u3092\u6CB9\u306E\u934B\u306B\u304B\u3051\u306B\u884C\u304F",
+          label: "コップやバケツの水を油の鍋にかけに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u71C3\u3048\u3066\u3044\u308B\u6CB9\u306B\u6C34\u3092\u304B\u3051\u308B\u3068\u708E\u304C\u7206\u767A\u7684\u306B\u5E83\u304C\u3063\u3066\u5927\u3084\u3051\u3069\u3059\u308B\u3088\uFF01"
+          feedback: "きけん！燃えている油に水をかけると炎が爆発的に広がって大やけどするよ！"
         },
         {
           id: "a3",
-          label: "\u304A\u5E97\u306E\u5165\u308A\u53E3\u3067\u7ACB\u3061\u6B62\u307E\u3063\u3066\u306E\u305E\u304D\u898B\u308B",
+          label: "お店の入り口で立ち止まってのぞき見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u907F\u96E3\u3059\u308B\u4EBA\u3084\u6D88\u9632\u968A\u306E\u3058\u3083\u307E\u306B\u306A\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！避難する人や消防隊のじゃまになってしまうよ。"
         }
       ],
-      explanation: "\u71C3\u3048\u3066\u3044\u308B\u6CB9\u306B\u6C34\u3092\u304B\u3051\u308B\u3068\u708E\u304C\u4E00\u6C17\u306B\u5927\u304D\u304F\u306A\u308B\u306E\u3067\u7D76\u5BFE\u306B\u30C0\u30E1\uFF01\u3059\u3050119\u756A\u3057\u3001\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "燃えている油に水をかけると炎が一気に大きくなるので絶対にダメ！すぐ119番し、安全な場所へ避難しましょう。"
     },
     {
       id: "fire_14",
       category: "fire",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "bbq_wildfire",
-      title: "\u6CB3\u5DDD\u6577\u306E\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306E\u706B\u304C\u8349\u306B\u71C3\u3048\u79FB\u3063\u305F",
-      sceneDesc: "\u6CB3\u5DDD\u6577\u306E\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306E\u706B\u306E\u7C89\u304C\u98A8\u3067\u98DB\u3073\u3001\u307E\u308F\u308A\u306E\u4E7E\u3044\u305F\u8349\u3080\u3089\u306B\u71C3\u3048\u79FB\u3063\u3066\u708E\u304C\u5E83\u304C\u308A\u59CB\u3081\u3066\u3044\u307E\u3059\uFF01",
+      title: "河川敷のバーベキューの火が草に燃え移った",
+      sceneDesc: "河川敷のバーベキューの火の粉が風で飛び、まわりの乾いた草むらに燃え移って炎が広がり始めています！",
       correctNumber: "119",
-      numberHint: "\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3067\u3082\u8349\u3080\u3089\u306B\u71C3\u3048\u79FB\u3063\u3066\u5E83\u304C\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u706B\u4E8B\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "バーベキューでも草むらに燃え移って広がっているときは火事！すぐ「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306E\u706B\u304C\u6CB3\u5DDD\u6577\u306E\u8349\u306B\u71C3\u3048\u79FB\u3063\u3066\u5E83\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5DDD\u306E\u6A4B\u306E\u8FD1\u304F\u306E\u6CB3\u5DDD\u6577", required: true },
-        { id: "r3", label: "\u98A8\u304C\u3042\u3063\u3066\u3069\u3093\u3069\u3093\u5E83\u304C\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u713C\u3044\u3066\u3044\u305F\u304A\u8089\u306E\u7A2E\u985E\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "バーベキューの火が河川敷の草に燃え移って広がっている", required: true },
+        { id: "r2", label: "川の橋の近くの河川敷", required: true },
+        { id: "r3", label: "風があってどんどん広がりそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "焼いていたお肉の種類を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5824\u9632\u306E\u4E0A\u306E\u98A8\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "堤防の上の風上の安全な場所へ離れ、大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u6CB3\u5DDD\u6577\u306F\u98A8\u304C\u5F37\u304F\u706B\u304C\u5E83\u304C\u308A\u3084\u3059\u3044\u304B\u3089\u3001\u3059\u3050\u5824\u9632\u306E\u4E0A\u3078\u9003\u3052\u3088\u3046\u3002"
+          feedback: "大正解！河川敷は風が強く火が広がりやすいから、すぐ堤防の上へ逃げよう。"
         },
         {
           id: "a2",
-          label: "\u5DDD\u307E\u3067\u6C34\u3092\u304F\u307F\u306B\u884C\u3063\u3066\u4E00\u4EBA\u3067\u6D88\u305D\u3046\u3068\u3059\u308B",
+          label: "川まで水をくみに行って一人で消そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u706B\u306B\u8FD1\u3065\u3044\u305F\u308A\u5DDD\u306B\u843D\u3061\u305F\u308A\u3057\u3066\u4E8C\u91CD\u306B\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！火に近づいたり川に落ちたりして二重に危険だよ。"
         },
         {
           id: "a3",
-          label: "\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3060\u304B\u3089\u5927\u4E08\u592B\u3068\u601D\u3063\u3066\u898B\u3066\u3044\u308B\u3060\u3051",
+          label: "バーベキューだから大丈夫と思って見ているだけ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8349\u3080\u3089\u306B\u71C3\u3048\u79FB\u3063\u305F\u3089\u3082\u3046\u7ACB\u6D3E\u306A\u706B\u4E8B\u3002\u3059\u3050119\u756A\u3057\u3088\u3046\uFF01"
+          feedback: "きけん！草むらに燃え移ったらもう立派な火事。すぐ119番しよう！"
         }
       ],
-      explanation: "\u5B89\u5168\u306A\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3068\u3061\u304C\u3044\u3001\u8349\u3080\u3089\u306B\u706B\u304C\u79FB\u3063\u305F\u3089\u3059\u3050119\u756A\uFF01\u6CB3\u5DDD\u6577\u306F\u98A8\u304C\u901A\u308A\u3084\u3059\u3044\u306E\u3067\u65E9\u304F\u98A8\u4E0A\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+      explanation: "安全なバーベキューとちがい、草むらに火が移ったらすぐ119番！河川敷は風が通りやすいので早く風上へ避難しよう。"
     },
     {
       id: "fire_15",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "smoldering_leaves",
       subtle: true,
-      title: "\u516C\u5712\u306E\u843D\u3061\u8449\u306E\u5C71\u304B\u3089\u3046\u3059\u3044\u7159\u3068\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u306E\u3059\u307F\u306E\u843D\u3061\u8449\u306E\u5C71\u304B\u3089\u7D30\u3044\u7159\u304C\u305A\u3063\u3068\u51FA\u3066\u3044\u3066\u3001\u4E0B\u306E\u65B9\u304C\u8D64\u304F\u304F\u3059\u3076\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "公園の落ち葉の山からうすい煙と焦げくさいにおい",
+      sceneDesc: "よく見ると、公園のすみの落ち葉の山から細い煙がずっと出ていて、下の方が赤くくすぶっています！",
       correctNumber: "119",
-      numberHint: "\u307E\u3060\u5927\u304D\u306A\u708E\u304C\u306A\u304F\u3066\u3082\u3001\u304F\u3059\u3076\u3063\u3066\u7159\u304C\u51FA\u3066\u3044\u308B\u843D\u3061\u8449\u306F\u706B\u4E8B\u306E\u3082\u3068\uFF01\u3059\u3050\u300C119\u756A\u300D\u3057\u3088\u3046\u3002",
+      numberHint: "まだ大きな炎がなくても、くすぶって煙が出ている落ち葉は火事のもと！すぐ「119番」しよう。",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u516C\u5712\u306E\u843D\u3061\u8449\u306E\u5C71\u304C\u304F\u3059\u3076\u3063\u3066\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u6728\u306E\u305D\u3070\u306E\u843D\u3061\u8449\u7F6E\u304D\u5834", required: true },
-        { id: "r3", label: "\u8FD1\u304F\u306B\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u6728\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u843D\u3061\u8449\u306E\u679A\u6570\u3092\u6570\u3048\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "公園の落ち葉の山がくすぶって煙が出ている", required: true },
+        { id: "r2", label: "公園の木のそばの落ち葉置き場", required: true },
+        { id: "r3", label: "近くにけが人はいないが木に燃え移りそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "落ち葉の枚数を数えて伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u306B\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "近づかずに安全な場所から近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5C0F\u3055\u306A\u7159\u3067\u3082\u98A8\u3067\u4E00\u6C17\u306B\u71C3\u3048\u4E0A\u304C\u308B\u304B\u3089\u3001\u65E9\u3081\u306E\u9023\u7D61\u304C\u8857\u3092\u5B88\u308B\u3088\u3002"
+          feedback: "正解！小さな煙でも風で一気に燃え上がるから、早めの連絡が街を守るよ。"
         },
         {
           id: "a2",
-          label: "\u843D\u3061\u8449\u3092\u624B\u3067\u304B\u304D\u5206\u3051\u3066\u706B\u7A2E\u3092\u3055\u304C\u3059",
+          label: "落ち葉を手でかき分けて火種をさがす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3084\u3051\u3069\u3092\u3057\u305F\u308A\u3001\u7A7A\u6C17\u304C\u5165\u3063\u3066\u6025\u306B\u708E\u304C\u51FA\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！やけどをしたり、空気が入って急に炎が出るおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u708E\u304C\u898B\u3048\u306A\u3044\u304B\u3089\u305D\u306E\u307E\u307E\u653E\u3063\u3066\u304A\u304F",
+          label: "炎が見えないからそのまま放っておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u304F\u3059\u3076\u3063\u305F\u706B\u306F\u3042\u3068\u304B\u3089\u5927\u304D\u306A\u706B\u4E8B\u306B\u306A\u308B\u3053\u3068\u304C\u591A\u3044\u3088\u3002"
+          feedback: "きけん！くすぶった火はあとから大きな火事になることが多いよ。"
         }
       ],
-      explanation: "\u708E\u304C\u307E\u3060\u898B\u3048\u306A\u304F\u3066\u3082\u3001\u843D\u3061\u8449\u3084\u30B4\u30DF\u304B\u3089\u7159\u3068\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u304C\u3057\u305F\u3089\u706B\u4E8B\u306E\u524D\u3076\u308C\u3002\u65E9\u3081\u306B119\u756A\u3057\u3066\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "炎がまだ見えなくても、落ち葉やゴミから煙と焦げくさいにおいがしたら火事の前ぶれ。早めに119番して大人に知らせよう。"
     }
   ];
   var MEDICAL_SCENARIOS = [
     {
       id: "med_01",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "collapsed_person",
-      title: "\u516C\u5712\u3067\u4EBA\u304C\u5012\u308C\u3066\u3044\u308B",
-      sceneDesc: "\u516C\u5712\u306E\u6B69\u9053\u3067\u3001\u5927\u4EBA\u304C\u3050\u3063\u305F\u308A\u3057\u3066\u5012\u308C\u305F\u307E\u307E\u52D5\u3051\u307E\u305B\u3093\u3002",
+      title: "公園で人が倒れている",
+      sceneDesc: "公園の歩道で、大人がぐったりして倒れたまま動けません。",
       correctNumber: "119",
-      numberHint: "\u6025\u75C5\u4EBA\u3084\u5012\u308C\u3066\u3044\u308B\u4EBA\u3092\u898B\u305F\u3089\u3001\u6551\u6025\u8ECA\u3092\u547C\u3076\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "急病人や倒れている人を見たら、救急車を呼ぶ「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u4EBA\u304C\u5012\u308C\u3066\u52D5\u3051\u306A\u3044\u72B6\u614B", required: true },
-        { id: "r2", label: "\u5834\u6240\u306F\u516C\u5712\u306E\u6B69\u9053", required: true },
-        { id: "r3", label: "\u547C\u3073\u304B\u3051\u3066\u3082\u8FD4\u4E8B\u304C\u5F31\u304F\u5177\u5408\u304C\u60AA\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u6728\u306E\u6570\u3092\u6570\u3048\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "人が倒れて動けない状態", required: true },
+        { id: "r2", label: "場所は公園の歩道", required: true },
+        { id: "r3", label: "呼びかけても返事が弱く具合が悪そう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園の木の数を数えて伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5468\u56F2\u306E\u5B89\u5168\u3092\u78BA\u304B\u3081\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067\u4E00\u7DD2\u306B\u898B\u5B88\u308B",
+          label: "周囲の安全を確かめ、近くの大人を呼んで一緒に見守る",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5B89\u5168\u3092\u78BA\u304B\u3081\u3066\u5927\u4EBA\u306B\u52A9\u3051\u3092\u6C42\u3081\u3001\u6551\u6025\u8ECA\u306E\u5230\u7740\u3092\u5F85\u3068\u3046\u3002"
+          feedback: "正解！安全を確かめて大人に助けを求め、救急車の到着を待とう。"
         },
         {
           id: "a2",
-          label: "\u4E00\u4EBA\u3067\u7121\u7406\u3084\u308A\u62B1\u304D\u4E0A\u3052\u3066\u904B\u307C\u3046\u3068\u3059\u308B",
+          label: "一人で無理やり抱き上げて運ぼうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7121\u7406\u306B\u52D5\u304B\u3059\u3068\u3051\u304C\u3084\u75C5\u6C17\u304C\u60AA\u5316\u3059\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！無理に動かすとけがや病気が悪化することがあるよ。"
         },
         {
           id: "a3",
-          label: "\u7720\u3063\u3066\u3044\u308B\u3060\u3051\u3060\u3068\u601D\u3063\u3066\u901A\u308A\u904E\u304E\u308B",
+          label: "眠っているだけだと思って通り過ぎる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u547D\u306B\u95A2\u308F\u308B\u6025\u75C5\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u78BA\u8A8D\u3057\u3088\u3046\u3002"
+          feedback: "きけん！命に関わる急病かもしれないから、大人と一緒に確認しよう。"
         }
       ],
-      explanation: "\u4EBA\u304C\u5012\u308C\u3066\u3044\u305F\u3089\u3059\u3050119\u756A\uFF01\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u3001\u5468\u308A\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067\u6551\u6025\u8ECA\u3092\u8A98\u5C0E\u3067\u304D\u308B\u3088\u3046\u306B\u898B\u5B88\u308A\u307E\u3057\u3087\u3046\u3002"
+      explanation: "人が倒れていたらすぐ119番！無理に動かさず、周りの大人を呼んで救急車を誘導できるように見守りましょう。"
     },
     {
       id: "med_02",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "collapsed_person",
-      title: "\u5546\u5E97\u8857\u3067\u80F8\u3092\u62BC\u3055\u3048\u3066\u5EA7\u308A\u8FBC\u3080\u4EBA",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u30D9\u30F3\u30C1\u3067\u3001\u304A\u5E74\u5BC4\u308A\u304C\u80F8\u3092\u62BC\u3055\u3048\u3066\u3068\u3066\u3082\u82E6\u3057\u305D\u3046\u306B\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "商店街で胸を押さえて座り込む人",
+      sceneDesc: "商店街のベンチで、お年寄りが胸を押さえてとても苦しそうにしています。",
       correctNumber: "119",
-      numberHint: "\u80F8\u304C\u82E6\u3057\u305D\u3046\u306A\u6025\u75C5\u4EBA\u306F\u3001\u3059\u3050\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "胸が苦しそうな急病人は、すぐ救急車の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E74\u5BC4\u308A\u304C\u80F8\u3092\u62BC\u3055\u3048\u3066\u82E6\u3057\u305D\u3046", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u771F\u3093\u4E2D\u306B\u3042\u308B\u30D9\u30F3\u30C1", required: true },
-        { id: "r3", label: "\u610F\u8B58\u306F\u3042\u308B\u304C\u7ACB\u3061\u4E0A\u304C\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5546\u5E97\u8857\u306E\u30BB\u30FC\u30EB\u306E\u5185\u5BB9\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お年寄りが胸を押さえて苦しそう", required: true },
+        { id: "r2", label: "商店街の真ん中にあるベンチ", required: true },
+        { id: "r3", label: "意識はあるが立ち上がれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "商店街のセールの内容を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u304F\u306E\u5E97\u54E1\u3055\u3093\u3084\u5927\u4EBA\u3092\u547C\u3073\u3001\u697D\u306A\u59FF\u52E2\u3067\u898B\u5B88\u308B",
+          label: "近くの店員さんや大人を呼び、楽な姿勢で見守る",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5927\u4EBA\u306B\u52A9\u3051\u3092\u6C42\u3081\u3066\u3001\u6551\u6025\u968A\u54E1\u304C\u6765\u308B\u307E\u3067\u5B89\u5FC3\u3055\u305B\u3088\u3046\u3002"
+          feedback: "正解！大人に助けを求めて、救急隊員が来るまで安心させよう。"
         },
         {
           id: "a2",
-          label: "\u7121\u7406\u306B\u7ACB\u305F\u305B\u3066\u6B69\u304B\u305B\u308B",
+          label: "無理に立たせて歩かせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5FC3\u81D3\u306A\u3069\u306E\u75C5\u6C17\u306E\u5834\u5408\u3001\u52D5\u304B\u3059\u3068\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！心臓などの病気の場合、動かすととても危険だよ。"
         },
         {
           id: "a3",
-          label: "\u51B7\u305F\u3044\u30B8\u30E5\u30FC\u30B9\u3092\u7121\u7406\u3084\u308A\u98F2\u307E\u305B\u308B",
+          label: "冷たいジュースを無理やり飲ませる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u82E6\u3057\u305D\u3046\u306A\u3068\u304D\u306B\u98F2\u307E\u305B\u308B\u3068\u3001\u306E\u3069\u306B\u8A70\u307E\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！苦しそうなときに飲ませると、のどに詰まることがあるよ。"
         }
       ],
-      explanation: "\u80F8\u306E\u75DB\u307F\u3084\u5F37\u3044\u82E6\u3057\u3055\u306F\u6025\u3044\u3067\u75C5\u9662\u306B\u884C\u304F\u5FC5\u8981\u304C\u3042\u308A\u307E\u3059\u3002119\u756A\u3057\u3066\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u6551\u6025\u8ECA\u306E\u5230\u7740\u3092\u5F85\u3061\u307E\u3057\u3087\u3046\u3002"
+      explanation: "胸の痛みや強い苦しさは急いで病院に行く必要があります。119番して、近くの大人と一緒に救急車の到着を待ちましょう。"
     },
     {
       id: "med_03",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "collapsed_person",
-      title: "\u6821\u5EAD\u3067\u71B1\u4E2D\u75C7\u306E\u3088\u3046\u306B\u5012\u308C\u305F",
-      sceneDesc: "\u6691\u3044\u65E5\u3001\u5B66\u6821\u306E\u6821\u5EAD\u3067\u8D70\u3063\u3066\u3044\u305F\u4EBA\u304C\u3075\u3089\u3075\u3089\u3057\u3066\u5012\u308C\u8FBC\u3093\u3067\u3057\u307E\u3044\u307E\u3057\u305F\u3002",
+      title: "校庭で熱中症のように倒れた",
+      sceneDesc: "暑い日、学校の校庭で走っていた人がふらふらして倒れ込んでしまいました。",
       correctNumber: "119",
-      numberHint: "\u71B1\u4E2D\u75C7\u3067\u5012\u308C\u3066\u52D5\u3051\u306A\u3044\u3068\u304D\u306F\u3001\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "熱中症で倒れて動けないときは、救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u6691\u3055\u3067\u5012\u308C\u3066\u3075\u3089\u3064\u3044\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6821\u5EAD", required: true },
-        { id: "r3", label: "\u9854\u304C\u8D64\u304F\u3001\u547C\u3073\u304B\u3051\u3078\u306E\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4ECA\u65E5\u306E\u7D66\u98DF\u306E\u732E\u7ACB\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "暑さで倒れてふらついている人がいる", required: true },
+        { id: "r2", label: "小学校の校庭", required: true },
+        { id: "r3", label: "顔が赤く、呼びかけへの返事がぼんやりしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "今日の給食の献立を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5148\u751F\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u65E5\u9670\u3084\u6DBC\u3057\u3044\u5834\u6240\u3078\u904B\u3076\u306E\u3092\u624B\u4F1D\u3063\u3066\u3082\u3089\u3046",
+          label: "先生や近くの大人を呼び、日陰や涼しい場所へ運ぶのを手伝ってもらう",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5927\u4EBA\u3092\u547C\u3093\u3067\u4F53\u3092\u51B7\u3084\u3057\u3001\u6551\u6025\u8ECA\u3092\u5F85\u3068\u3046\u3002"
+          feedback: "正解！大人を呼んで体を冷やし、救急車を待とう。"
         },
         {
           id: "a2",
-          label: "\u65E5\u5F53\u305F\u308A\u306E\u3088\u3044\u6821\u5EAD\u306B\u305D\u306E\u307E\u307E\u5BDD\u304B\u305B\u3066\u304A\u304F",
+          label: "日当たりのよい校庭にそのまま寝かせておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F4\u5C04\u65E5\u5149\u3092\u6D74\u3073\u7D9A\u3051\u308B\u3068\u4F53\u6E29\u304C\u3069\u3093\u3069\u3093\u4E0A\u304C\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！直射日光を浴び続けると体温がどんどん上がってしまうよ。"
         },
         {
           id: "a3",
-          label: "\u610F\u8B58\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u306E\u306B\u6C34\u3092\u3050\u3044\u3050\u3044\u98F2\u307E\u305B\u308B",
+          label: "意識がぼんやりしているのに水をぐいぐい飲ませる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u610F\u8B58\u304C\u306F\u3063\u304D\u308A\u3057\u306A\u3044\u3068\u304D\u306B\u6C34\u3092\u98F2\u307E\u305B\u308B\u3068\u6C17\u7BA1\u306B\u5165\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！意識がはっきりしないときに水を飲ませると気管に入る危険があるよ。"
         }
       ],
-      explanation: "\u71B1\u4E2D\u75C7\u3067\u610F\u8B58\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u3068\u304D\u306F\u3059\u3050119\u756A\uFF01\u5148\u751F\u3084\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u65E5\u9670\u3078\u79FB\u3057\u3001\u9996\u3084\u308F\u304D\u3092\u51B7\u3084\u3057\u306A\u304C\u3089\u5F85\u3068\u3046\u3002"
+      explanation: "熱中症で意識がぼんやりしているときはすぐ119番！先生や大人と一緒に日陰へ移し、首やわきを冷やしながら待とう。"
     },
     {
       id: "med_04",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "bike_crash",
-      title: "\u81EA\u8EE2\u8ECA\u3067\u8EE2\u5012\u3057\u3066\u982D\u3092\u6253\u3063\u305F",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u9053\u3067\u81EA\u8EE2\u8ECA\u304C\u8EE2\u5012\u3057\u3001\u4E57\u3063\u3066\u3044\u305F\u4EBA\u304C\u982D\u3092\u62BC\u3055\u3048\u3066\u8D77\u304D\u4E0A\u304C\u308C\u307E\u305B\u3093\u3002",
+      title: "自転車で転倒して頭を打った",
+      sceneDesc: "住宅街の道で自転車が転倒し、乗っていた人が頭を押さえて起き上がれません。",
       correctNumber: "119",
-      numberHint: "\u982D\u3092\u5F37\u304F\u6253\u3063\u3066\u52D5\u3051\u306A\u3044\u3051\u304C\u4EBA\u306F\u3001\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "頭を強く打って動けないけが人は、救急の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u81EA\u8EE2\u8ECA\u3067\u8EE2\u3093\u3067\u982D\u3092\u6253\u3063\u305F\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u9053\u8DEF\u308F\u304D", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3067\u8D77\u304D\u4E0A\u304C\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u81EA\u8EE2\u8ECA\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "自転車で転んで頭を打った人がいる", required: true },
+        { id: "r2", label: "住宅街の道路わき", required: true },
+        { id: "r3", label: "けが人は1人で起き上がれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "自転車の値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u304C\u6765\u306A\u3044\u304B\u5B89\u5168\u3092\u78BA\u304B\u3081\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u52A9\u3051\u3092\u547C\u3076",
+          label: "車が来ないか安全を確かめ、近くの大人に助けを呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u9053\u8DEF\u3067\u306F\u8ECA\u306B\u6C17\u3092\u3064\u3051\u3066\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u898B\u5B88\u308D\u3046\u3002"
+          feedback: "正解！道路では車に気をつけて、大人と一緒に見守ろう。"
         },
         {
           id: "a2",
-          label: "\u3051\u304C\u4EBA\u306E\u982D\u3092\u5F37\u304F\u3086\u3059\u3063\u3066\u8D77\u3053\u3059",
+          label: "けが人の頭を強くゆすって起こす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u982D\u3084\u9996\u3092\u6253\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u52D5\u304B\u3059\u3068\u60AA\u5316\u3059\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！頭や首を打っているときは、動かすと悪化することがあるよ。"
         },
         {
           id: "a3",
-          label: "\u8ECA\u9053\u306E\u771F\u3093\u4E2D\u306B\u7ACB\u3063\u3066\u624B\u3092\u632F\u308B",
+          label: "車道の真ん中に立って手を振る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u304C\u8ECA\u306B\u3072\u304B\u308C\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！自分が車にひかれてしまうおそれがあるよ。"
         }
       ],
-      explanation: "\u81EA\u8EE2\u8ECA\u306E\u8EE2\u5012\u3067\u982D\u3092\u6253\u3063\u305F\u3068\u304D\u306F119\u756A\uFF01\u81EA\u5206\u3082\u8ECA\u306B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u3001\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u5927\u4EBA\u306E\u4EBA\u3068\u4E00\u7DD2\u306B\u898B\u5B88\u308A\u307E\u3057\u3087\u3046\u3002"
+      explanation: "自転車の転倒で頭を打ったときは119番！自分も車に気をつけながら、無理に動かさず大人の人と一緒に見守りましょう。"
     },
     {
       id: "med_05",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "playground_fall",
-      title: "\u516C\u5712\u306E\u904A\u5177\u304B\u3089\u843D\u3061\u3066\u8155\u304C\u52D5\u304B\u306A\u3044",
-      sceneDesc: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u4E0B\u3067\u5B50\u3069\u3082\u304C\u8EE2\u843D\u3057\u3001\u8155\u3092\u62BC\u3055\u3048\u3066\u6CE3\u3044\u3066\u3044\u307E\u3059\u3002",
+      title: "公園の遊具から落ちて腕が動かない",
+      sceneDesc: "公園のすべり台の下で子どもが転落し、腕を押さえて泣いています。",
       correctNumber: "119",
-      numberHint: "\u9AD8\u3044\u5834\u6240\u304B\u3089\u843D\u3061\u3066\u5F37\u3044\u75DB\u307F\u304C\u3042\u308B\u3051\u304C\u4EBA\u306F\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "高い場所から落ちて強い痛みがあるけが人は「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u904A\u5177\u304B\u3089\u843D\u3061\u3066\u8155\u3092\u3051\u304C\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u305D\u3070", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u5B50\u3069\u30821\u4EBA\u3001\u610F\u8B58\u306F\u3042\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u3059\u3079\u308A\u53F0\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "遊具から落ちて腕をけがしている", required: true },
+        { id: "r2", label: "公園のすべり台のそば", required: true },
+        { id: "r3", label: "けが人は子ども1人、意識はある", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "すべり台の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8155\u3092\u7121\u7406\u306B\u5F15\u3063\u5F35\u3089\u305A\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067\u58F0\u3092\u304B\u3051\u308B",
+          label: "腕を無理に引っ張らず、近くの大人を呼んで声をかける",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u9AA8\u304C\u6298\u308C\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u52D5\u304B\u3055\u305A\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！骨が折れているかもしれないから、動かさず大人を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u75DB\u3044\u8155\u3092\u3050\u3044\u3063\u3068\u5F15\u3063\u5F35\u3063\u3066\u6CBB\u305D\u3046\u3068\u3059\u308B",
+          label: "痛い腕をぐいっと引っ張って治そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9AA8\u6298\u3057\u3066\u3044\u305F\u3089\u3055\u3089\u306B\u3072\u3069\u304F\u306A\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！骨折していたらさらにひどくなってしまうよ。"
         },
         {
           id: "a3",
-          label: "\u80CC\u4E2D\u306B\u80CC\u8CA0\u3063\u3066\u5BB6\u307E\u3067\u904B\u3076",
+          label: "背中に背負って家まで運ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u843D\u3061\u3066\u8EE2\u3076\u3068\u4E8C\u4EBA\u3068\u3082\u3051\u304C\u3092\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！落ちて転ぶと二人ともけがをしてしまうよ。"
         }
       ],
-      explanation: "\u904A\u5177\u304B\u3089\u306E\u8EE2\u843D\u3067\u8155\u3084\u8DB3\u304C\u52D5\u304B\u306A\u3044\u3068\u304D\u306F\u9AA8\u6298\u306E\u304A\u305D\u308C\u304C\u3042\u308A\u307E\u3059\u3002\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u5927\u4EBA\u3092\u547C\u3073\u3001119\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "遊具からの転落で腕や足が動かないときは骨折のおそれがあります。無理に動かさず大人を呼び、119番しましょう。"
     },
     {
       id: "med_06",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "collapsed_person",
-      title: "\u99C5\u524D\u3067\u6025\u306B\u5012\u308C\u305F\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u6539\u672D\u306E\u5916\u3067\u3001\u6B69\u3044\u3066\u3044\u305F\u4EBA\u304C\u6025\u306B\u5012\u308C\u3066\u8FD4\u4E8B\u304C\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "駅前で急に倒れた人がいる",
+      sceneDesc: "駅の改札の外で、歩いていた人が急に倒れて返事がありません。",
       correctNumber: "119",
-      numberHint: "\u610F\u8B58\u304C\u306A\u3044\u30FB\u8FD4\u4E8B\u304C\u306A\u3044\u6025\u75C5\u4EBA\u306F\u4E00\u523B\u3082\u65E9\u304F\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "意識がない・返事がない急病人は一刻も早く「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u4EBA\u304C\u6025\u306B\u5012\u308C\u3066\u8FD4\u4E8B\u304C\u306A\u3044", required: true },
-        { id: "r2", label: "\u99C5\u306E\u5165\u308A\u53E3\u306E\u5E83\u5834", required: true },
-        { id: "r3", label: "\u5012\u308C\u3066\u3044\u308B\u306E\u306F1\u4EBA\u3001\u610F\u8B58\u304C\u306A\u3055\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5207\u7B26\u306E\u8CB7\u3044\u65B9\u3092\u805E\u304F", required: false }
+        { id: "r1", label: "人が急に倒れて返事がない", required: true },
+        { id: "r2", label: "駅の入り口の広場", required: true },
+        { id: "r3", label: "倒れているのは1人、意識がなさそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "切符の買い方を聞く", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001AED\u3092\u6301\u3063\u3066\u304D\u3066\u3082\u3089\u3046\u3088\u3046\u983C\u3080",
+          label: "すぐ駅員さんや周りの大人に知らせ、AEDを持ってきてもらうよう頼む",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\uFF01\u99C5\u306B\u306FAED\u304C\u3042\u308B\u3053\u3068\u304C\u591A\u3044\u304B\u3089\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "すばらしい！駅にはAEDがあることが多いから、大人に知らせよう。"
         },
         {
           id: "a2",
-          label: "\u3060\u308C\u3082\u547C\u3070\u305A\u306B\u4E00\u4EBA\u3067\u3058\u3063\u3068\u898B\u3066\u3044\u308B\u3060\u3051",
+          label: "だれも呼ばずに一人でじっと見ているだけ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u610F\u8B58\u304C\u306A\u3044\u3068\u304D\u306F1\u52061\u79D2\u304C\u5927\u5207\u3002\u3059\u3050\u5927\u4EBA\u3068119\u756A\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "きけん！意識がないときは1分1秒が大切。すぐ大人と119番を呼ぼう！"
         },
         {
           id: "a3",
-          label: "\u4EBA\u306E\u8F2A\u306E\u4E2D\u306B\u5165\u3063\u3066\u62BC\u3057\u304F\u3089\u307E\u3093\u3058\u3085\u3046\u3059\u308B",
+          label: "人の輪の中に入って押しくらまんじゅうする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u52A9\u3051\u306B\u6765\u308B\u4EBA\u306E\u3058\u3083\u307E\u306B\u306A\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！助けに来る人のじゃまになってしまうよ。"
         }
       ],
-      explanation: "\u8FD4\u4E8B\u304C\u306A\u3044\u3068\u304D\u306F\u3059\u3050119\u756A\u3068AED\uFF01\u99C5\u54E1\u3055\u3093\u3084\u5468\u308A\u306E\u5927\u4EBA\u306B\u5927\u304D\u306A\u58F0\u3067\u52A9\u3051\u3092\u6C42\u3081\u307E\u3057\u3087\u3046\u3002"
+      explanation: "返事がないときはすぐ119番とAED！駅員さんや周りの大人に大きな声で助けを求めましょう。"
     },
     {
       id: "med_07",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "collapsed_person",
-      title: "\u5DDD\u6CBF\u3044\u306E\u968E\u6BB5\u3067\u8EE2\u3093\u3067\u8DB3\u304C\u52D5\u304B\u306A\u3044",
-      sceneDesc: "\u5DDD\u8FBA\u306E\u968E\u6BB5\u3067\u8DB3\u3092\u6ED1\u3089\u305B\u305F\u4EBA\u304C\u5EA7\u308A\u8FBC\u307F\u3001\u8DB3\u9996\u304B\u3089\u8840\u304C\u51FA\u3066\u52D5\u3051\u307E\u305B\u3093\u3002",
+      title: "川沿いの階段で転んで足が動かない",
+      sceneDesc: "川辺の階段で足を滑らせた人が座り込み、足首から血が出て動けません。",
       correctNumber: "119",
-      numberHint: "\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u3001\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "けがをして動けない人がいるときは、救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u968E\u6BB5\u3067\u8EE2\u3093\u3067\u8DB3\u3092\u3051\u304C\u3057\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5DDD\u6CBF\u3044\u306E\u6A4B\u306E\u8FD1\u304F\u306E\u968E\u6BB5", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3001\u610F\u8B58\u306F\u306F\u3063\u304D\u308A\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u306E\u9B5A\u306E\u540D\u524D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "階段で転んで足をけがし動けない人がいる", required: true },
+        { id: "r2", label: "川沿いの橋の近くの階段", required: true },
+        { id: "r3", label: "けが人は1人、意識ははっきりしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川の魚の名前を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u306F\u5DDD\u306B\u843D\u3061\u306A\u3044\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3092\u547C\u3076",
+          label: "自分は川に落ちない安全な場所から大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5DDD\u8FBA\u306E\u968E\u6BB5\u306F\u6ED1\u308A\u3084\u3059\u3044\u304B\u3089\u3001\u81EA\u5206\u3082\u5B89\u5168\u7B2C\u4E00\u3067\u884C\u52D5\u3057\u3088\u3046\u3002"
+          feedback: "正解！川辺の階段は滑りやすいから、自分も安全第一で行動しよう。"
         },
         {
           id: "a2",
-          label: "\u6025\u3044\u3067\u968E\u6BB5\u3092\u99C6\u3051\u4E0B\u308A\u3066\u5F15\u3063\u5F35\u308A\u4E0A\u3052\u308B",
+          label: "急いで階段を駆け下りて引っ張り上げる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u3082\u6ED1\u3063\u3066\u5DDD\u306B\u843D\u3061\u305F\u308A\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！自分も滑って川に落ちたりけがをするおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u5DDD\u306E\u6C34\u3067\u50B7\u53E3\u3092\u6D17\u304A\u3046\u3068\u6C34\u8FBA\u306B\u5F15\u304D\u305A\u308B",
+          label: "川の水で傷口を洗おうと水辺に引きずる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5DDD\u306E\u6C34\u306F\u3070\u3044\u83CC\u304C\u3042\u308A\u3001\u6C34\u8FBA\u306F\u8EE2\u843D\u306E\u5371\u967A\u3082\u3042\u308B\u3088\u3002"
+          feedback: "きけん！川の水はばい菌があり、水辺は転落の危険もあるよ。"
         }
       ],
-      explanation: "\u5DDD\u6CBF\u3044\u3067\u306E\u3051\u304C\u306F\u4E8C\u6B21\u4E8B\u6545\u306B\u6CE8\u610F\u3002\u81EA\u5206\u304C\u5B89\u5168\u306A\u4F4D\u7F6E\u306B\u3044\u308B\u3053\u3068\u3092\u78BA\u8A8D\u3057\u3066119\u756A\u3057\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u52A9\u3051\u3092\u6C42\u3081\u3088\u3046\u3002"
+      explanation: "川沿いでのけがは二次事故に注意。自分が安全な位置にいることを確認して119番し、近くの大人に助けを求めよう。"
     },
     {
       id: "med_08",
       category: "medical",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "choking_person",
-      title: "\u306E\u3069\u3092\u8A70\u307E\u3089\u305B\u3066\u82E6\u3057\u305D\u3046\u306A\u4EBA",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u30D9\u30F3\u30C1\u3067\u98DF\u3079\u7269\u3092\u98DF\u3079\u3066\u3044\u305F\u4EBA\u304C\u3001\u306E\u3069\u3092\u62BC\u3055\u3048\u3066\u58F0\u304C\u51FA\u306A\u304F\u306A\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "のどを詰まらせて苦しそうな人",
+      sceneDesc: "商店街のベンチで食べ物を食べていた人が、のどを押さえて声が出なくなっています。",
       correctNumber: "119",
-      numberHint: "\u306E\u3069\u306B\u7269\u304C\u8A70\u307E\u3063\u3066\u606F\u304C\u3067\u304D\u306A\u3044\u306E\u306F\u7DCA\u6025\u4E8B\u614B\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "のどに物が詰まって息ができないのは緊急事態！すぐ「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u306E\u3069\u306B\u98DF\u3079\u7269\u304C\u8A70\u307E\u3063\u3066\u82E6\u3057\u305D\u3046\u306B\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u30D1\u30F3\u5C4B\u3055\u3093\u306E\u524D", required: true },
-        { id: "r3", label: "\u58F0\u304C\u51FA\u305A\u3001\u3068\u3066\u3082\u82E6\u3057\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30D1\u30F3\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "のどに食べ物が詰まって苦しそうにしている", required: true },
+        { id: "r2", label: "商店街のパン屋さんの前", required: true },
+        { id: "r3", label: "声が出ず、とても苦しそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "パンの値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u8FD1\u304F\u306E\u5927\u4EBA\u3084\u5E97\u54E1\u3055\u3093\u306B\u300C\u306E\u3069\u304C\u8A70\u307E\u3063\u3066\u3044\u307E\u3059\uFF01\u300D\u3068\u52A9\u3051\u3092\u547C\u3076",
+          label: "すぐ近くの大人や店員さんに「のどが詰まっています！」と助けを呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u4E00\u523B\u3092\u4E89\u3046\u304B\u3089\u3001\u3059\u3050\u5927\u4EBA\u306B\u5FDC\u6025\u624B\u5F53\u3068119\u756A\u3092\u983C\u3082\u3046\u3002"
+          feedback: "正解！一刻を争うから、すぐ大人に応急手当と119番を頼もう。"
         },
         {
           id: "a2",
-          label: "\u69D8\u5B50\u3092\u898B\u3066\u3057\u3070\u3089\u304F\u5F85\u3064",
+          label: "様子を見てしばらく待つ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u606F\u304C\u3067\u304D\u306A\u3044\u72B6\u614B\u306F\u3068\u3066\u3082\u5371\u967A\u3002\u3059\u3050\u306B\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "きけん！息ができない状態はとても危険。すぐに助けを呼ぼう！"
         },
         {
           id: "a3",
-          label: "\u53E3\u306E\u4E2D\u306B\u6307\u3092\u7121\u7406\u3084\u308A\u5165\u308C\u308B",
+          label: "口の中に指を無理やり入れる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5965\u306B\u62BC\u3057\u8FBC\u3093\u3067\u3057\u307E\u3063\u305F\u308A\u3001\u6307\u3092\u304B\u307E\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！奥に押し込んでしまったり、指をかまれる危険があるよ。"
         }
       ],
-      explanation: "\u306E\u3069\u3092\u4E21\u624B\u3067\u62BC\u3055\u3048\u308B\u306E\u306F\u7A92\u606F\u306E\u30B5\u30A4\u30F3\u3002\u3059\u3050119\u756A\u3057\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u80CC\u4E2D\u3092\u305F\u305F\u304F\u306A\u3069\u306E\u5FDC\u6025\u51E6\u7F6E\u3092\u983C\u307F\u307E\u3057\u3087\u3046\u3002"
+      explanation: "のどを両手で押さえるのは窒息のサイン。すぐ119番し、近くの大人に背中をたたくなどの応急処置を頼みましょう。"
     },
     {
       id: "med_09",
       category: "medical",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "collapsed_person",
-      title: "\u5EAD\u5148\u3067\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u3050\u3063\u305F\u308A",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5EAD\u5148\u3067\u3001\u30CF\u30C1\u306B\u523A\u3055\u308C\u305F\u4EBA\u304C\u9854\u8272\u304C\u60AA\u304F\u306A\u308A\u3050\u3063\u305F\u308A\u5EA7\u308A\u8FBC\u3093\u3067\u3044\u307E\u3059\u3002",
+      title: "庭先でハチに刺されてぐったり",
+      sceneDesc: "住宅街の庭先で、ハチに刺された人が顔色が悪くなりぐったり座り込んでいます。",
       correctNumber: "119",
-      numberHint: "\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u3050\u3063\u305F\u308A\u30FB\u9854\u8272\u304C\u60AA\u3044\u3068\u304D\u306F\u91CD\u3044\u30A2\u30EC\u30EB\u30AE\u30FC\u306E\u5371\u967A\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\u3002",
+      numberHint: "ハチに刺されてぐったり・顔色が悪いときは重いアレルギーの危険！すぐ「119番」だよ。",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u9854\u8272\u304C\u60AA\u304F\u3050\u3063\u305F\u308A\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u6771\u5074\u306E\u5BB6\u306E\u524D", required: true },
-        { id: "r3", label: "\u610F\u8B58\u304C\u5F31\u304F\u306A\u308A\u304B\u3051\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5EAD\u306E\u82B1\u306E\u540D\u524D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ハチに刺されて顔色が悪くぐったりしている", required: true },
+        { id: "r2", label: "住宅街の東側の家の前", required: true },
+        { id: "r3", label: "意識が弱くなりかけている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "庭の花の名前を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30CF\u30C1\u304C\u8FD1\u304F\u306B\u3044\u306A\u3044\u304B\u6C17\u3092\u3064\u3051\u3001\u5B89\u5168\u306A\u8DDD\u96E2\u304B\u3089\u5927\u4EBA\u3092\u547C\u3076",
+          label: "ハチが近くにいないか気をつけ、安全な距離から大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u81EA\u5206\u3082\u523A\u3055\u308C\u306A\u3044\u3088\u3046\u306B\u6C17\u3092\u3064\u3051\u3066\u3001\u3059\u3050\u5927\u4EBA\u3068\u6551\u6025\u8ECA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！自分も刺されないように気をつけて、すぐ大人と救急車を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u30CF\u30C1\u3092\u624B\u3067\u8FFD\u3044\u6255\u304A\u3046\u3068\u66B4\u308C\u308B",
+          label: "ハチを手で追い払おうと暴れる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30CF\u30C1\u3092\u523A\u6FC0\u3059\u308B\u3068\u81EA\u5206\u3082\u523A\u3055\u308C\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！ハチを刺激すると自分も刺されてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u5C11\u3057\u4F11\u3081\u3070\u6CBB\u308B\u3068\u601D\u3063\u3066\u5E30\u308B",
+          label: "少し休めば治ると思って帰る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30CF\u30C1\u6BD2\u306E\u30A2\u30EC\u30EB\u30AE\u30FC\u306F\u6025\u306B\u91CD\u304F\u306A\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！ハチ毒のアレルギーは急に重くなることがあるよ。"
         }
       ],
-      explanation: "\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u9854\u8272\u304C\u60AA\u3044\u30FB\u606F\u82E6\u3057\u3044\u30FB\u3050\u3063\u305F\u308A\u3057\u3066\u3044\u308B\u3068\u304D\u306F\u3059\u3050119\u756A\uFF01\u30CF\u30C1\u3092\u523A\u6FC0\u305B\u305A\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\u3002"
+      explanation: "ハチに刺されて顔色が悪い・息苦しい・ぐったりしているときはすぐ119番！ハチを刺激せず安全な場所から助けを呼ぼう。"
     },
     {
       id: "med_10",
       category: "medical",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "collapsed_person",
-      title: "\u99C5\u524D\u3067\u3051\u3044\u308C\u3093\u3092\u8D77\u3053\u3057\u3066\u5012\u308C\u305F",
-      sceneDesc: "\u99C5\u306E\u30ED\u30FC\u30BF\u30EA\u30FC\u308F\u304D\u3067\u3001\u4EBA\u304C\u5012\u308C\u3066\u4F53\u304C\u30AC\u30BF\u30AC\u30BF\u9707\u3048\u3066\u3044\u307E\u3059\u3002",
+      title: "駅前でけいれんを起こして倒れた",
+      sceneDesc: "駅のロータリーわきで、人が倒れて体がガタガタ震えています。",
       correctNumber: "119",
-      numberHint: "\u6025\u306B\u5012\u308C\u3066\u3051\u3044\u308C\u3093\u3057\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "急に倒れてけいれんしているときは、救急の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u4EBA\u304C\u5012\u308C\u3066\u3051\u3044\u308C\u3093\u3092\u8D77\u3053\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u30ED\u30FC\u30BF\u30EA\u30FC\u306E\u6B69\u9053", required: true },
-        { id: "r3", label: "\u5012\u308C\u3066\u3044\u308B\u306E\u306F1\u4EBA\u3001\u8FD4\u4E8B\u304C\u3067\u304D\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30D0\u30B9\u306E\u884C\u304D\u5148\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "人が倒れてけいれんを起こしている", required: true },
+        { id: "r2", label: "駅のロータリーの歩道", required: true },
+        { id: "r3", label: "倒れているのは1人、返事ができない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "バスの行き先を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5468\u308A\u306E\u5371\u306A\u3044\u7269\u304B\u3089\u96E2\u3057\u3001\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u3092\u547C\u3076",
+          label: "周りの危ない物から離し、すぐ駅員さんや大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u982D\u3092\u3076\u3064\u3051\u306A\u3044\u3088\u3046\u306B\u5468\u308A\u3092\u78BA\u8A8D\u3057\u3066\u3001\u3059\u3050\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！頭をぶつけないように周りを確認して、すぐ大人を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u4F53\u3092\u529B\u3044\u3063\u3071\u3044\u62BC\u3055\u3048\u3064\u3051\u308B",
+          label: "体を力いっぱい押さえつける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7121\u7406\u306B\u62BC\u3055\u3048\u3064\u3051\u308B\u3068\u304B\u3048\u3063\u3066\u3051\u304C\u3092\u3055\u305B\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！無理に押さえつけるとかえってけがをさせてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u53E3\u306E\u4E2D\u306B\u30BF\u30AA\u30EB\u3084\u6307\u3092\u5165\u308C\u308B",
+          label: "口の中にタオルや指を入れる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u606F\u304C\u3067\u304D\u306A\u304F\u306A\u3063\u305F\u308A\u6307\u3092\u304B\u307E\u308C\u308B\u306E\u3067\u7D76\u5BFE\u306B\u3060\u3081\u3060\u3088\u3002"
+          feedback: "きけん！息ができなくなったり指をかまれるので絶対にだめだよ。"
         }
       ],
-      explanation: "\u3051\u3044\u308C\u3093\u3057\u3066\u3044\u308B\u4EBA\u3092\u898B\u305F\u3089\u3001\u62BC\u3055\u3048\u3064\u3051\u305F\u308A\u53E3\u306B\u7269\u3092\u5165\u308C\u305A\u3001\u5468\u308A\u306E\u5B89\u5168\u3092\u78BA\u304B\u3081\u3066\u5927\u4EBA\u3092\u547C\u3073119\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "けいれんしている人を見たら、押さえつけたり口に物を入れず、周りの安全を確かめて大人を呼び119番しましょう。"
     },
     {
       id: "med_11",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "bench_slump",
       subtle: true,
-      title: "\u99C5\u306E\u30D9\u30F3\u30C1\u3067\u9854\u8272\u304C\u771F\u3063\u767D\u306B\u306A\u308A\u3046\u305A\u304F\u307E\u308B\u4EBA",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u99C5\u306E\u30D9\u30F3\u30C1\u3067\u5EA7\u3063\u3066\u3044\u308B\u4EBA\u304C\u9854\u9762\u84BC\u767D\u3067\u51B7\u3084\u6C57\u3092\u304B\u304D\u3001\u304A\u8179\u3092\u62BC\u3055\u3048\u3066\u5C0F\u3055\u304F\u3046\u3081\u3044\u3066\u3044\u307E\u3059\u3002",
+      title: "駅のベンチで顔色が真っ白になりうずくまる人",
+      sceneDesc: "よく見ると、駅のベンチで座っている人が顔面蒼白で冷や汗をかき、お腹を押さえて小さくうめいています。",
       correctNumber: "119",
-      numberHint: "\u305F\u3060\u4F11\u3093\u3067\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u9854\u8272\u304C\u771F\u3063\u767D\u3067\u3068\u3066\u3082\u82E6\u3057\u305D\u3046\u306A\u6025\u75C5\u4EBA\uFF01\u3059\u3050\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\u3002",
+      numberHint: "ただ休んでいるのではなく、顔色が真っ白でとても苦しそうな急病人！すぐ救急の「119番」だよ。",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30D9\u30F3\u30C1\u3067\u9854\u8272\u304C\u771F\u3063\u767D\u306B\u306A\u308A\u3046\u305A\u304F\u307E\u3063\u3066\u82E6\u3057\u305D\u3046\u306A\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u6539\u672D\u306E\u8FD1\u304F\u306E\u30D9\u30F3\u30C1", required: true },
-        { id: "r3", label: "1\u4EBA\u3067\u52D5\u3051\u305A\u51B7\u3084\u6C57\u3092\u304B\u3044\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u99C5\u306E\u6642\u8A08\u306E\u91DD\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ベンチで顔色が真っ白になりうずくまって苦しそうな人がいる", required: true },
+        { id: "r2", label: "駅の改札の近くのベンチ", required: true },
+        { id: "r3", label: "1人で動けず冷や汗をかいている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "駅の時計の針の色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u305D\u3070\u3067\u898B\u5B88\u308B",
+          label: "すぐ駅員さんや近くの大人を呼び、そばで見守る",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u9854\u8272\u304C\u60AA\u304F\u52D5\u3051\u306A\u3044\u6025\u75C5\u4EBA\u306F\u3001\u3059\u3050\u99C5\u54E1\u3055\u3093\u3068\u6551\u6025\u8ECA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！顔色が悪く動けない急病人は、すぐ駅員さんと救急車を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u4F11\u3093\u3067\u3044\u308B\u3060\u3051\u3060\u3068\u601D\u3063\u3066\u58F0\u3092\u304B\u3051\u305A\u5E30\u308B",
+          label: "休んでいるだけだと思って声をかけず帰る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9854\u8272\u304C\u771F\u3063\u767D\u3067\u3046\u305A\u304F\u307E\u3063\u3066\u3044\u308B\u306E\u306F\u91CD\u3044\u6025\u75C5\u306E\u30B5\u30A4\u30F3\u304B\u3082\u3057\u308C\u306A\u3044\u3088\u3002"
+          feedback: "きけん！顔色が真っ白でうずくまっているのは重い急病のサインかもしれないよ。"
         },
         {
           id: "a3",
-          label: "\u80CC\u4E2D\u3092\u5F37\u304F\u305F\u305F\u3044\u3066\u5143\u6C17\u3092\u51FA\u3055\u305B\u3088\u3046\u3068\u3059\u308B",
+          label: "背中を強くたたいて元気を出させようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5177\u5408\u306E\u60AA\u3044\u4EBA\u306E\u4F53\u3092\u5F37\u304F\u305F\u305F\u304F\u3068\u60AA\u5316\u3059\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！具合の悪い人の体を強くたたくと悪化することがあるよ。"
         }
       ],
-      explanation: "\u30D9\u30F3\u30C1\u306B\u5EA7\u3063\u3066\u3044\u3066\u3082\u3001\u9854\u8272\u304C\u771F\u3063\u767D\u30FB\u51B7\u3084\u6C57\u30FB\u3046\u3081\u304D\u58F0\u304C\u3042\u308C\u3070\u6025\u75C5\u306E\u30B5\u30A4\u30F3\u3002\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u3092\u547C\u3093\u3067119\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "ベンチに座っていても、顔色が真っ白・冷や汗・うめき声があれば急病のサイン。すぐ駅員さんや大人を呼んで119番しましょう。"
     },
     {
       id: "med_12",
       category: "medical",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "allergy_reaction",
-      title: "\u5B66\u6821\u306E\u6607\u964D\u53E3\u3067\u6025\u306B\u606F\u82E6\u3057\u3055\u3068\u3058\u3093\u307E\u3057\u3093\u304C\u51FA\u305F",
-      sceneDesc: "\u5B66\u6821\u306E\u6607\u964D\u53E3\u3067\u304A\u3084\u3064\u3092\u98DF\u3079\u305F\u3070\u304B\u308A\u306E\u5B50\u3069\u3082\u304C\u3001\u6025\u306B\u9854\u304C\u8D64\u304F\u306A\u3063\u3066\u606F\u304C\u82E6\u3057\u305D\u3046\u306B\u3057\u3083\u304C\u307F\u8FBC\u3093\u3067\u3044\u307E\u3059\uFF01",
+      title: "学校の昇降口で急に息苦しさとじんましんが出た",
+      sceneDesc: "学校の昇降口でおやつを食べたばかりの子どもが、急に顔が赤くなって息が苦しそうにしゃがみ込んでいます！",
       correctNumber: "119",
-      numberHint: "\u6025\u306A\u606F\u82E6\u3057\u3055\u3084\u91CD\u3044\u30A2\u30EC\u30EB\u30AE\u30FC\u75C7\u72B6\u306F\u547D\u306B\u95A2\u308F\u308B\u6551\u6025\uFF01\u3059\u3050\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "急な息苦しさや重いアレルギー症状は命に関わる救急！すぐ「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u6025\u306B\u9854\u304C\u8D64\u304F\u306A\u308A\u606F\u304C\u82E6\u3057\u305D\u3046\u306B\u3057\u3083\u304C\u307F\u8FBC\u3093\u3067\u3044\u308B\u5B50\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6607\u964D\u53E3", required: true },
-        { id: "r3", label: "\u30A2\u30EC\u30EB\u30AE\u30FC\u53CD\u5FDC\u304B\u3082\u3057\u308C\u306A\u3044\u3001\u606F\u304C\u82E6\u3057\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30AF\u30E9\u30B9\u306E\u4EBA\u6570\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "急に顔が赤くなり息が苦しそうにしゃがみ込んでいる子がいる", required: true },
+        { id: "r2", label: "小学校の昇降口", required: true },
+        { id: "r3", label: "アレルギー反応かもしれない、息が苦しそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "クラスの人数だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u4FDD\u5065\u5BA4\u306E\u5148\u751F\u3084\u8077\u54E1\u5BA4\u306E\u5927\u4EBA\u3092\u5927\u58F0\u3067\u547C\u3073\u3001\u305D\u306E\u5B50\u304B\u3089\u96E2\u308C\u306A\u3044\u5927\u4EBA\u306B\u8A17\u3059",
+          label: "すぐ保健室の先生や職員室の大人を大声で呼び、その子から離れない大人に託す",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u91CD\u3044\u30A2\u30EC\u30EB\u30AE\u30FC\u306F\u6642\u9593\u304C\u5927\u5207\u3002\u3059\u3050\u5148\u751F\u306B\u77E5\u3089\u305B\u3066119\u756A\u3057\u3088\u3046\u3002"
+          feedback: "大正解！重いアレルギーは時間が大切。すぐ先生に知らせて119番しよう。"
         },
         {
           id: "a2",
-          label: "\u5C11\u3057\u4F11\u3081\u3070\u6CBB\u308B\u304B\u3089\u3068\u6559\u5BA4\u307E\u3067\u4E00\u4EBA\u3067\u6B69\u304B\u305B\u308B",
+          label: "少し休めば治るからと教室まで一人で歩かせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u6B69\u304B\u305B\u305F\u308A\u76EE\u3092\u96E2\u3059\u3068\u5012\u308C\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！急に歩かせたり目を離すと倒れてしまうおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u81EA\u5206\u306E\u304A\u3084\u3064\u3084\u98F2\u307F\u7269\u3092\u4EE3\u308F\u308A\u306B\u98DF\u3079\u3055\u305B\u308B",
+          label: "自分のおやつや飲み物を代わりに食べさせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u606F\u304C\u82E6\u3057\u3044\u3068\u304D\u306B\u98F2\u98DF\u3055\u305B\u308B\u3068\u3055\u3089\u306B\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！息が苦しいときに飲食させるとさらに危険だよ。"
         }
       ],
-      explanation: "\u98DF\u3079\u7269\u306E\u3042\u3068\u306A\u3069\u306B\u6025\u306B\u606F\u82E6\u3057\u304F\u306A\u308B\u306E\u306F\u91CD\u3044\u30A2\u30EC\u30EB\u30AE\u30FC\uFF08\u30A2\u30CA\u30D5\u30A3\u30E9\u30AD\u30B7\u30FC\uFF09\u306E\u5371\u967A\u304C\u3042\u308A\u307E\u3059\u3002\u3059\u3050\u5148\u751F\u3068119\u756A\u3078\uFF01"
+      explanation: "食べ物のあとなどに急に息苦しくなるのは重いアレルギー（アナフィラキシー）の危険があります。すぐ先生と119番へ！"
     },
     {
       id: "med_13",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "ladder_fall",
-      title: "\u5EAD\u306E\u811A\u7ACB\u304B\u3089\u843D\u3061\u3066\u8170\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u306A\u3044",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5EAD\u5148\u3067\u3001\u6728\u306E\u679D\u3092\u5207\u3063\u3066\u3044\u305F\u4EBA\u304C\u9AD8\u3044\u811A\u7ACB\u304B\u3089\u843D\u3061\u3066\u3057\u307E\u3044\u3001\u8170\u3092\u62BC\u3055\u3048\u3066\u8D77\u304D\u4E0A\u304C\u308C\u307E\u305B\u3093\u3002",
+      title: "庭の脚立から落ちて腰を押さえて動けない",
+      sceneDesc: "住宅街の庭先で、木の枝を切っていた人が高い脚立から落ちてしまい、腰を押さえて起き上がれません。",
       correctNumber: "119",
-      numberHint: "\u9AD8\u3044\u3068\u3053\u308D\u304B\u3089\u843D\u3061\u3066\u8170\u3084\u80CC\u4E2D\u304C\u75DB\u304F\u3066\u52D5\u3051\u306A\u3044\u3068\u304D\u306F\u3001\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "高いところから落ちて腰や背中が痛くて動けないときは、救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u811A\u7ACB\u304B\u3089\u843D\u3061\u3066\u8170\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5357\u897F\u306E\u5BB6\u306E\u5EAD\u5148", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3001\u610F\u8B58\u306F\u3042\u308B\u304C\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5EAD\u306E\u6728\u306E\u9AD8\u3055\u3092\u5F53\u3066\u305A\u3063\u307D\u3046\u3067\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "脚立から落ちて腰を押さえて動けない人がいる", required: true },
+        { id: "r2", label: "住宅街の南西の家の庭先", required: true },
+        { id: "r3", label: "けが人は1人、意識はあるが動けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "庭の木の高さを当てずっぽうで伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7121\u7406\u306B\u8D77\u3053\u3055\u305A\u3001\u8FD1\u304F\u306E\u5BB6\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067\u6551\u6025\u8ECA\u3092\u5F85\u3064",
+          label: "無理に起こさず、近くの家の大人を呼んで救急車を待つ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8170\u3084\u80CC\u4E2D\u3092\u6253\u3063\u305F\u3068\u304D\u306F\u52D5\u304B\u3055\u305A\u306B\u6551\u6025\u968A\u3092\u5F85\u3064\u306E\u304C\u3044\u3061\u3070\u3093\u5B89\u5168\u3060\u3088\u3002"
+          feedback: "正解！腰や背中を打ったときは動かさずに救急隊を待つのがいちばん安全だよ。"
         },
         {
           id: "a2",
-          label: "\u4E21\u8155\u3092\u5F15\u3063\u5F35\u3063\u3066\u5BB6\u306E\u4E2D\u307E\u3067\u904B\u307C\u3046\u3068\u3059\u308B",
+          label: "両腕を引っ張って家の中まで運ぼうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u80CC\u9AA8\u3084\u8170\u3092\u3051\u304C\u3057\u3066\u3044\u308B\u3068\u304D\u306B\u52D5\u304B\u3059\u3068\u75C7\u72B6\u304C\u91CD\u304F\u306A\u308B\u3088\u3002"
+          feedback: "きけん！背骨や腰をけがしているときに動かすと症状が重くなるよ。"
         },
         {
           id: "a3",
-          label: "\u5012\u308C\u305F\u811A\u7ACB\u306B\u767B\u3063\u3066\u679D\u5207\u308A\u3092\u4EE3\u308F\u308A\u306B\u3059\u308B",
+          label: "倒れた脚立に登って枝切りを代わりにする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u3082\u843D\u3061\u3066\u3051\u304C\u3092\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！自分も落ちてけがをしてしまうよ。"
         }
       ],
-      explanation: "\u9AD8\u3044\u5834\u6240\u304B\u3089\u306E\u8EE2\u843D\u3067\u8170\u3084\u80CC\u4E2D\u304C\u75DB\u3044\u3068\u304D\u306F\u3001\u52D5\u304B\u3055\u305A\u306B\u3059\u3050119\u756A\uFF01\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u6551\u6025\u968A\u3092\u5F85\u3061\u307E\u3057\u3087\u3046\u3002"
+      explanation: "高い場所からの転落で腰や背中が痛いときは、動かさずにすぐ119番！近くの大人と一緒に救急隊を待ちましょう。"
     },
     {
       id: "med_14",
       category: "medical",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "collapsed_person",
       subtle: true,
-      title: "\u6691\u3044\u65E5\u306E\u7802\u5834\u308F\u304D\u3067\u3050\u3063\u305F\u308A\u3057\u3066\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u65E5\u5F53\u305F\u308A\u306E\u5F37\u3044\u516C\u5712\u306E\u7802\u5834\u308F\u304D\u3067\u3001\u5B50\u3069\u3082\u304C\u3050\u3063\u305F\u308A\u5EA7\u308A\u8FBC\u3093\u3067\u9854\u304C\u771F\u3063\u8D64\u306B\u306A\u308A\u3001\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "暑い日の砂場わきでぐったりして返事がぼんやり",
+      sceneDesc: "よく見ると、日当たりの強い公園の砂場わきで、子どもがぐったり座り込んで顔が真っ赤になり、返事がぼんやりしています。",
       correctNumber: "119",
-      numberHint: "\u6691\u3044\u65E5\u306B\u3050\u3063\u305F\u308A\u3057\u3066\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u306E\u306F\u91CD\u3044\u71B1\u4E2D\u75C7\uFF01\u3059\u3050\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "暑い日にぐったりして返事がぼんやりしているのは重い熱中症！すぐ「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u6691\u3055\u3067\u3050\u3063\u305F\u308A\u3057\u3066\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u5B50\u3069\u3082\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u7802\u5834\u306E\u305D\u3070", required: true },
-        { id: "r3", label: "\u9854\u304C\u771F\u3063\u8D64\u3067\u81EA\u5206\u3067\u6C34\u5206\u3092\u3068\u308C\u306A\u3055\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7802\u5834\u306E\u30B9\u30B3\u30C3\u30D7\u306E\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "暑さでぐったりして返事がぼんやりしている子どもがいる", required: true },
+        { id: "r2", label: "公園の砂場のそば", required: true },
+        { id: "r3", label: "顔が真っ赤で自分で水分をとれなさそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "砂場のスコップの数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u65E5\u9670\u3078\u79FB\u3057\u3066\u4F53\u3092\u51B7\u3084\u3059\u306E\u3092\u624B\u4F1D\u3063\u3066\u3082\u3089\u3046",
+          label: "すぐ近くの大人を呼び、日陰へ移して体を冷やすのを手伝ってもらう",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u71B1\u4E2D\u75C7\u306F\u65E9\u304F\u4F53\u3092\u51B7\u3084\u3059\u3053\u3068\u3068119\u756A\u304C\u547D\u3092\u6551\u3046\u3088\u3002"
+          feedback: "大正解！熱中症は早く体を冷やすことと119番が命を救うよ。"
         },
         {
           id: "a2",
-          label: "\u65E5\u5411\u306B\u305D\u306E\u307E\u307E\u5EA7\u3089\u305B\u3066\u69D8\u5B50\u3092\u898B\u308B",
+          label: "日向にそのまま座らせて様子を見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u65E5\u5DEE\u3057\u3092\u6D74\u3073\u7D9A\u3051\u308B\u3068\u3069\u3093\u3069\u3093\u5371\u967A\u306A\u72B6\u614B\u306B\u306A\u308B\u3088\u3002"
+          feedback: "きけん！日差しを浴び続けるとどんどん危険な状態になるよ。"
         },
         {
           id: "a3",
-          label: "\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u5B50\u306E\u53E3\u306B\u7121\u7406\u3084\u308A\u6C34\u3092\u6D41\u3057\u8FBC\u3080",
+          label: "ぼんやりしている子の口に無理やり水を流し込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u610F\u8B58\u304C\u306F\u3063\u304D\u308A\u3057\u306A\u3044\u3068\u304D\u306B\u7121\u7406\u306B\u98F2\u307E\u305B\u308B\u3068\u3080\u305B\u3066\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！意識がはっきりしないときに無理に飲ませるとむせて危険だよ。"
         }
       ],
-      explanation: "\u6691\u3044\u65E5\u306B\u300C\u3050\u3063\u305F\u308A\u30FB\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u30FB\u81EA\u5206\u3067\u6C34\u3092\u98F2\u3081\u306A\u3044\u300D\u306F\u91CD\u3044\u71B1\u4E2D\u75C7\u306E\u30B5\u30A4\u30F3\u3002\u3059\u3050119\u756A\u3057\u3066\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u65E5\u9670\u3067\u51B7\u3084\u305D\u3046\u3002"
+      explanation: "暑い日に「ぐったり・返事がぼんやり・自分で水を飲めない」は重い熱中症のサイン。すぐ119番して大人と一緒に日陰で冷やそう。"
     },
     {
       id: "med_15",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "bleeding_glass",
-      title: "\u5272\u308C\u305F\u30D3\u30F3\u3067\u8DB3\u3092\u6DF1\u304F\u5207\u3063\u3066\u8840\u304C\u6B62\u307E\u3089\u306A\u3044",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u901A\u8DEF\u3067\u843D\u3068\u3057\u305F\u30D3\u30F3\u304C\u5272\u308C\u3001\u8EE2\u3093\u3060\u4EBA\u304C\u8DB3\u3092\u6DF1\u304F\u5207\u3063\u3066\u305F\u304F\u3055\u3093\u306E\u8840\u304C\u51FA\u3066\u3044\u307E\u3059\uFF01",
+      title: "割れたビンで足を深く切って血が止まらない",
+      sceneDesc: "商店街の通路で落としたビンが割れ、転んだ人が足を深く切ってたくさんの血が出ています！",
       correctNumber: "119",
-      numberHint: "\u6DF1\u3044\u5207\u308A\u50B7\u3067\u8840\u304C\u305F\u304F\u3055\u3093\u51FA\u3066\u6B62\u307E\u3089\u306A\u3044\u3068\u304D\u306F\u3001\u3059\u3050\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "深い切り傷で血がたくさん出て止まらないときは、すぐ救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u5272\u308C\u305F\u30AC\u30E9\u30B9\u3067\u8DB3\u3092\u6DF1\u304F\u5207\u3063\u3066\u8840\u304C\u6B62\u307E\u3089\u306A\u3044\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u901A\u8DEF\u306E\u771F\u3093\u4E2D\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3001\u610F\u8B58\u306F\u3042\u308B\u304C\u51FA\u8840\u304C\u591A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5272\u308C\u305F\u30D3\u30F3\u306E\u98F2\u307F\u7269\u306E\u5473\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "割れたガラスで足を深く切って血が止まらない人がいる", required: true },
+        { id: "r2", label: "商店街の通路の真ん中あたり", required: true },
+        { id: "r3", label: "けが人は1人、意識はあるが出血が多い", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "割れたビンの飲み物の味を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5272\u308C\u305F\u30AC\u30E9\u30B9\u3092\u8E0F\u307E\u306A\u3044\u3088\u3046\u306B\u6C17\u3092\u3064\u3051\u3001\u304A\u5E97\u306E\u4EBA\u3084\u5927\u4EBA\u3092\u3059\u3050\u547C\u3076",
+          label: "割れたガラスを踏まないように気をつけ、お店の人や大人をすぐ呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u30AC\u30E9\u30B9\u7247\u3067\u81EA\u5206\u3082\u3051\u304C\u3092\u3057\u306A\u3044\u3088\u3046\u306B\u3057\u3066\u3001\u5927\u4EBA\u306B\u6B62\u8840\u3068119\u756A\u3092\u983C\u3082\u3046\u3002"
+          feedback: "正解！ガラス片で自分もけがをしないようにして、大人に止血と119番を頼もう。"
         },
         {
           id: "a2",
-          label: "\u7D20\u624B\u3067\u5272\u308C\u305F\u30AC\u30E9\u30B9\u3092\u62FE\u3044\u96C6\u3081\u308B",
+          label: "素手で割れたガラスを拾い集める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u306E\u624B\u3082\u6DF1\u304F\u5207\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！自分の手も深く切ってしまうよ。"
         },
         {
           id: "a3",
-          label: "\u3051\u304C\u4EBA\u306E\u8840\u3092\u7D20\u624B\u3067\u76F4\u63A5\u3055\u308F\u3063\u3066\u62ED\u304F",
+          label: "けが人の血を素手で直接さわって拭く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6E05\u6F54\u306A\u30AC\u30FC\u30BC\u3084\u30D3\u30CB\u30FC\u30EB\u888B\u3092\u4F7F\u3063\u3066\u5927\u4EBA\u304C\u624B\u5F53\u3066\u3059\u308B\u306E\u304C\u5B89\u5168\u3060\u3088\u3002"
+          feedback: "きけん！清潔なガーゼやビニール袋を使って大人が手当てするのが安全だよ。"
         }
       ],
-      explanation: "\u51FA\u8840\u304C\u591A\u3044\u6DF1\u3044\u50B7\u306F\u3059\u3050119\u756A\uFF01\u5272\u308C\u305F\u30AC\u30E9\u30B9\u306B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067\u6E05\u6F54\u306A\u5E03\u3067\u62BC\u3055\u3048\u3066\u3082\u3089\u3044\u307E\u3057\u3087\u3046\u3002"
+      explanation: "出血が多い深い傷はすぐ119番！割れたガラスに気をつけながら、近くの大人を呼んで清潔な布で押さえてもらいましょう。"
     }
   ];
 
@@ -1715,1363 +1715,1363 @@
     {
       id: "traf_01",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "car_crash",
-      title: "\u4EA4\u5DEE\u70B9\u3067\u8ECA\u540C\u58EB\u304C\u3076\u3064\u304B\u3063\u305F",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u306E\u771F\u3093\u4E2D\u3067\u8ECA\u540C\u58EB\u304C\u885D\u7A81\u3057\u3001\u904B\u8EE2\u624B\u304C\u75DB\u305D\u3046\u306B\u3057\u3066\u52D5\u3051\u307E\u305B\u3093\uFF01",
+      title: "交差点で車同士がぶつかった",
+      sceneDesc: "交差点の真ん中で車同士が衝突し、運転手が痛そうにして動けません！",
       correctNumber: "119",
-      numberHint: "\u4EA4\u901A\u4E8B\u6545\u3067\u3082\u300C\u3051\u304C\u4EBA\u304C\u3044\u308B\u300D\u3068\u304D\u306F\u3001\u547D\u3092\u52A9\u3051\u308B\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u6700\u512A\u5148\u3057\u3088\u3046\uFF01",
+      numberHint: "交通事故でも「けが人がいる」ときは、命を助ける救急の「119番」を最優先しよう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u540C\u58EB\u304C\u3076\u3064\u304B\u308B\u4EA4\u901A\u4E8B\u6545\u304C\u8D77\u304D\u305F", required: true },
-        { id: "r2", label: "\u8857\u306E\u771F\u3093\u4E2D\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B\u304C\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3055\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8ECA\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u3066\u96FB\u8A71\u3092\u5207\u308B", required: false }
+        { id: "r1", label: "車同士がぶつかる交通事故が起きた", required: true },
+        { id: "r2", label: "街の真ん中の大きな交差点", required: true },
+        { id: "r3", label: "運転手がけがをして動けなさそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "車の色だけを伝えて電話を切る", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u306B\u3068\u3069\u307E\u308A\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "歩道の安全な場所にとどまり、近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8ECA\u9053\u306B\u51FA\u308B\u3068\u307B\u304B\u306E\u8ECA\u306B\u3072\u304B\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u304B\u3089\u6B69\u9053\u306B\u3044\u3088\u3046\u3002"
+          feedback: "正解！車道に出るとほかの車にひかれる危険があるから歩道にいよう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u98DB\u3073\u51FA\u3057\u3066\u8ECA\u306E\u30C9\u30A2\u3092\u958B\u3051\u306B\u884C\u304F",
+          label: "車道に飛び出して車のドアを開けに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u307B\u304B\u306E\u8ECA\u304C\u8D70\u3063\u3066\u304F\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u8ECA\u9053\u306B\u51FA\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！ほかの車が走ってくるかもしれないから車道に出ないで！"
         },
         {
           id: "a3",
-          label: "\u6A2A\u65AD\u6B69\u9053\u306E\u771F\u3093\u4E2D\u3067\u7ACB\u3061\u6B62\u307E\u3063\u3066\u898B\u7269\u3059\u308B",
+          label: "横断歩道の真ん中で立ち止まって見物する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E8C\u6B21\u4E8B\u6545\u306B\u5DFB\u304D\u8FBC\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！二次事故に巻き込まれるおそれがあるよ。"
         }
       ],
-      explanation: "\u3051\u304C\u4EBA\u304C\u3044\u308B\u4EA4\u901A\u4E8B\u6545\u306F\u307E\u305A119\u756A\uFF08\u8B66\u5BDF\u306E110\u756A\u3082\u5FC5\u8981\u3067\u3059\u304C\u4EBA\u547D\u304C\u6700\u512A\u5148\uFF09\u3002\u8ECA\u9053\u306B\u51FA\u305A\u3001\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "けが人がいる交通事故はまず119番（警察の110番も必要ですが人命が最優先）。車道に出ず、安全な歩道から知らせましょう。"
     },
     {
       id: "traf_02",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "car_bike_crash",
-      title: "\u6A2A\u65AD\u6B69\u9053\u3067\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u63A5\u89E6",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u306E\u6A2A\u65AD\u6B69\u9053\u3067\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u3076\u3064\u304B\u308A\u3001\u81EA\u8EE2\u8ECA\u306E\u4EBA\u304C\u5012\u308C\u3066\u3044\u307E\u3059\u3002",
+      title: "横断歩道で車と自転車が接触",
+      sceneDesc: "交差点の横断歩道で車と自転車がぶつかり、自転車の人が倒れています。",
       correctNumber: "119",
-      numberHint: "\u4EBA\u304C\u5012\u308C\u3066\u3051\u304C\u3092\u3057\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u3059\u3050\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "人が倒れてけがをしているときは、すぐ救急車の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u3076\u3064\u304B\u3063\u305F", required: true },
-        { id: "r2", label: "\u5927\u304D\u306A\u4EA4\u5DEE\u70B9\u306E\u6A2A\u65AD\u6B69\u9053", required: true },
-        { id: "r3", label: "\u81EA\u8EE2\u8ECA\u306E\u4EBA\u304C\u5012\u308C\u3066\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5834\u6240\u304C\u3088\u304F\u5206\u304B\u3089\u306A\u3044\u3068\u7B54\u3048\u308B", required: false }
+        { id: "r1", label: "車と自転車がぶつかった", required: true },
+        { id: "r2", label: "大きな交差点の横断歩道", required: true },
+        { id: "r3", label: "自転車の人が倒れて動けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "場所がよく分からないと答える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u52A9\u3051\u3092\u547C\u3076",
+          label: "安全な歩道から近くの大人に助けを呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u81EA\u5206\u304C\u4E8B\u6545\u306B\u5DFB\u304D\u8FBC\u307E\u308C\u306A\u3044\u3088\u3046\u306B\u6B69\u9053\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！自分が事故に巻き込まれないように歩道から助けを呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u4E00\u4EBA\u3067\u5012\u308C\u305F\u81EA\u8EE2\u8ECA\u3092\u8ECA\u9053\u304B\u3089\u5F15\u304D\u305A\u308B",
+          label: "一人で倒れた自転車を車道から引きずる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8D70\u3063\u3066\u304F\u308B\u8ECA\u304B\u3089\u898B\u3048\u306B\u304F\u304F\u3066\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！走ってくる車から見えにくくてとても危ないよ。"
         },
         {
           id: "a3",
-          label: "\u4E8B\u6545\u306E\u3059\u3050\u6A2A\u3092\u3059\u308A\u629C\u3051\u3066\u6A2A\u65AD\u3059\u308B",
+          label: "事故のすぐ横をすり抜けて横断する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6DF7\u4E71\u3057\u305F\u8ECA\u304C\u6025\u306B\u52D5\u304F\u3053\u3068\u3082\u3042\u308B\u304B\u3089\u8FD1\u3065\u304B\u306A\u3044\u3067\u3002"
+          feedback: "きけん！混乱した車が急に動くこともあるから近づかないで。"
         }
       ],
-      explanation: "\u6A2A\u65AD\u6B69\u9053\u3067\u306E\u4E8B\u6545\u3067\u4EBA\u304C\u5012\u308C\u3066\u3044\u305F\u3089\u3059\u3050119\u756A\uFF01\u8ECA\u9053\u306B\u306F\u51FA\u305A\u3001\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "横断歩道での事故で人が倒れていたらすぐ119番！車道には出ず、歩道の安全な場所から大人に知らせましょう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_03",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "bike_crash",
-      title: "\u5546\u5E97\u8857\u306E\u89D2\u3067\u30D0\u30A4\u30AF\u304C\u8EE2\u5012",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u5165\u308A\u53E3\u306E\u89D2\u3067\u30D0\u30A4\u30AF\u304C\u8EE2\u5012\u3057\u3001\u904B\u8EE2\u624B\u304C\u8DB3\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u307E\u305B\u3093\u3002",
+      title: "商店街の角でバイクが転倒",
+      sceneDesc: "商店街の入り口の角でバイクが転倒し、運転手が足を押さえて動けません。",
       correctNumber: "119",
-      numberHint: "\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B\u4E8B\u6545\u306F\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "けがをして動けない人がいる事故は「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30D0\u30A4\u30AF\u304C\u8EE2\u5012\u3057\u3066\u3051\u304C\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u5165\u308A\u53E3\u306E\u89D2", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B1\u4EBA\u304C\u8DB3\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u5E97\u306E\u770B\u677F\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "バイクが転倒してけが人がいる", required: true },
+        { id: "r2", label: "商店街の入り口の角", required: true },
+        { id: "r3", label: "運転手1人が足を押さえて動けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "お店の看板の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u6B69\u9053\u306B\u4E0B\u304C\u308A\u3001\u304A\u5E97\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "安全な歩道に下がり、お店の大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u30AC\u30BD\u30EA\u30F3\u304C\u6F0F\u308C\u308B\u3053\u3068\u3082\u3042\u308B\u304B\u3089\u8FD1\u3065\u304D\u3059\u304E\u305A\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！ガソリンが漏れることもあるから近づきすぎず大人を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u91CD\u3044\u30D0\u30A4\u30AF\u3092\u4E00\u4EBA\u3067\u8D77\u3053\u305D\u3046\u3068\u3059\u308B",
+          label: "重いバイクを一人で起こそうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30D0\u30A4\u30AF\u306F\u91CD\u304F\u30DE\u30D5\u30E9\u30FC\u3082\u71B1\u3044\u306E\u3067\u3084\u3051\u3069\u3084\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！バイクは重くマフラーも熱いのでやけどやけがをするよ。"
         },
         {
           id: "a3",
-          label: "\u904B\u8EE2\u624B\u306E\u30D8\u30EB\u30E1\u30C3\u30C8\u3092\u7121\u7406\u3084\u308A\u8131\u304C\u305B\u308B",
+          label: "運転手のヘルメットを無理やり脱がせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9996\u3092\u3051\u304C\u3057\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u7121\u7406\u306B\u5916\u3055\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！首をけがしているかもしれないから無理に外さないで！"
         }
       ],
-      explanation: "\u8EE2\u5012\u3057\u305F\u30D0\u30A4\u30AF\u306F\u30DE\u30D5\u30E9\u30FC\u304C\u71B1\u304F\u3001\u71C3\u6599\u304C\u6F0F\u308C\u308B\u5371\u967A\u3082\u3042\u308A\u307E\u3059\u3002\u89E6\u308C\u305A\u306B119\u756A\u3057\u3001\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "転倒したバイクはマフラーが熱く、燃料が漏れる危険もあります。触れずに119番し、周りの大人に知らせましょう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_04",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "car_wall_crash",
-      title: "\u6A4B\u306E\u4E0A\u3067\u8ECA\u304C\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u306B\u885D\u7A81",
-      sceneDesc: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u4E0A\u3067\u8ECA\u304C\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u306B\u3076\u3064\u304B\u308A\u3001\u30DC\u30F3\u30CD\u30C3\u30C8\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u307E\u3059\uFF01",
+      title: "橋の上で車がガードレールに衝突",
+      sceneDesc: "川にかかる橋の上で車がガードレールにぶつかり、ボンネットから煙が出ています！",
       correctNumber: "119",
-      numberHint: "\u8ECA\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u3066\u3051\u304C\u4EBA\u3084\u706B\u707D\u306E\u304A\u305D\u308C\u304C\u3042\u308B\u3068\u304D\u306F\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "車から煙が出ていてけが人や火災のおそれがあるときは「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u304C\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u306B\u3076\u3064\u304B\u308A\u7159\u304C\u51FA\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u4E0A", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B\u304C\u8ECA\u5185\u306B\u6B8B\u3063\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u306E\u6DF1\u3055\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "車がガードレールにぶつかり煙が出ている", required: true },
+        { id: "r2", label: "川にかかる橋の上", required: true },
+        { id: "r3", label: "運転手が車内に残っているかもしれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川の深さを予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6A4B\u306E\u305F\u3082\u3068\u306E\u5B89\u5168\u306A\u6B69\u9053\u3078\u96E2\u308C\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "橋のたもとの安全な歩道へ離れ、大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8ECA\u304C\u71C3\u3048\u51FA\u3059\u5371\u967A\u3082\u3042\u308B\u304B\u3089\u3001\u3057\u3063\u304B\u308A\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！車が燃え出す危険もあるから、しっかり離れよう。"
         },
         {
           id: "a2",
-          label: "\u7159\u304C\u51FA\u3066\u3044\u308B\u8ECA\u306E\u30DC\u30F3\u30CD\u30C3\u30C8\u3092\u958B\u3051\u3066\u307F\u308B",
+          label: "煙が出ている車のボンネットを開けてみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9AD8\u6E29\u306E\u84B8\u6C17\u3084\u708E\u304C\u5674\u304D\u51FA\u3057\u3066\u5927\u3084\u3051\u3069\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！高温の蒸気や炎が噴き出して大やけどをするよ。"
         },
         {
           id: "a3",
-          label: "\u6A4B\u306E\u8ECA\u9053\u306B\u51FA\u3066\u5F8C\u308D\u306E\u8ECA\u3092\u6B62\u3081\u308B",
+          label: "橋の車道に出て後ろの車を止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6A4B\u306E\u4E0A\u306F\u9003\u3052\u5834\u304C\u5C11\u306A\u304F\u3066\u8ECA\u306B\u3072\u304B\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！橋の上は逃げ場が少なくて車にひかれる危険があるよ。"
         }
       ],
-      explanation: "\u4E8B\u6545\u8ECA\u4E21\u304B\u3089\u7159\u304C\u51FA\u3066\u3044\u308B\u3068\u304D\u306F\u8ECA\u4E21\u706B\u707D\u306E\u5371\u967A\u304C\u3042\u308A\u307E\u3059\u3002\u8FD1\u3065\u304B\u305A119\u756A\u3057\u3001\u6A4B\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+      explanation: "事故車両から煙が出ているときは車両火災の危険があります。近づかず119番し、橋から離れた安全な場所へ避難しよう。事故のときは、警察への110番も必要だよ。"
     },
     {
       id: "traf_05",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "car_crash",
-      title: "\u99C5\u524D\u30ED\u30FC\u30BF\u30EA\u30FC\u3067\u8ECA\u3068\u6B69\u884C\u8005\u304C\u63A5\u89E6",
-      sceneDesc: "\u99C5\u524D\u306E\u30ED\u30FC\u30BF\u30EA\u30FC\u3067\u8ECA\u3068\u6B69\u884C\u8005\u304C\u63A5\u89E6\u3057\u3001\u6B69\u884C\u8005\u304C\u5730\u9762\u306B\u5EA7\u308A\u8FBC\u3093\u3067\u3044\u307E\u3059\u3002",
+      title: "駅前ロータリーで車と歩行者が接触",
+      sceneDesc: "駅前のロータリーで車と歩行者が接触し、歩行者が地面に座り込んでいます。",
       correctNumber: "119",
-      numberHint: "\u6B69\u884C\u8005\u304C\u3051\u304C\u3092\u3057\u3066\u3044\u308B\u4E8B\u6545\u306F\u3001\u307E\u305A\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "歩行者がけがをしている事故は、まず救急の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u3068\u6B69\u884C\u8005\u304C\u3076\u3064\u304B\u308B\u4E8B\u6545", required: true },
-        { id: "r2", label: "\u99C5\u306E\u524D\u306E\u30ED\u30FC\u30BF\u30EA\u30FC", required: true },
-        { id: "r3", label: "\u6B69\u884C\u8005\u304C\u5EA7\u308A\u8FBC\u3093\u3067\u75DB\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30ED\u30FC\u30BF\u30EA\u30FC\u306E\u30D0\u30B9\u505C\u306E\u540D\u524D\u306F\u8A00\u308F\u306A\u3044", required: false }
+        { id: "r1", label: "車と歩行者がぶつかる事故", required: true },
+        { id: "r2", label: "駅の前のロータリー", required: true },
+        { id: "r3", label: "歩行者が座り込んで痛がっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ロータリーのバス停の名前は言わない", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6B69\u9053\u304B\u3089\u99C5\u54E1\u3055\u3093\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "歩道から駅員さんや近くの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u30ED\u30FC\u30BF\u30EA\u30FC\u306F\u30D0\u30B9\u3084\u30BF\u30AF\u30B7\u30FC\u3082\u591A\u3044\u304B\u3089\u6B69\u9053\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！ロータリーはバスやタクシーも多いから歩道から助けを呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u5165\u3063\u3066\u4E8B\u6545\u73FE\u5834\u306E\u771F\u3093\u4E2D\u3067\u58F0\u3092\u304B\u3051\u308B",
+          label: "車道に入って事故現場の真ん中で声をかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F8C\u308D\u304B\u3089\u6765\u308B\u30D0\u30B9\u3084\u8ECA\u306B\u6C17\u3065\u304B\u308C\u305A\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！後ろから来るバスや車に気づかれず危険だよ。"
         },
         {
           id: "a3",
-          label: "\u300C\u5927\u4E08\u592B\uFF1F\u300D\u3068\u805E\u3044\u3066\u3059\u3050\u7ACB\u3061\u4E0A\u304C\u3089\u305B\u308B",
+          label: "「大丈夫？」と聞いてすぐ立ち上がらせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F37\u3044\u885D\u6483\u3092\u53D7\u3051\u305F\u3042\u3068\u306F\u7121\u7406\u306B\u52D5\u304B\u3055\u306A\u3044\u65B9\u304C\u3044\u3044\u3088\u3002"
+          feedback: "きけん！強い衝撃を受けたあとは無理に動かさない方がいいよ。"
         }
       ],
-      explanation: "\u99C5\u524D\u30ED\u30FC\u30BF\u30EA\u30FC\u306F\u8ECA\u304C\u591A\u3044\u5834\u6240\u3067\u3059\u3002\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089119\u756A\u3057\u3001\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "駅前ロータリーは車が多い場所です。歩道の安全な場所から119番し、駅員さんや大人に知らせましょう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_06",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "bike_crash",
-      title: "\u4F4F\u5B85\u8857\u306E\u89D2\u3067\u81EA\u8EE2\u8ECA\u540C\u58EB\u304C\u6FC0\u7A81",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u898B\u901A\u3057\u306E\u60AA\u3044\u89D2\u3067\u81EA\u8EE2\u8ECA\u540C\u58EB\u304C\u3076\u3064\u304B\u308A\u30011\u4EBA\u304C\u982D\u3092\u6253\u3063\u3066\u52D5\u3051\u307E\u305B\u3093\u3002",
+      title: "住宅街の角で自転車同士が激突",
+      sceneDesc: "住宅街の見通しの悪い角で自転車同士がぶつかり、1人が頭を打って動けません。",
       correctNumber: "119",
-      numberHint: "\u982D\u3092\u6253\u3063\u3066\u52D5\u3051\u306A\u3044\u3051\u304C\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "頭を打って動けないけが人がいるときは「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u81EA\u8EE2\u8ECA\u540C\u58EB\u304C\u3076\u3064\u304B\u3063\u3066\u3051\u304C\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u89D2\u306E\u9053\u8DEF", required: true },
-        { id: "r3", label: "1\u4EBA\u304C\u982D\u3092\u6253\u3063\u3066\u8D77\u304D\u4E0A\u304C\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8FD1\u6240\u306E\u72AC\u306E\u540D\u524D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "自転車同士がぶつかってけが人がいる", required: true },
+        { id: "r2", label: "住宅街の角の道路", required: true },
+        { id: "r3", label: "1人が頭を打って起き上がれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "近所の犬の名前を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u304C\u6765\u306A\u3044\u304B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u3001\u8FD1\u304F\u306E\u5BB6\u306E\u5927\u4EBA\u306B\u52A9\u3051\u3092\u547C\u3076",
+          label: "車が来ないか気をつけながら、近くの家の大人に助けを呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u898B\u901A\u3057\u306E\u60AA\u3044\u89D2\u306F\u8ECA\u306B\u6CE8\u610F\u3057\u3066\u3001\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！見通しの悪い角は車に注意して、大人を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u982D\u3092\u6253\u3063\u305F\u4EBA\u3092\u7121\u7406\u306B\u7ACB\u305F\u305B\u3066\u6B69\u304B\u305B\u308B",
+          label: "頭を打った人を無理に立たせて歩かせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u982D\u3092\u6253\u3063\u305F\u3068\u304D\u306F\u52D5\u304B\u3055\u305A\u306B\u6551\u6025\u968A\u3092\u5F85\u3064\u306E\u304C\u5B89\u5168\u3060\u3088\u3002"
+          feedback: "きけん！頭を打ったときは動かさずに救急隊を待つのが安全だよ。"
         },
         {
           id: "a3",
-          label: "\u9053\u306E\u771F\u3093\u4E2D\u306B\u3057\u3083\u304C\u307F\u8FBC\u3093\u3067\u898B\u7D9A\u3051\u308B",
+          label: "道の真ん中にしゃがみ込んで見続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u66F2\u304C\u3063\u3066\u304F\u308B\u8ECA\u304B\u3089\u898B\u3048\u306A\u304F\u3066\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！曲がってくる車から見えなくて危ないよ。"
         }
       ],
-      explanation: "\u81EA\u8EE2\u8ECA\u540C\u58EB\u306E\u4E8B\u6545\u3067\u3082\u5927\u304D\u306A\u3051\u304C\u306B\u3064\u306A\u304C\u308A\u307E\u3059\u3002\u982D\u3092\u6253\u3063\u3066\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u305F\u3089119\u756A\u3057\u3001\u5B89\u5168\u306A\u4F4D\u7F6E\u304B\u3089\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+      explanation: "自転車同士の事故でも大きなけがにつながります。頭を打って動けない人がいたら119番し、安全な位置から大人を呼ぼう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_07",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "cargo_spill",
-      title: "\u30C8\u30E9\u30C3\u30AF\u306E\u8377\u7269\u304C\u5D29\u308C\u3066\u9053\u8DEF\u3092\u3075\u3055\u3050",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u3067\u30C8\u30E9\u30C3\u30AF\u306E\u8377\u53F0\u304B\u3089\u5927\u304D\u306A\u7BB1\u304C\u4F55\u500B\u3082\u843D\u3061\u3001\u9053\u8DEF\u304C\u3075\u3055\u304C\u3063\u3066\u5371\u967A\u3067\u3059\u3002\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
+      title: "トラックの荷物が崩れて道路をふさぐ",
+      sceneDesc: "交差点でトラックの荷台から大きな箱が何個も落ち、道路がふさがって危険です。けが人はいません。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u304C\u304A\u3089\u305A\u3001\u9053\u8DEF\u306E\u5371\u967A\u3084\u4EA4\u901A\u6574\u7406\u304C\u5FC5\u8981\u306A\u3068\u304D\u306F\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "けが人がおらず、道路の危険や交通整理が必要なときは警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u30C8\u30E9\u30C3\u30AF\u304B\u3089\u8377\u7269\u304C\u843D\u3061\u3066\u9053\u8DEF\u3092\u3075\u3055\u3044\u3067\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u8ECA\u304C\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7BB1\u306E\u4E2D\u8EAB\u3092\u60F3\u50CF\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "トラックから荷物が落ちて道路をふさいでいる", required: true },
+        { id: "r2", label: "街の中心の大きな交差点", required: true },
+        { id: "r3", label: "けが人はいないが車がぶつかりそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "箱の中身を想像して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u306B\u3044\u3066\u3001\u8ECA\u9053\u306B\u306F\u51FA\u306A\u3044",
+          label: "歩道の安全な場所にいて、車道には出ない",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u9053\u8DEF\u306E\u7247\u3065\u3051\u3084\u4EA4\u901A\u6574\u7406\u306F\u8B66\u5BDF\u3084\u5927\u4EBA\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "正解！道路の片づけや交通整理は警察や大人にまかせよう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u98DB\u3073\u51FA\u3057\u3066\u843D\u3061\u305F\u7BB1\u3092\u62FE\u3044\u306B\u884C\u304F",
+          label: "車道に飛び出して落ちた箱を拾いに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EA4\u5DEE\u70B9\u306E\u8ECA\u9053\u306B\u51FA\u308B\u306E\u306F\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！交差点の車道に出るのはとても危ないよ。"
         },
         {
           id: "a3",
-          label: "\u843D\u3061\u305F\u7BB1\u306E\u4E0A\u306B\u767B\u3063\u3066\u904A\u3076",
+          label: "落ちた箱の上に登って遊ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u306B\u3076\u3064\u304B\u3063\u305F\u308A\u5D29\u308C\u305F\u308A\u3057\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！車にぶつかったり崩れたりして大けがをするよ。"
         }
       ],
-      explanation: "\u9053\u8DEF\u306B\u5927\u304D\u306A\u843D\u4E0B\u7269\u304C\u3042\u3063\u3066\u4E8B\u6545\u306B\u3064\u306A\u304C\u308A\u305D\u3046\u306A\u3068\u304D\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u3078\uFF01\u81EA\u5206\u306F\u7D76\u5BFE\u306B\u8ECA\u9053\u3078\u51FA\u306A\u3044\u3088\u3046\u306B\u3057\u3088\u3046\u3002"
+      explanation: "道路に大きな落下物があって事故につながりそうなときは警察（110番）へ！自分は絶対に車道へ出ないようにしよう。"
     },
     {
       id: "traf_08",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "car_bike_crash",
-      title: "\u5B66\u6821\u524D\u306E\u6A2A\u65AD\u6B69\u9053\u3067\u63A5\u89E6\u4E8B\u6545",
-      sceneDesc: "\u5B66\u6821\u306E\u6821\u9580\u524D\u306E\u6A2A\u65AD\u6B69\u9053\u3067\u3001\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u3076\u3064\u304B\u308A\u4EBA\u304C\u5012\u308C\u3066\u3044\u307E\u3059\u3002",
+      title: "学校前の横断歩道で接触事故",
+      sceneDesc: "学校の校門前の横断歩道で、車と自転車がぶつかり人が倒れています。",
       correctNumber: "119",
-      numberHint: "\u5012\u308C\u3066\u3044\u308B\u3051\u304C\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u3001\u307E\u305A\u6551\u6025\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "倒れているけが人がいるときは、まず救急の「119番」に通報しよう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u3068\u81EA\u8EE2\u8ECA\u306E\u4E8B\u6545\u3067\u4EBA\u304C\u5012\u308C\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6821\u9580\u306E\u524D\u306E\u6A2A\u65AD\u6B69\u9053", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3001\u5730\u9762\u306B\u5012\u308C\u305F\u307E\u307E", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5B66\u6821\u306E\u30C1\u30E3\u30A4\u30E0\u306E\u97F3\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "車と自転車の事故で人が倒れている", required: true },
+        { id: "r2", label: "小学校の校門の前の横断歩道", required: true },
+        { id: "r3", label: "けが人は1人、地面に倒れたまま", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "学校のチャイムの音を説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6821\u9580\u306E\u5185\u5074\u3084\u5B89\u5168\u306A\u6B69\u9053\u3078\u4E0B\u304C\u308A\u3001\u3059\u3050\u5148\u751F\u3092\u547C\u3076",
+          label: "校門の内側や安全な歩道へ下がり、すぐ先生を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5B66\u6821\u306E\u5148\u751F\u3084\u5927\u4EBA\u306B\u3059\u3050\u77E5\u3089\u305B\u3066\u3001\u5B89\u5168\u306A\u5834\u6240\u3067\u898B\u5B88\u308D\u3046\u3002"
+          feedback: "正解！学校の先生や大人にすぐ知らせて、安全な場所で見守ろう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u51FA\u3066\u81EA\u8EE2\u8ECA\u3092\u3069\u304B\u305D\u3046\u3068\u3059\u308B",
+          label: "車道に出て自転車をどかそうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u901A\u308A\u304B\u304B\u308B\u8ECA\u306B\u3076\u3064\u304B\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！通りかかる車にぶつかる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u5012\u308C\u305F\u4EBA\u3092\u307F\u3093\u306A\u3067\u53D6\u308A\u56F2\u3093\u3067\u306E\u305E\u304D\u8FBC\u3080",
+          label: "倒れた人をみんなで取り囲んでのぞき込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6551\u6025\u968A\u54E1\u3084\u5927\u4EBA\u306E\u4EBA\u306E\u52D5\u304D\u3092\u3058\u3083\u307E\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！救急隊員や大人の人の動きをじゃましてしまうよ。"
         }
       ],
-      explanation: "\u5B66\u6821\u306E\u524D\u3067\u306E\u4E8B\u6545\u306F\u3059\u3050\u5148\u751F\u306B\u77E5\u3089\u305B\u3066119\u756A\uFF01\u8ECA\u9053\u306B\u306F\u51FA\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "学校の前での事故はすぐ先生に知らせて119番！車道には出ず、安全な場所から助けを呼びましょう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_09",
       category: "traffic",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "car_crash",
-      title: "\u4EA4\u5DEE\u70B9\u3067\u306E\u8FFD\u7A81\u4E8B\u6545\uFF08\u3051\u304C\u4EBA\u306A\u3057\u30FB\u5927\u6E0B\u6EDE\uFF09",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u3067\u8ECA\u540C\u58EB\u304C\u8EFD\u304F\u3076\u3064\u304B\u308A\u3001\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u304C2\u53F0\u304C\u52D5\u3051\u305A\u5371\u967A\u306A\u6E0B\u6EDE\u304C\u8D77\u304D\u3066\u3044\u307E\u3059\u3002",
+      title: "交差点での追突事故（けが人なし・大渋滞）",
+      sceneDesc: "交差点で車同士が軽くぶつかり、けが人はいませんが2台が動けず危険な渋滞が起きています。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u304C\u3044\u306A\u3044\u4EA4\u901A\u4E8B\u6545\u306E\u5BFE\u5FDC\u3084\u4EA4\u901A\u6574\u7406\u306F\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "けが人がいない交通事故の対応や交通整理は警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u540C\u58EB\u304C\u3076\u3064\u304B\u3063\u3066\u4EA4\u5DEE\u70B9\u3067\u6B62\u307E\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B\u306F\u5916\u306B\u51FA\u3066\u3044\u3066\u3051\u304C\u4EBA\u306F\u3044\u306A\u3055\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6D88\u9632\u8ECA\u30925\u53F0\u547C\u3093\u3067\u307B\u3057\u3044\u3068\u8A00\u3046", required: false }
+        { id: "r1", label: "車同士がぶつかって交差点で止まっている", required: true },
+        { id: "r2", label: "街の中心の交差点", required: true },
+        { id: "r3", label: "運転手は外に出ていてけが人はいなさそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "消防車を5台呼んでほしいと言う", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u96E2\u308C\u3066\u901A\u308A\u3001\u8ECA\u9053\u306B\u51FA\u306A\u3044",
+          label: "歩道の安全な場所から離れて通り、車道に出ない",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u4E8B\u6545\u73FE\u5834\u306E\u8FD1\u304F\u306F\u8ECA\u304C\u6025\u30CF\u30F3\u30C9\u30EB\u3092\u5207\u308B\u3053\u3068\u304C\u3042\u308B\u304B\u3089\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！事故現場の近くは車が急ハンドルを切ることがあるから離れよう。"
         },
         {
           id: "a2",
-          label: "\u6B62\u307E\u3063\u3066\u3044\u308B\u8ECA\u306E\u9593\u3092\u3059\u308A\u629C\u3051\u3066\u6E21\u308B",
+          label: "止まっている車の間をすり抜けて渡る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6B7B\u89D2\u304B\u3089\u5225\u306E\u8ECA\u3084\u30D0\u30A4\u30AF\u304C\u98DB\u3073\u51FA\u3057\u3066\u304F\u308B\u3088\u3002"
+          feedback: "きけん！死角から別の車やバイクが飛び出してくるよ。"
         },
         {
           id: "a3",
-          label: "\u4EA4\u5DEE\u70B9\u306E\u771F\u3093\u4E2D\u3067\u624B\u4FE1\u53F7\u3092\u3057\u3066\u8A98\u5C0E\u3059\u308B",
+          label: "交差点の真ん中で手信号をして誘導する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EA4\u901A\u6574\u7406\u306F\u8B66\u5BDF\u5B98\u306E\u4ED5\u4E8B\u3002\u5B50\u3069\u3082\u304C\u8ECA\u9053\u306B\u51FA\u3066\u306F\u3060\u3081\u3060\u3088\u3002"
+          feedback: "きけん！交通整理は警察官の仕事。子どもが車道に出てはだめだよ。"
         }
       ],
-      explanation: "\u3051\u304C\u4EBA\u304C\u3044\u306A\u3044\u4EA4\u901A\u4E8B\u6545\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u304C\u5BFE\u5FDC\u3057\u307E\u3059\u3002\u73FE\u5834\u306E\u8FD1\u304F\u3067\u306F\u8ECA\u306E\u9593\u3092\u3059\u308A\u629C\u3051\u305A\u3001\u5B89\u5168\u306B\u96E2\u308C\u307E\u3057\u3087\u3046\u3002"
+      explanation: "けが人がいない交通事故は警察（110番）が対応します。現場の近くでは車の間をすり抜けず、安全に離れましょう。"
     },
     {
       id: "traf_10",
       category: "traffic",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "car_wall_crash",
-      title: "\u72ED\u3044\u9053\u3067\u8ECA\u304C\u5840\u306B\u885D\u7A81\u30FB\u904B\u8EE2\u624B\u304C\u52D5\u3051\u306A\u3044",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u72ED\u3044\u9053\u3067\u8ECA\u304C\u5BB6\u306E\u5840\u306B\u3076\u3064\u304B\u308A\u3001\u904B\u8EE2\u624B\u304C\u30CF\u30F3\u30C9\u30EB\u306B\u4F0F\u305B\u3066\u52D5\u3051\u307E\u305B\u3093\u3002",
+      title: "狭い道で車が塀に衝突・運転手が動けない",
+      sceneDesc: "住宅街の狭い道で車が家の塀にぶつかり、運転手がハンドルに伏せて動けません。",
       correctNumber: "119",
-      numberHint: "\u904B\u8EE2\u624B\u304C\u52D5\u3051\u306A\u3044\u3068\u304D\u306F\u6025\u75C5\u3084\u5927\u3051\u304C\u306E\u304A\u305D\u308C\uFF01\u3059\u3050\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "運転手が動けないときは急病や大けがのおそれ！すぐ救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u304C\u5840\u306B\u3076\u3064\u304B\u308A\u904B\u8EE2\u624B\u304C\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u897F\u5074\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B\u304C\u610F\u8B58\u3092\u5931\u3063\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5840\u306E\u30D6\u30ED\u30C3\u30AF\u306E\u6570\u3092\u6570\u3048\u308B", required: false }
+        { id: "r1", label: "車が塀にぶつかり運転手が動けない", required: true },
+        { id: "r2", label: "住宅街の西側の通り", required: true },
+        { id: "r3", label: "運転手が意識を失っているかもしれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "塀のブロックの数を数える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u306E\u524D\u5F8C\u306B\u7ACB\u305F\u305A\u3001\u5B89\u5168\u306A\u8DDD\u96E2\u3092\u3068\u3063\u3066\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3076",
+          label: "車の前後に立たず、安全な距離をとって近くの大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8ECA\u304C\u6025\u306B\u52D5\u304D\u51FA\u3059\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u524D\u3084\u5F8C\u308D\u306B\u306F\u7ACB\u305F\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！車が急に動き出すかもしれないから、前や後ろには立たないでね。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u306E\u771F\u6B63\u9762\u306B\u7ACB\u3063\u3066\u7A93\u3092\u306E\u305E\u304D\u8FBC\u3080",
+          label: "車の真正面に立って窓をのぞき込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30A2\u30AF\u30BB\u30EB\u3092\u8E0F\u3093\u3060\u307E\u307E\u8ECA\u304C\u6025\u306B\u52D5\u304D\u51FA\u3059\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！アクセルを踏んだまま車が急に動き出す危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u58CA\u308C\u305F\u5840\u306E\u305D\u3070\u306B\u8FD1\u3065\u3044\u3066\u4E2D\u3092\u898B\u308B",
+          label: "壊れた塀のそばに近づいて中を見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5D29\u308C\u304B\u3051\u305F\u5840\u304C\u5012\u308C\u3066\u304F\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！崩れかけた塀が倒れてくるおそれがあるよ。"
         }
       ],
-      explanation: "\u904B\u8EE2\u4E2D\u306E\u6025\u75C5\u3067\u4E8B\u6545\u304C\u8D77\u304D\u308B\u3053\u3068\u3082\u3042\u308A\u307E\u3059\u3002\u8ECA\u304C\u6025\u306B\u52D5\u304F\u5371\u967A\u304C\u3042\u308B\u306E\u3067\u524D\u5F8C\u306B\u7ACB\u305F\u305A\u3001119\u756A\u3057\u3066\u5927\u4EBA\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "運転中の急病で事故が起きることもあります。車が急に動く危険があるので前後に立たず、119番して大人を呼びましょう。けが人がいる事故では、警察への110番も必要だよ。"
     },
     {
       id: "traf_11",
       category: "traffic",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "crossing_stuck",
-      title: "\u8E0F\u5207\u306E\u3059\u3050\u305D\u3070\u3067\u8ECA\u304C\u52D5\u304B\u306A\u304F\u306A\u308A\u8B66\u5831\u6A5F\u304C\u9CF4\u308A\u59CB\u3081\u305F\uFF01",
-      sceneDesc: "\u99C5\u306E\u8FD1\u304F\u306E\u7DDA\u8DEF\u308F\u304D\uFF08\u8E0F\u5207\uFF09\u3067\u8ECA\u304C\u52D5\u304B\u306A\u304F\u306A\u308A\u3001\u8D64\u3044\u8B66\u5831\u706F\u304C\u70B9\u6EC5\u3057\u59CB\u3081\u307E\u3057\u305F\uFF01\u904B\u8EE2\u624B\u306F\u5916\u306B\u51FA\u3088\u3046\u3068\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "踏切のすぐそばで車が動かなくなり警報機が鳴り始めた！",
+      sceneDesc: "駅の近くの線路わき（踏切）で車が動かなくなり、赤い警報灯が点滅し始めました！運転手は外に出ようとしています。",
       correctNumber: "110",
-      numberHint: "\u8E0F\u5207\u306E\u7DCA\u6025\u30C8\u30E9\u30D6\u30EB\u306F\u975E\u5E38\u30DC\u30BF\u30F3\u3068\u3042\u308F\u305B\u3066\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3084\u99C5\u54E1\u3055\u3093\u3078\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "踏切の緊急トラブルは非常ボタンとあわせて、警察の「110番」や駅員さんへすぐ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u8E0F\u5207\u306E\u4E2D\u3067\u8ECA\u304C\u52D5\u304B\u306A\u304F\u306A\u308A\u96FB\u8ECA\u304C\u6765\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r2", label: "\u99C5\u306E\u3059\u3050\u897F\u5074\u306E\u8E0F\u5207", required: true },
-        { id: "r3", label: "\u904B\u8EE2\u624B\u306F\u5916\u306B\u51FA\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u304C\u5927\u5909\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96FB\u8ECA\u306E\u8ECA\u4F53\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "踏切の中で車が動かなくなり電車が来そうで危険", required: true },
+        { id: "r2", label: "駅のすぐ西側の踏切", required: true },
+        { id: "r3", label: "運転手は外に出ようとしているが大変危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "電車の車体の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u7DDA\u8DEF\u306B\u5165\u3089\u305A\u3001\u8E0F\u5207\u306E\u5916\u306E\u975E\u5E38\u30DC\u30BF\u30F3\u3092\u5927\u4EBA\u306B\u983C\u3093\u3067\u96E2\u308C\u3066\u907F\u96E3\u3059\u308B",
+          label: "絶対に線路に入らず、踏切の外の非常ボタンを大人に頼んで離れて避難する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u7DDA\u8DEF\u306B\u306F\u7D76\u5BFE\u5165\u3089\u305A\u3001\u3059\u3050\u5916\u3078\u96E2\u308C\u3066\u975E\u5E38\u30DC\u30BF\u30F3\u3084\u99C5\u54E1\u3055\u3093\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01"
+          feedback: "大正解！線路には絶対入らず、すぐ外へ離れて非常ボタンや駅員さんに知らせよう！"
         },
         {
           id: "a2",
-          label: "\u8E0F\u5207\u306E\u4E2D\u306B\u5165\u3063\u3066\u8ECA\u306E\u5F8C\u308D\u3092\u62BC\u3057\u3066\u624B\u4F1D\u3046",
+          label: "踏切の中に入って車の後ろを押して手伝う",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u96FB\u8ECA\u306F\u3059\u3050\u306B\u306F\u6B62\u307E\u308C\u306A\u3044\u304B\u3089\u3001\u7D76\u5BFE\u306B\u7DDA\u8DEF\u306E\u4E2D\u306B\u5165\u3063\u3066\u306F\u3060\u3081\u3060\u3088\uFF01"
+          feedback: "きけん！電車はすぐには止まれないから、絶対に線路の中に入ってはだめだよ！"
         },
         {
           id: "a3",
-          label: "\u906E\u65AD\u6A5F\u306E\u3059\u3050\u305D\u3070\u3067\u96FB\u8ECA\u304C\u6B62\u307E\u308B\u304B\u898B\u3066\u3044\u308B",
+          label: "遮断機のすぐそばで電車が止まるか見ている",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u885D\u7A81\u3057\u305F\u7834\u7247\u304C\u98DB\u3093\u3067\u304F\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u304B\u3089\u5927\u304D\u304F\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！衝突した破片が飛んでくるおそれがあるから大きく離れよう。"
         }
       ],
-      explanation: "\u8E0F\u5207\u3067\u8ECA\u304C\u6B62\u307E\u3063\u305F\u3089\u3001\u7D76\u5BFE\u306B\u4E2D\u3078\u5165\u3089\u305A\u5927\u304D\u304F\u96E2\u308C\u307E\u3057\u3087\u3046\u3002\u8E0F\u5207\u306E\u975E\u5E38\u30DC\u30BF\u30F3\u3092\u62BC\u3057\u3001\u99C5\u54E1\u3055\u3093\u3084110\u756A\u3078\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "踏切で車が止まったら、絶対に中へ入らず大きく離れましょう。踏切の非常ボタンを押し、駅員さんや110番へすぐ知らせよう。"
     },
     {
       id: "traf_12",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "mirror_broken",
       subtle: true,
-      title: "\u516C\u5712\u524D\u306E\u30AB\u30FC\u30D6\u30DF\u30E9\u30FC\u304C\u6298\u308C\u3066\u9053\u8DEF\u306B\u306F\u307F\u51FA\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u306E\u89D2\u306E\u30AB\u30FC\u30D6\u30DF\u30E9\u30FC\u306E\u67F1\u304C\u6298\u308C\u3066\u8ECA\u9053\u306B\u306F\u307F\u51FA\u3057\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u304C\u3001\u66F2\u304C\u308B\u8ECA\u304C\u898B\u3048\u306A\u304F\u3066\u5371\u306A\u3044\u3067\u3059\u3002",
+      title: "公園前のカーブミラーが折れて道路にはみ出している",
+      sceneDesc: "よく見ると、公園の角のカーブミラーの柱が折れて車道にはみ出しています。けが人はいませんが、曲がる車が見えなくて危ないです。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u304C\u304A\u3089\u305A\u9053\u8DEF\u306E\u8A2D\u5099\u304C\u58CA\u308C\u3066\u901A\u884C\u304C\u5371\u306A\u3044\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "けが人がおらず道路の設備が壊れて通行が危ないときは、警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u30AB\u30FC\u30D6\u30DF\u30E9\u30FC\u304C\u6298\u308C\u3066\u9053\u8DEF\u306B\u306F\u307F\u51FA\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u89D2\u306E\u9053\u8DEF", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u8ECA\u306B\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u9AD8\u3055\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "カーブミラーが折れて道路にはみ出している", required: true },
+        { id: "r2", label: "公園の角の道路", required: true },
+        { id: "r3", label: "けが人はいないが車にぶつかりそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園のすべり台の高さを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5272\u308C\u305F\u93E1\u3084\u8ECA\u9053\u306B\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "割れた鏡や車道に近づかず、安全な歩道から大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5272\u308C\u305F\u93E1\u3084\u98DB\u3073\u51FA\u3057\u305F\u67F1\u306F\u5371\u306A\u3044\u304B\u3089\u89E6\u308C\u305A\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "正解！割れた鏡や飛び出した柱は危ないから触れずに知らせよう。"
         },
         {
           id: "a2",
-          label: "\u6298\u308C\u305F\u30DF\u30E9\u30FC\u3092\u7D20\u624B\u3067\u6301\u3061\u4E0A\u3052\u3066\u5143\u306E\u4F4D\u7F6E\u306B\u623B\u3059",
+          label: "折れたミラーを素手で持ち上げて元の位置に戻す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u91CD\u304F\u3066\u5272\u308C\u305F\u93E1\u3067\u624B\u3092\u5207\u3063\u305F\u308A\u3001\u8ECA\u306B\u3076\u3064\u304B\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！重くて割れた鏡で手を切ったり、車にぶつかる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u30DF\u30E9\u30FC\u304C\u898B\u3048\u306A\u3044\u89D2\u3092\u8D70\u308A\u629C\u3051\u3066\u6E21\u308B",
+          label: "ミラーが見えない角を走り抜けて渡る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u304C\u6765\u3066\u3044\u3066\u3082\u898B\u3048\u306A\u3044\u304B\u3089\u3001\u3088\u304F\u6B62\u307E\u3063\u3066\u5B89\u5168\u3092\u78BA\u304B\u3081\u3088\u3046\u3002"
+          feedback: "きけん！車が来ていても見えないから、よく止まって安全を確かめよう。"
         }
       ],
-      explanation: "\u30AB\u30FC\u30D6\u30DF\u30E9\u30FC\u3084\u6A19\u8B58\u304C\u6298\u308C\u3066\u9053\u8DEF\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u3084\u9053\u8DEF\u7BA1\u7406\u8005\u3078\u9023\u7D61\u3057\u307E\u3059\u3002\u89E6\u308C\u305A\u306B\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "カーブミラーや標識が折れて道路が危険なときは警察（110番）や道路管理者へ連絡します。触れずに安全な場所から知らせよう。"
     },
     {
       id: "traf_13",
       category: "traffic",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "car_bike_crash",
-      title: "\u4F4F\u5B85\u8857\u3067\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u63A5\u89E6\u3057\u3001\u8ECA\u304C\u6B62\u307E\u3089\u305A\u8D70\u308A\u53BB\u3063\u305F",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u9053\u3067\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u63A5\u89E6\uFF01\u8ECA\u306F\u305D\u306E\u307E\u307E\u8D70\u308A\u53BB\u308A\u3001\u81EA\u8EE2\u8ECA\u306E\u4EBA\u304C\u80A9\u3092\u62BC\u3055\u3048\u3066\u3046\u305A\u304F\u307E\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "住宅街で車と自転車が接触し、車が止まらず走り去った",
+      sceneDesc: "住宅街の道で車と自転車が接触！車はそのまま走り去り、自転車の人が肩を押さえてうずくまっています。",
       correctNumber: "119",
-      numberHint: "\u3072\u304D\u9003\u3052\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u3082\u5FC5\u8981\u3060\u3051\u3069\u3001\u307E\u305A\u3051\u304C\u3092\u3057\u3066\u3044\u308B\u4EBA\u306E\u547D\u3092\u52A9\u3051\u308B\u300C119\u756A\u300D\u3092\u6700\u512A\u5148\u3057\u3088\u3046\uFF01",
+      numberHint: "ひき逃げは警察（110番）も必要だけど、まずけがをしている人の命を助ける「119番」を最優先しよう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u3068\u81EA\u8EE2\u8ECA\u304C\u3076\u3064\u304B\u308A\u3001\u81EA\u8EE2\u8ECA\u306E\u4EBA\u304C\u3051\u304C\u3092\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u771F\u3093\u4E2D\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3067\u80A9\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u3051\u304C\u4EBA\u306E\u3053\u3068\u306F\u8A00\u308F\u305A\u8ECA\u306E\u8A71\u3060\u3051\u3059\u308B", required: false }
+        { id: "r1", label: "車と自転車がぶつかり、自転車の人がけがをしている", required: true },
+        { id: "r2", label: "住宅街の真ん中の通り", required: true },
+        { id: "r3", label: "けが人は1人で肩を押さえて動けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "けが人のことは言わず車の話だけする", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u9003\u3052\u305F\u8ECA\u3092\u8FFD\u3044\u304B\u3051\u305A\u3001\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u5927\u4EBA\u3092\u547C\u3093\u3067\u3051\u304C\u4EBA\u3092\u898B\u5B88\u308B",
+          label: "逃げた車を追いかけず、安全な歩道から大人を呼んでけが人を見守る",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u3051\u304C\u4EBA\u306E\u6551\u52A9\u304C\u6700\u512A\u5148\u3002\u8ECA\u306E\u8272\u3084\u7279\u5FB4\u3092\u899A\u3048\u3066\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u4F1D\u3048\u3088\u3046\u3002"
+          feedback: "大正解！けが人の救助が最優先。車の色や特徴を覚えて大人や警察に伝えよう。"
         },
         {
           id: "a2",
-          label: "\u9003\u3052\u305F\u8ECA\u3092\u5168\u529B\u3067\u8FFD\u3044\u304B\u3051\u3066\u6B62\u3081\u308B",
+          label: "逃げた車を全力で追いかけて止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u306B\u3072\u304B\u308C\u305F\u308A\u3001\u3051\u304C\u4EBA\u3092\u4E00\u4EBA\u306B\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！車にひかれたり、けが人を一人にしてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u3051\u304C\u4EBA\u306E\u8155\u3092\u5F15\u3063\u5F35\u3063\u3066\u5BB6\u306E\u524D\u307E\u3067\u904B\u3076",
+          label: "けが人の腕を引っ張って家の前まで運ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9AA8\u6298\u3057\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u7121\u7406\u306B\u52D5\u304B\u3055\u306A\u3044\u3067\u306D\u3002"
+          feedback: "きけん！骨折しているかもしれないから無理に動かさないでね。"
         }
       ],
-      explanation: "\u3072\u304D\u9003\u3052\u4E8B\u6545\u3067\u3082\u3001\u3051\u304C\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u307E\u305A\u547D\u3092\u52A9\u3051\u308B119\u756A\uFF01\u3042\u3068\u304B\u3089\u8B66\u5BDF\uFF08110\u756A\uFF09\u306B\u3082\u9023\u7D61\u3057\u3001\u899A\u3048\u3066\u3044\u308B\u8ECA\u306E\u8272\u306A\u3069\u3092\u4F1D\u3048\u3088\u3046\u3002"
+      explanation: "ひき逃げ事故でも、けが人がいるときはまず命を助ける119番！あとから警察（110番）にも連絡し、覚えている車の色などを伝えよう。"
     },
     {
       id: "traf_14",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "car_crash",
-      title: "\u6A4B\u306E\u9014\u4E2D\u3067\u8ECA\u304C\u6545\u969C\u3057\u3066\u6B62\u307E\u308A\u5F8C\u7D9A\u8ECA\u304C\u5371\u306A\u3044",
-      sceneDesc: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u4E0A\u3067\u8ECA\u304C\u6545\u969C\u3057\u3066\u52D5\u304B\u306A\u304F\u306A\u308A\u3001\u5F8C\u308D\u306E\u8ECA\u304C\u3088\u3051\u304D\u308C\u305A\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u3059\u3002\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
+      title: "橋の途中で車が故障して止まり後続車が危ない",
+      sceneDesc: "川にかかる橋の上で車が故障して動かなくなり、後ろの車がよけきれずぶつかりそうです。けが人はいません。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u304C\u304A\u3089\u305A\u3001\u6A4B\u306E\u4E0A\u3067\u306E\u4EA4\u901A\u6574\u7406\u3084\u5B89\u5168\u78BA\u4FDD\u304C\u5FC5\u8981\u306A\u3068\u304D\u306F\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "けが人がおらず、橋の上での交通整理や安全確保が必要なときは警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6A4B\u306E\u4E0A\u3067\u8ECA\u304C\u6545\u969C\u3057\u3066\u6B62\u307E\u308A\u8FFD\u7A81\u3057\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r2", label: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u771F\u3093\u4E2D\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5F8C\u308D\u306E\u8ECA\u304C\u5371\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u3092\u6D41\u308C\u308B\u843D\u3061\u8449\u306E\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "橋の上で車が故障して止まり追突しそうで危険", required: true },
+        { id: "r2", label: "川にかかる橋の真ん中あたり", required: true },
+        { id: "r3", label: "けが人はいないが後ろの車が危ない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川を流れる落ち葉の数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6A4B\u306E\u6B69\u9053\u3092\u5B89\u5168\u306B\u6E21\u308A\u304D\u308A\u3001\u6A4B\u306E\u5916\u304B\u3089\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "橋の歩道を安全に渡りきり、橋の外から大人や警察に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u6A4B\u306E\u4E0A\u306F\u305B\u307E\u3044\u306E\u3067\u3001\u8ECA\u9053\u306B\u306F\u51FA\u305A\u6A4B\u306E\u5916\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "正解！橋の上はせまいので、車道には出ず橋の外の安全な場所から知らせよう。"
         },
         {
           id: "a2",
-          label: "\u6A4B\u306E\u8ECA\u9053\u306B\u7ACB\u3063\u3066\u5F8C\u308D\u306E\u8ECA\u306B\u5927\u304D\u304F\u624B\u3092\u632F\u308B",
+          label: "橋の車道に立って後ろの車に大きく手を振る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30B9\u30D4\u30FC\u30C9\u3092\u51FA\u3057\u305F\u8ECA\u306B\u6C17\u3065\u304B\u308C\u305A\u3072\u304B\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！スピードを出した車に気づかれずひかれるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u6A4B\u306E\u6B04\u5E72\uFF08\u624B\u3059\u308A\uFF09\u306B\u767B\u3063\u3066\u69D8\u5B50\u3092\u898B\u308B",
+          label: "橋の欄干（手すり）に登って様子を見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5DDD\u306B\u843D\u3061\u308B\u5371\u967A\u304C\u3042\u308B\u304B\u3089\u7D76\u5BFE\u306B\u767B\u3089\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！川に落ちる危険があるから絶対に登らないで！"
         }
       ],
-      explanation: "\u6A4B\u306E\u4E0A\u3084\u898B\u901A\u3057\u306E\u60AA\u3044\u5834\u6240\u3067\u8ECA\u304C\u6B62\u307E\u3063\u3066\u3044\u308B\u3068\u8FFD\u7A81\u4E8B\u6545\u304C\u8D77\u304D\u3084\u3059\u3044\u3067\u3059\u3002\u3051\u304C\u4EBA\u304C\u306A\u3051\u308C\u3070110\u756A\u3057\u3066\u5B89\u5168\u306B\u96E2\u308C\u307E\u3057\u3087\u3046\u3002"
+      explanation: "橋の上や見通しの悪い場所で車が止まっていると追突事故が起きやすいです。けが人がなければ110番して安全に離れましょう。"
     },
     {
       id: "traf_15",
       category: "traffic",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "oil_slick",
       subtle: true,
-      title: "\u4EA4\u5DEE\u70B9\u306E\u9053\u8DEF\u306B\u6CB9\u304C\u5E83\u304F\u6F0F\u308C\u3066\u30D0\u30A4\u30AF\u304C\u6ED1\u308A\u305D\u3046",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u4EA4\u5DEE\u70B9\u306E\u30A2\u30B9\u30D5\u30A1\u30EB\u30C8\u306B\u8679\u8272\u306B\u5149\u308B\u6CB9\u306E\u3088\u3046\u306A\u6DB2\u4F53\u304C\u5E83\u304F\u5E83\u304C\u308A\u3001\u5F37\u3044\u306B\u304A\u3044\u304C\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "交差点の道路に油が広く漏れてバイクが滑りそう",
+      sceneDesc: "よく見ると、交差点のアスファルトに虹色に光る油のような液体が広く広がり、強いにおいがしています！",
       correctNumber: "119",
-      numberHint: "\u9053\u8DEF\u3078\u306E\u5927\u91CF\u306E\u6CB9\u3084\u30AC\u30BD\u30EA\u30F3\u6F0F\u308C\u306F\u3001\u706B\u707D\u3084\u7206\u767A\u306E\u5371\u967A\u304C\u3042\u308B\u305F\u3081\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u3082\u9023\u7D61\u3059\u308B\u3088\uFF01",
+      numberHint: "道路への大量の油やガソリン漏れは、火災や爆発の危険があるため消防の「119番」にも連絡するよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u9053\u8DEF\u306B\u6CB9\u306E\u3088\u3046\u306A\u6DB2\u4F53\u304C\u5E83\u304F\u6F0F\u308C\u3066\u306B\u304A\u3044\u304C\u3059\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u6ED1\u3063\u305F\u308A\u706B\u304C\u3064\u304D\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304D\u308C\u3044\u306A\u8679\u8272\u3060\u3063\u305F\u3068\u3060\u3051\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "道路に油のような液体が広く漏れてにおいがする", required: true },
+        { id: "r2", label: "街の中心の大きな交差点", required: true },
+        { id: "r3", label: "けが人はいないが滑ったり火がつきそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "きれいな虹色だったとだけ伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6CB9\u3092\u8E0F\u3093\u3060\u308A\u8FD1\u3065\u3044\u305F\u308A\u305B\u305A\u3001\u96E2\u308C\u305F\u6B69\u9053\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "油を踏んだり近づいたりせず、離れた歩道から大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u30AC\u30BD\u30EA\u30F3\u3084\u6CB9\u306F\u3059\u3079\u308A\u3084\u3059\u304F\u706B\u304C\u3064\u304F\u5371\u967A\u3082\u3042\u308B\u304B\u3089\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！ガソリンや油はすべりやすく火がつく危険もあるから離れよう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u51FA\u3066\u30CF\u30F3\u30AB\u30C1\u3067\u6CB9\u3092\u3075\u304D\u53D6\u308D\u3046\u3068\u3059\u308B",
+          label: "車道に出てハンカチで油をふき取ろうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u306B\u3072\u304B\u308C\u308B\u3046\u3048\u3001\u6CB9\u304C\u808C\u3084\u670D\u306B\u3064\u304F\u3068\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！車にひかれるうえ、油が肌や服につくととても危険だよ。"
         },
         {
           id: "a3",
-          label: "\u6CB9\u306E\u4E0A\u3092\u81EA\u8EE2\u8ECA\u3067\u52E2\u3044\u3088\u304F\u8D70\u308A\u629C\u3051\u308B",
+          label: "油の上を自転車で勢いよく走り抜ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30BF\u30A4\u30E4\u304C\u6ED1\u3063\u3066\u5927\u8EE2\u5012\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！タイヤが滑って大転倒してしまうよ。"
         }
       ],
-      explanation: "\u9053\u8DEF\u306B\u30AC\u30BD\u30EA\u30F3\u3084\u6CB9\u304C\u5E83\u304F\u6F0F\u308C\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u30B9\u30EA\u30C3\u30D7\u4E8B\u6545\u3060\u3051\u3067\u306A\u304F\u706B\u707D\u306E\u5371\u967A\u3082\u3042\u308A\u307E\u3059\u3002\u8FD1\u3065\u304B\u305A119\u756A\u3057\u3066\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "道路にガソリンや油が広く漏れているときは、スリップ事故だけでなく火災の危険もあります。近づかず119番して大人に知らせよう。道路の危険を取り除くには、警察への110番も必要だよ。"
     }
   ];
   var CRIME_SCENARIOS = [
     {
       id: "crime_01",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "intruder",
-      title: "\u5BB6\u306E\u7A93\u3092\u5272\u3063\u3066\u4FB5\u5165\u3057\u3088\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u7559\u5B88\u305D\u3046\u306A\u5BB6\u306E\u7A93\u3092\u5DE5\u5177\u3067\u3053\u3058\u958B\u3051\u3001\u4E2D\u306B\u5165\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\uFF01",
+      title: "家の窓を割って侵入しようとしている",
+      sceneDesc: "住宅街の留守そうな家の窓を工具でこじ開け、中に入ろうとしている人がいます！",
       correctNumber: "110",
-      numberHint: "\u7A7A\u304D\u5DE3\u3084\u4E0D\u6CD5\u4FB5\u5165\u306A\u3069\u306E\u72AF\u7F6A\u3092\u898B\u305F\u3089\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "空き巣や不法侵入などの犯罪を見たら、警察の「110番」に通報しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5BB6\u306E\u7A93\u3092\u58CA\u3057\u3066\u4FB5\u5165\u3057\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5357\u5074\u306E\u5BB6", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u898B\u3048\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6551\u6025\u8ECA\u3092\u547C\u3093\u3067\u307B\u3057\u3044\u3068\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "家の窓を壊して侵入しようとしている人がいる", required: true },
+        { id: "r2", label: "住宅街の南側の家", required: true },
+        { id: "r3", label: "今のところけが人は見えない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "救急車を呼んでほしいと伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3066\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "絶対に近づかず、安全な場所へ離れて大人や警察に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u72AF\u4EBA\u306B\u8FD1\u3065\u304F\u306E\u306F\u5371\u967A\u3002\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u3059\u3050\u901A\u5831\u3057\u3088\u3046\u3002"
+          feedback: "大正解！犯人に近づくのは危険。安全な場所からすぐ通報しよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u3053\u3089\uFF01\u3084\u3081\u308D\uFF01\u300D\u3068\u8FD1\u3065\u3044\u3066\u6355\u307E\u3048\u3088\u3046\u3068\u3059\u308B",
+          label: "「こら！やめろ！」と近づいて捕まえようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u304C\u53CD\u6483\u3057\u3066\u304F\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！相手が反撃してくるかもしれないから絶対に近づかないで！"
         },
         {
           id: "a3",
-          label: "\u3059\u3050\u305D\u3070\u306E\u5840\u306B\u96A0\u308C\u3066\u305A\u3063\u3068\u306E\u305E\u304D\u898B\u3059\u308B",
+          label: "すぐそばの塀に隠れてずっとのぞき見する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u898B\u3064\u304B\u3063\u305F\u3089\u5371\u967A\u3060\u304B\u3089\u3001\u3057\u3063\u304B\u308A\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！見つかったら危険だから、しっかり安全な場所へ離れよう。"
         }
       ],
-      explanation: "\u7A7A\u304D\u5DE3\u3084\u4FB5\u5165\u306A\u3069\u306E\u4E8B\u4EF6\u3092\u898B\u305F\u3089\u3001\u7D76\u5BFE\u306B\u58F0\u3092\u304B\u3051\u305F\u308A\u8FD1\u3065\u3044\u305F\u308A\u305B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "空き巣や侵入などの事件を見たら、絶対に声をかけたり近づいたりせず、安全な場所から110番しましょう。"
     },
     {
       id: "crime_02",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "car_peering",
-      title: "\u99D0\u8ECA\u4E2D\u306E\u8ECA\u306E\u30C9\u30A2\u3092\u6B21\u3005\u958B\u3051\u3088\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306B\u6B62\u307E\u3063\u3066\u3044\u308B\u3044\u304F\u3064\u3082\u306E\u8ECA\u306E\u30C9\u30A2\u30CE\u30D6\u3092\u5F15\u3063\u3071\u308A\u3001\u4E2D\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "駐車中の車のドアを次々開けようとしている",
+      sceneDesc: "住宅街に止まっているいくつもの車のドアノブを引っぱり、中をのぞき込んでいる人がいます。",
       correctNumber: "110",
-      numberHint: "\u8ECA\u4E0A\u306D\u3089\u3044\u306E\u7591\u3044\u304C\u3042\u308B\u5371\u967A\u306A\u884C\u70BA\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "車上ねらいの疑いがある危険な行為は、警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u99D0\u8ECA\u4E2D\u306E\u8ECA\u306E\u30C9\u30A2\u3092\u6B21\u3005\u958B\u3051\u3088\u3046\u3068\u306E\u305E\u3044\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u99D0\u8ECA\u5834\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8ECA\u306E\u30AC\u30BD\u30EA\u30F3\u306E\u6B8B\u91CF\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "駐車中の車のドアを次々開けようとのぞいている", required: true },
+        { id: "r2", label: "住宅街の駐車場付近", required: true },
+        { id: "r3", label: "けが人はいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "車のガソリンの残量を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8DDD\u96E2\u3092\u4FDD\u3063\u3066\u5B89\u5168\u306A\u5834\u6240\u3078\u79FB\u52D5\u3057\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3084110\u756A\u306B\u77E5\u3089\u305B\u308B",
+          label: "距離を保って安全な場所へ移動し、近くの大人や110番に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7121\u7406\u306B\u6B62\u3081\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5177\u4F53\u7684\u306A\u884C\u52D5\u3092\u4F1D\u3048\u3088\u3046\u3002"
+          feedback: "正解！無理に止めず、安全な場所から具体的な行動を伝えよう。"
         },
         {
           id: "a2",
-          label: "\u8D70\u3063\u3066\u884C\u3063\u3066\u300C\u4F55\u3057\u3066\u308B\u306E\uFF01\u300D\u3068\u554F\u3044\u8A70\u3081\u308B",
+          label: "走って行って「何してるの！」と問い詰める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u306B\u8FFD\u3044\u304B\u3051\u3089\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！相手に追いかけられる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u8ECA\u306E\u9670\u306B\u96A0\u308C\u3066\u3053\u3063\u305D\u308A\u5F8C\u3092\u3064\u3051\u308B",
+          label: "車の陰に隠れてこっそり後をつける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F8C\u3092\u3064\u3051\u308B\u306E\u306F\u5371\u967A\u3002\u8B66\u5BDF\u5B98\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "きけん！後をつけるのは危険。警察官にまかせよう。"
         }
       ],
-      explanation: "\u898B\u305F\u76EE\u3067\u306F\u306A\u304F\u300C\u4ED6\u4EBA\u306E\u8ECA\u306E\u30C9\u30A2\u3092\u6B21\u3005\u958B\u3051\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u300D\u3068\u3044\u3046\u5177\u4F53\u7684\u306A\u5371\u967A\u884C\u70BA\u3092\u51B7\u9759\u306B110\u756A\u3078\u4F1D\u3048\u307E\u3057\u3087\u3046\u3002"
+      explanation: "見た目ではなく「他人の車のドアを次々開けようとしている」という具体的な危険行為を冷静に110番へ伝えましょう。"
     },
     {
       id: "crime_03",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "shoplifting",
-      title: "\u304A\u5E97\u306E\u5546\u54C1\u3092\u7121\u65AD\u3067\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u304A\u5E97\u306E\u524D\u306B\u4E26\u3093\u3060\u5546\u54C1\u3092\u3001\u4F1A\u8A08\u305B\u305A\u306B\u888B\u3078\u8A70\u3081\u8FBC\u3093\u3067\u8D70\u308A\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "お店の商品を無断で持ち去ろうとしている",
+      sceneDesc: "商店街のお店の前に並んだ商品を、会計せずに袋へ詰め込んで走り去ろうとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u76D7\u96E3\uFF08\u7A83\u76D7\uFF09\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "盗難（窃盗）を見つけたときは、警察の「110番」に通報しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E97\u306E\u5546\u54C1\u3092\u4F1A\u8A08\u305B\u305A\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u897F\u5074\u306E\u304A\u5E97", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u3001\u5317\u306E\u65B9\u3078\u9003\u3052\u3088\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5546\u54C1\u306E\u5473\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "お店の商品を会計せず持ち去ろうとしている", required: true },
+        { id: "r2", label: "商店街の西側のお店", required: true },
+        { id: "r3", label: "けが人はいない、北の方へ逃げようとしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "商品の味を説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FFD\u3044\u304B\u3051\u305A\u3001\u304A\u5E97\u306E\u4EBA\u306B\u77E5\u3089\u305B\u3066\u8B66\u5BDF\u306B\u901A\u5831\u3059\u308B",
+          label: "追いかけず、お店の人に知らせて警察に通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u81EA\u5206\u3067\u8FFD\u3044\u304B\u3051\u305A\u306B\u3001\u304A\u5E97\u306E\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "正解！自分で追いかけずに、お店の大人と警察にまかせよう。"
         },
         {
           id: "a2",
-          label: "\u5168\u529B\u3067\u8FFD\u3044\u304B\u3051\u3066\u4F53\u5F53\u305F\u308A\u3057\u3066\u6B62\u3081\u308B",
+          label: "全力で追いかけて体当たりして止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7A81\u304D\u98DB\u3070\u3055\u308C\u305F\u308A\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！突き飛ばされたりけがをするおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u888B\u3092\u5F15\u3063\u5F35\u3063\u3066\u53D6\u308A\u8FD4\u305D\u3046\u3068\u3059\u308B",
+          label: "袋を引っ張って取り返そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u72AF\u4EBA\u306B\u8FD1\u3065\u304F\u306E\u306F\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！犯人に近づくのはとても危険だよ。"
         }
       ],
-      explanation: "\u76D7\u96E3\u3092\u76EE\u6483\u3057\u3066\u3082\u81EA\u5206\u3067\u8FFD\u3044\u304B\u3051\u305F\u308A\u6355\u307E\u3048\u3088\u3046\u3068\u305B\u305A\u3001\u304A\u5E97\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066110\u756A\u3059\u308B\u306E\u304C\u5B89\u5168\u3067\u3059\u3002"
+      explanation: "盗難を目撃しても自分で追いかけたり捕まえようとせず、お店の大人に知らせて110番するのが安全です。"
     },
     {
       id: "crime_04",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "bike_theft",
-      title: "\u99D0\u8F2A\u5834\u3067\u81EA\u8EE2\u8ECA\u306E\u9375\u3092\u5DE5\u5177\u3067\u58CA\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u99D0\u8F2A\u5834\u3067\u3001\u6B62\u3081\u3066\u3042\u308B\u81EA\u8EE2\u8ECA\u306E\u9375\u3092\u5927\u304D\u306A\u30DA\u30F3\u30C1\u3067\u7121\u7406\u3084\u308A\u5207\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "駐輪場で自転車の鍵を工具で壊している",
+      sceneDesc: "駅の駐輪場で、止めてある自転車の鍵を大きなペンチで無理やり切ろうとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u81EA\u8EE2\u8ECA\u306E\u9375\u3092\u58CA\u3057\u3066\u76D7\u3082\u3046\u3068\u3057\u3066\u3044\u308B\u884C\u70BA\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "自転車の鍵を壊して盗もうとしている行為は、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u99D0\u8F2A\u5834\u3067\u81EA\u8EE2\u8ECA\u306E\u9375\u3092\u5DE5\u5177\u3067\u58CA\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u6A2A\u306E\u99D0\u8F2A\u5834", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5DE5\u5177\u3092\u6301\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u99C5\u306E\u304A\u5F01\u5F53\u306E\u7A2E\u985E\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "駐輪場で自転車の鍵を工具で壊している人がいる", required: true },
+        { id: "r2", label: "駅の横の駐輪場", required: true },
+        { id: "r3", label: "けが人はいないが工具を持っている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "駅のお弁当の種類を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u306B\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B",
+          label: "近づかずに駅員さんや大人に知らせ、警察へ通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5DE5\u5177\u3092\u6301\u3063\u3066\u3044\u308B\u4EBA\u306B\u306F\u7279\u306B\u8FD1\u3065\u3044\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "正解！工具を持っている人には特に近づいてはいけないよ。"
         },
         {
           id: "a2",
-          label: "\u5DE5\u5177\u3092\u53D6\u308A\u4E0A\u3052\u3088\u3046\u3068\u3059\u308B",
+          label: "工具を取り上げようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5DE5\u5177\u3067\u3051\u304C\u3092\u3055\u305B\u3089\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308A\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！工具でけがをさせられるおそれがあり大変危険だよ。"
         },
         {
           id: "a3",
-          label: "\u76EE\u306E\u524D\u306B\u7ACB\u3063\u3066\u306B\u3089\u307F\u3064\u3051\u308B",
+          label: "目の前に立ってにらみつける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u3092\u523A\u6FC0\u305B\u305A\u3001\u3059\u3050\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！相手を刺激せず、すぐ安全な場所へ離れよう。"
         }
       ],
-      explanation: "\u5DE5\u5177\u3092\u6301\u3063\u3066\u3044\u308B\u4EBA\u306B\u306F\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066\u8B66\u5BDF\uFF08110\u756A\uFF09\u306B\u5BFE\u5FDC\u3057\u3066\u3082\u3089\u3044\u307E\u3057\u3087\u3046\u3002"
+      explanation: "工具を持っている人には絶対に近づかず、駅員さんや大人に知らせて警察（110番）に対応してもらいましょう。"
     },
     {
       id: "crime_05",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "bag_theft",
-      title: "\u30D9\u30F3\u30C1\u306E\u7F6E\u304D\u5F15\u304D\u3092\u3057\u3088\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u516C\u5712\u3067\u904A\u3093\u3067\u3044\u308B\u4EBA\u306E\u30AB\u30D0\u30F3\u3092\u3001\u30D9\u30F3\u30C1\u304B\u3089\u3053\u3063\u305D\u308A\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "ベンチの置き引きをしようとしている",
+      sceneDesc: "公園で遊んでいる人のカバンを、ベンチからこっそり持ち去ろうとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u4ED6\u4EBA\u306E\u30AB\u30D0\u30F3\u3092\u76D7\u3082\u3046\u3068\u3059\u308B\u7F6E\u304D\u5F15\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "他人のカバンを盗もうとする置き引きは、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u30D9\u30F3\u30C1\u306E\u4ED6\u4EBA\u306E\u30AB\u30D0\u30F3\u3092\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5E83\u5834\u308F\u304D\u306E\u30D9\u30F3\u30C1", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u5674\u6C34\u306E\u9AD8\u3055\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ベンチの他人のカバンを持ち去ろうとしている", required: true },
+        { id: "r2", label: "公園の広場わきのベンチ", required: true },
+        { id: "r3", label: "けが人はいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園の噴水の高さだけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B",
+          label: "安全な場所から周りの大人に知らせ、警察へ通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7121\u7406\u306B\u6B62\u3081\u306B\u884C\u304B\u305A\u3001\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u9023\u7D61\u3057\u3088\u3046\u3002"
+          feedback: "正解！無理に止めに行かず、大人と警察に連絡しよう。"
         },
         {
           id: "a2",
-          label: "\u30AB\u30D0\u30F3\u3092\u596A\u3044\u8FD4\u305D\u3046\u3068\u3064\u304B\u307F\u304B\u304B\u308B",
+          label: "カバンを奪い返そうとつかみかかる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7A81\u304D\u98DB\u3070\u3055\u308C\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！突き飛ばされて大けがをするおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u4E00\u4EBA\u3067\u9060\u304F\u307E\u3067\u5F8C\u3092\u3064\u3051\u3066\u3044\u304F",
+          label: "一人で遠くまで後をつけていく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u901A\u308A\u306E\u5C11\u306A\u3044\u5834\u6240\u3078\u884C\u304F\u3068\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！人通りの少ない場所へ行くととても危ないよ。"
         }
       ],
-      explanation: "\u7F6E\u304D\u5F15\u304D\u3092\u898B\u3066\u3082\u4E00\u4EBA\u3067\u7ACB\u3061\u5411\u304B\u308F\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "置き引きを見ても一人で立ち向かわず、安全な場所から大人に知らせて110番しましょう。"
     },
     {
       id: "crime_06",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "dangerous_jaywalk",
-      title: "\u8D64\u4FE1\u53F7\u306E\u8ECA\u9053\u306B\u4F55\u5EA6\u3082\u98DB\u3073\u51FA\u3057\u3066\u8ECA\u3092\u6B62\u3081\u308B\u5371\u967A\u884C\u70BA",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u3067\u8D64\u4FE1\u53F7\u306A\u306E\u306B\u4F55\u5EA6\u3082\u8ECA\u9053\u3078\u98DB\u3073\u51FA\u3057\u3001\u8D70\u3063\u3066\u304F\u308B\u8ECA\u3092\u6025\u30D6\u30EC\u30FC\u30AD\u3055\u305B\u3066\u3044\u3066\u5927\u5909\u5371\u967A\u3067\u3059\u3002",
+      title: "赤信号の車道に何度も飛び出して車を止める危険行為",
+      sceneDesc: "交差点で赤信号なのに何度も車道へ飛び出し、走ってくる車を急ブレーキさせていて大変危険です。",
       correctNumber: "110",
-      numberHint: "\u5927\u304D\u306A\u4E8B\u6545\u306B\u3064\u306A\u304C\u308A\u305D\u3046\u306A\u5371\u967A\u884C\u70BA\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3078\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "大きな事故につながりそうな危険行為は、警察の「110番」へ連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u8D64\u4FE1\u53F7\u306E\u8ECA\u9053\u306B\u4F55\u5EA6\u3082\u98DB\u3073\u51FA\u3057\u3066\u5371\u967A", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u307E\u3060\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u4E8B\u6545\u306B\u306A\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4FE1\u53F7\u6A5F\u306E\u9AD8\u3055\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "赤信号の車道に何度も飛び出して危険", required: true },
+        { id: "r2", label: "街の中心の交差点", required: true },
+        { id: "r3", label: "まだけが人はいないが事故になりそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "信号機の高さを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u306F\u5B89\u5168\u306A\u6B69\u9053\u306B\u3068\u3069\u307E\u308A\u3001\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "自分は安全な歩道にとどまり、大人と警察に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u8ECA\u9053\u306B\u306F\u7D76\u5BFE\u306B\u51FA\u305A\u3001\u8B66\u5BDF\u5B98\u306B\u5B89\u5168\u306B\u4FDD\u8B77\u3057\u3066\u3082\u3089\u304A\u3046\u3002"
+          feedback: "正解！車道には絶対に出ず、警察官に安全に保護してもらおう。"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u98DB\u3073\u51FA\u3057\u3066\u8155\u3092\u5F15\u3063\u3071\u3063\u3066\u9023\u308C\u623B\u3059",
+          label: "車道に飛び出して腕を引っぱって連れ戻す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u307E\u3067\u8ECA\u306B\u3072\u304B\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！自分まで車にひかれる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u9762\u767D\u304C\u3063\u3066\u8FD1\u304F\u3067\u58F0\u3092\u304B\u3051\u3066\u304B\u3089\u304B\u3046",
+          label: "面白がって近くで声をかけてからかう",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u3092\u9A5A\u304B\u305B\u308B\u3068\u3055\u3089\u306B\u5371\u306A\u3044\u884C\u52D5\u306B\u3064\u306A\u304C\u308B\u3088\u3002"
+          feedback: "きけん！相手を驚かせるとさらに危ない行動につながるよ。"
         }
       ],
-      explanation: "\u4E8B\u6545\u306B\u3064\u306A\u304C\u308B\u5371\u967A\u306A\u4EA4\u901A\u30C8\u30E9\u30D6\u30EB\u306F110\u756A\uFF01\u81EA\u5206\u306F\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u96E2\u308C\u3066\u901A\u5831\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "事故につながる危険な交通トラブルは110番！自分は安全な歩道から離れて通報しましょう。"
     },
     {
       id: "crime_07",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "vandalism",
-      title: "\u81EA\u52D5\u8CA9\u58F2\u6A5F\u3092\u5F37\u304F\u53E9\u3044\u3066\u58CA\u305D\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u81EA\u52D5\u8CA9\u58F2\u6A5F\u3092\u4F55\u5EA6\u3082\u5F37\u304F\u53E9\u3044\u305F\u308A\u8E74\u3063\u305F\u308A\u3057\u3066\u3001\u58CA\u3057\u3066\u4E2D\u8EAB\u3092\u53D6\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "自動販売機を強く叩いて壊そうとしている",
+      sceneDesc: "商店街の自動販売機を何度も強く叩いたり蹴ったりして、壊して中身を取ろうとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u7269\u3092\u58CA\u3057\u3066\u76D7\u3082\u3046\u3068\u3059\u308B\u884C\u70BA\u306F\u72AF\u7F6A\uFF01\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\u3002",
+      numberHint: "物を壊して盗もうとする行為は犯罪！警察の「110番」に通報しよう。",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u81EA\u52D5\u8CA9\u58F2\u6A5F\u3092\u53E9\u3044\u3066\u58CA\u305D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u6771\u5074\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u30AC\u30E9\u30B9\u304C\u5272\u308C\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u597D\u304D\u306A\u98F2\u307F\u7269\u306E\u540D\u524D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "自動販売機を叩いて壊そうとしている人がいる", required: true },
+        { id: "r2", label: "商店街の東側の通り", required: true },
+        { id: "r3", label: "けが人はいないがガラスが割れそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "好きな飲み物の名前を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u304A\u5E97\u306E\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "安全な場所へ離れ、お店の大人や警察に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u66B4\u308C\u3066\u3044\u308B\u4EBA\u306B\u306F\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u901A\u5831\u3057\u3088\u3046\u3002"
+          feedback: "正解！暴れている人には近づかず、安全な場所から通報しよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u58CA\u3057\u3061\u3083\u3060\u3081\u3060\u3088\uFF01\u300D\u3068\u3059\u3050\u8FD1\u304F\u3067\u6CE8\u610F\u3059\u308B",
+          label: "「壊しちゃだめだよ！」とすぐ近くで注意する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8208\u596E\u3057\u3066\u3044\u308B\u4EBA\u306B\u8FD1\u3065\u304F\u306E\u306F\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！興奮している人に近づくのはとても危ないよ。"
         },
         {
           id: "a3",
-          label: "\u3059\u3050\u96A3\u3067\u98F2\u307F\u7269\u3092\u8CB7\u304A\u3046\u3068\u3059\u308B",
+          label: "すぐ隣で飲み物を買おうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7834\u7247\u304C\u98DB\u3093\u3060\u308A\u5DFB\u304D\u8FBC\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！破片が飛んだり巻き込まれるおそれがあるよ。"
         }
       ],
-      explanation: "\u7269\u3092\u58CA\u3057\u3066\u3044\u308B\u4EBA\u3092\u898B\u305F\u3089\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u8DDD\u96E2\u3092\u3068\u3063\u3066\u5927\u4EBA\u3084110\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "物を壊している人を見たら絶対に近づかず、安全な距離をとって大人や110番に知らせましょう。"
     },
     {
       id: "crime_08",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "intruder",
-      title: "\u4ED6\u4EBA\u306E\u5BB6\u306E\u30DD\u30B9\u30C8\u304B\u3089\u624B\u7D19\u3092\u629C\u304D\u53D6\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u3067\u3001\u3044\u304F\u3064\u3082\u306E\u5BB6\u306E\u30DD\u30B9\u30C8\u306B\u624B\u3092\u5165\u308C\u3066\u624B\u7D19\u3084\u90F5\u4FBF\u7269\u3092\u52DD\u624B\u306B\u629C\u304D\u53D6\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "他人の家のポストから手紙を抜き取っている",
+      sceneDesc: "住宅街で、いくつもの家のポストに手を入れて手紙や郵便物を勝手に抜き取っている人がいます。",
       correctNumber: "110",
-      numberHint: "\u4ED6\u4EBA\u306E\u90F5\u4FBF\u7269\u3092\u52DD\u624B\u306B\u629C\u304D\u53D6\u308B\u76D7\u96E3\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "他人の郵便物を勝手に抜き取る盗難は、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5BB6\u306E\u30DD\u30B9\u30C8\u304B\u3089\u90F5\u4FBF\u7269\u3092\u52DD\u624B\u306B\u629C\u304D\u53D6\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u5317\u5074\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30DD\u30B9\u30C8\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "家のポストから郵便物を勝手に抜き取っている", required: true },
+        { id: "r2", label: "住宅街の北側の通り", required: true },
+        { id: "r3", label: "けが人はいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ポストの色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6C17\u3065\u304B\u308C\u306A\u3044\u3088\u3046\u306B\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "気づかれないように安全な場所へ離れ、大人や警察に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7121\u7406\u306B\u6B62\u3081\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u72B6\u6CC1\u3092\u4F1D\u3048\u3088\u3046\u3002"
+          feedback: "正解！無理に止めず、安全な場所から状況を伝えよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u305D\u308C\u307C\u304F\u306E\u8FD1\u6240\u306E\u4EBA\u306E\u624B\u7D19\u3060\uFF01\u300D\u3068\u8FFD\u3044\u304B\u3051\u308B",
+          label: "「それぼくの近所の人の手紙だ！」と追いかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E00\u4EBA\u3067\u8FFD\u3044\u304B\u3051\u308B\u3068\u5371\u306A\u3044\u76EE\u306B\u3042\u3046\u304B\u3082\u3057\u308C\u306A\u3044\u3088\u3002"
+          feedback: "きけん！一人で追いかけると危ない目にあうかもしれないよ。"
         },
         {
           id: "a3",
-          label: "\u76EE\u306E\u524D\u3067\u30B9\u30DE\u30DB\u3092\u5411\u3051\u3066\u64AE\u5F71\u3057\u7D9A\u3051\u308B",
+          label: "目の前でスマホを向けて撮影し続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u3092\u6012\u3089\u305B\u3066\u8972\u308F\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！相手を怒らせて襲われる危険があるよ。"
         }
       ],
-      explanation: "\u90F5\u4FBF\u7269\u306E\u629C\u304D\u53D6\u308A\u306F\u72AF\u7F6A\u3067\u3059\u3002\u8FD1\u3065\u3044\u3066\u6CE8\u610F\u3057\u305F\u308A\u64AE\u5F71\u3057\u3088\u3046\u3068\u305B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "郵便物の抜き取りは犯罪です。近づいて注意したり撮影しようとせず、安全な場所から110番しましょう。"
     },
     {
       id: "crime_09",
       category: "crime",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "intruder",
-      title: "\u5B66\u6821\u306E\u88CF\u9580\u306E\u30D5\u30A7\u30F3\u30B9\u3092\u4E57\u308A\u8D8A\u3048\u3066\u4FB5\u5165",
-      sceneDesc: "\u9589\u307E\u3063\u3066\u3044\u308B\u5B66\u6821\u306E\u88CF\u9580\u306E\u30D5\u30A7\u30F3\u30B9\u3092\u4E57\u308A\u8D8A\u3048\u3066\u3001\u6577\u5730\u306E\u4E2D\u306B\u4FB5\u5165\u3057\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "学校の裏門のフェンスを乗り越えて侵入",
+      sceneDesc: "閉まっている学校の裏門のフェンスを乗り越えて、敷地の中に侵入しようとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u5B66\u6821\u3078\u306E\u4E0D\u6CD5\u4FB5\u5165\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u5148\u751F\u3078\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "学校への不法侵入は、警察の「110番」と先生へすぐ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5B66\u6821\u306E\u88CF\u9580\u306E\u30D5\u30A7\u30F3\u30B9\u3092\u4E57\u308A\u8D8A\u3048\u3066\u4FB5\u5165\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u88CF\u9580\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u6821\u5185\u306B\u5B50\u3069\u3082\u304C\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u904B\u52D5\u4F1A\u306E\u65E5\u7A0B\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "学校の裏門のフェンスを乗り越えて侵入している", required: true },
+        { id: "r2", label: "小学校の裏門付近", required: true },
+        { id: "r3", label: "今のところけが人はいないが校内に子どもがいる", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "運動会の日程を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u88CF\u9580\u306B\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u8077\u54E1\u5BA4\u306E\u5148\u751F\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3059\u308B",
+          label: "裏門に近づかず、すぐ職員室の先生や大人に知らせて安全な場所へ避難する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u81EA\u5206\u306E\u5B89\u5168\u3092\u5B88\u308A\u306A\u304C\u3089\u3059\u3050\u5148\u751F\u3068\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "大正解！自分の安全を守りながらすぐ先生と警察に知らせよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u3060\u308C\u3067\u3059\u304B\uFF01\u300D\u3068\u4E00\u4EBA\u3067\u8FD1\u3065\u3044\u3066\u78BA\u304B\u3081\u308B",
+          label: "「だれですか！」と一人で近づいて確かめる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E0D\u6CD5\u4FB5\u5165\u3057\u305F\u4EBA\u306B\u5B50\u3069\u3082\u4E00\u4EBA\u3067\u8FD1\u3065\u304F\u306E\u306F\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！不法侵入した人に子ども一人で近づくのは大変危険だよ。"
         },
         {
           id: "a3",
-          label: "\u6821\u5EAD\u3067\u305D\u306E\u307E\u307E\u904A\u3073\u7D9A\u3051\u308B",
+          label: "校庭でそのまま遊び続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3059\u3050\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066\u5B89\u5168\u306A\u6559\u5BA4\u3084\u5834\u6240\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+          feedback: "きけん！すぐ大人に知らせて安全な教室や場所へ避難しよう。"
         }
       ],
-      explanation: "\u5B66\u6821\u306B\u52DD\u624B\u306B\u5165\u308D\u3046\u3068\u3059\u308B\u4EBA\u3092\u898B\u305F\u3089\u3001\u8FD1\u3065\u304B\u305A\u306B\u3059\u3050\u5148\u751F\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "学校に勝手に入ろうとする人を見たら、近づかずにすぐ先生や近くの大人に知らせて110番しましょう。"
     },
     {
       id: "crime_10",
       category: "crime",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "bike_theft",
-      title: "\u99D0\u8F2A\u5834\u304B\u3089\u9375\u306E\u3064\u3044\u305F\u81EA\u8EE2\u8ECA\u3092\u7121\u7406\u3084\u308A\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u99D0\u8F2A\u5834\u3067\u3001\u5F8C\u8F2A\u306B\u9375\u304C\u304B\u304B\u3063\u305F\u307E\u307E\u306E\u81EA\u8EE2\u8ECA\u3092\u6301\u3061\u4E0A\u3052\u3066\u8EFD\u30C8\u30E9\u30C3\u30AF\u306B\u7A4D\u3082\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\u3002",
+      title: "駐輪場から鍵のついた自転車を無理やり持ち去ろうとしている",
+      sceneDesc: "駅の駐輪場で、後輪に鍵がかかったままの自転車を持ち上げて軽トラックに積もうとしている人がいます。",
       correctNumber: "110",
-      numberHint: "\u4ED6\u4EBA\u306E\u81EA\u8EE2\u8ECA\u3092\u7121\u7406\u3084\u308A\u6301\u3061\u53BB\u308B\u76D7\u96E3\u306E\u7591\u3044\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "他人の自転車を無理やり持ち去る盗難の疑いは、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u9375\u306E\u304B\u304B\u3063\u305F\u81EA\u8EE2\u8ECA\u3092\u7121\u7406\u3084\u308A\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u6771\u5074\u306E\u99D0\u8F2A\u5834", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96FB\u8ECA\u306E\u8ECA\u4E21\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "鍵のかかった自転車を無理やり持ち去ろうとしている", required: true },
+        { id: "r2", label: "駅の東側の駐輪場", required: true },
+        { id: "r3", label: "けが人はいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "電車の車両数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u306B\u99C5\u54E1\u3055\u3093\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B",
+          label: "近づかずに駅員さんや大人に知らせ、警察へ通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7121\u7406\u306B\u6B62\u3081\u306B\u884C\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8B66\u5BDF\u5B98\u306B\u4F1D\u3048\u3088\u3046\u3002"
+          feedback: "正解！無理に止めに行かず、安全な場所から警察官に伝えよう。"
         },
         {
           id: "a2",
-          label: "\u81EA\u8EE2\u8ECA\u306E\u30CF\u30F3\u30C9\u30EB\u3092\u3064\u304B\u3093\u3067\u5F15\u304D\u6B62\u3081\u308B",
+          label: "自転車のハンドルをつかんで引き止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u306B\u5F15\u304D\u305A\u3089\u308C\u305F\u308A\u3051\u304C\u3092\u3059\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！車に引きずられたりけがをする危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u8ECA\u306E\u5F8C\u308D\u306B\u7ACB\u3063\u3066\u767A\u9032\u3067\u304D\u306A\u3044\u3088\u3046\u306B\u3059\u308B",
+          label: "車の後ろに立って発進できないようにする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u304C\u30D0\u30C3\u30AF\u3057\u3066\u3072\u304B\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308A\u7D76\u5BFE\u306B\u3060\u3081\u3060\u3088\uFF01"
+          feedback: "きけん！車がバックしてひかれるおそれがあり絶対にだめだよ！"
         }
       ],
-      explanation: "\u8ECA\u3092\u4F7F\u3063\u305F\u76D7\u96E3\u73FE\u5834\u3067\u306F\u3001\u8ECA\u306E\u524D\u306B\u7ACB\u3063\u305F\u308A\u6B62\u3081\u3088\u3046\u3068\u3059\u308B\u306E\u306F\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u5B89\u5168\u306A\u5834\u6240\u304B\u3089110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "車を使った盗難現場では、車の前に立ったり止めようとするのは大変危険です。安全な場所から110番しましょう。"
     },
     {
       id: "crime_11",
       category: "crime",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "stranger_lure",
       subtle: true,
-      title: "\u516C\u5712\u3067\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u3092\u8ECA\u3078\u8A98\u304A\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u308F\u304D\u306B\u6B62\u307E\u3063\u305F\u8ECA\u306E\u305D\u3070\u3067\u3001\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u306B\u304A\u83D3\u5B50\u3092\u898B\u305B\u3066\u8155\u3092\u5F15\u304D\u3001\u8ECA\u3078\u4E57\u305B\u3088\u3046\u3068\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "公園で知らない人が子どもを車へ誘おうとしている",
+      sceneDesc: "よく見ると、公園わきに止まった車のそばで、知らない人が子どもにお菓子を見せて腕を引き、車へ乗せようとしています！",
       correctNumber: "110",
-      numberHint: "\u9023\u308C\u53BB\u308A\u3084\u58F0\u304B\u3051\u306E\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u305F\u3089\u3001\u8FF7\u308F\u305A\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u5468\u308A\u306E\u5927\u4EBA\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "連れ去りや声かけの不審な行動を見たら、迷わず警察の「110番」と周りの大人へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u3092\u7121\u7406\u3084\u308A\u8ECA\u306B\u4E57\u305B\u3088\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5165\u308A\u53E3\u306E\u9053\u8DEF\u308F\u304D", required: true },
-        { id: "r3", label: "\u5B50\u3069\u3082\u304C\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50\u3067\u5927\u5909\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u83D3\u5B50\u306E\u540D\u524D\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "知らない人が子どもを無理やり車に乗せようとしている", required: true },
+        { id: "r2", label: "公園の入り口の道路わき", required: true },
+        { id: "r3", label: "子どもが困っている様子で大変危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "お菓子の名前だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u4E00\u4EBA\u3067\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u8FD1\u304F\u306E\u5927\u4EBA\u3084\u304A\u5E97\u306B\u5927\u58F0\u3067\u52A9\u3051\u3092\u6C42\u3081\u308B",
+          label: "自分一人で近づかず、すぐ近くの大人やお店に大声で助けを求める",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5927\u4EBA\u306E\u529B\u3092\u501F\u308A\u3066\u3059\u3050\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B\u306E\u304C\u3044\u3061\u3070\u3093\u5B89\u5168\u3060\u3088\u3002"
+          feedback: "大正解！大人の力を借りてすぐ警察へ通報するのがいちばん安全だよ。"
         },
         {
           id: "a2",
-          label: "\u4E00\u4EBA\u3067\u76F8\u624B\u306E\u670D\u3092\u5F15\u3063\u5F35\u3063\u3066\u6226\u304A\u3046\u3068\u3059\u308B",
+          label: "一人で相手の服を引っ張って戦おうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u307E\u3067\u9023\u308C\u53BB\u3089\u308C\u305F\u308A\u3051\u304C\u3092\u3055\u305B\u3089\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！自分まで連れ去られたりけがをさせられる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u304D\u3063\u3068\u77E5\u308A\u5408\u3044\u3060\u308D\u3046\u3068\u601D\u3063\u3066\u898B\u904E\u3054\u3059",
+          label: "きっと知り合いだろうと思って見過ごす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8155\u3092\u5F15\u304B\u308C\u3066\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50\u306A\u3089\u3001\u3059\u3050\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01"
+          feedback: "きけん！腕を引かれて困っている様子なら、すぐ近くの大人に知らせよう！"
         }
       ],
-      explanation: "\u5B50\u3069\u3082\u3092\u7121\u7406\u3084\u308A\u8ECA\u306B\u4E57\u305B\u3088\u3046\u3068\u3059\u308B\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u305F\u3089\u3001\u4E00\u4EBA\u3067\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "子どもを無理やり車に乗せようとする不審な行動を見たら、一人で近づかず、すぐ周りの大人に知らせて110番しましょう。"
     },
     {
       id: "crime_12",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "vandalism",
-      title: "\u99C5\u306E\u52DF\u91D1\u7BB1\u3092\u5DE5\u5177\u3067\u3053\u3058\u958B\u3051\u3088\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u30B3\u30F3\u30B3\u30FC\u30B9\u306E\u3059\u307F\u3067\u3001\u7F6E\u304B\u308C\u3066\u3044\u308B\u52DF\u91D1\u7BB1\u306E\u9375\u3092\u30D0\u30FC\u30EB\u306E\u3088\u3046\u306A\u5DE5\u5177\u3067\u3053\u3058\u958B\u3051\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u307E\u3059\uFF01",
+      title: "駅の募金箱を工具でこじ開けようとしている",
+      sceneDesc: "駅のコンコースのすみで、置かれている募金箱の鍵をバールのような工具でこじ開けようとしている人がいます！",
       correctNumber: "110",
-      numberHint: "\u52DF\u91D1\u7BB1\u3092\u58CA\u3057\u3066\u76D7\u3082\u3046\u3068\u3059\u308B\u306E\u306F\u72AF\u7F6A\uFF01\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u99C5\u54E1\u3055\u3093\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "募金箱を壊して盗もうとするのは犯罪！警察の「110番」と駅員さんへ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u99C5\u306E\u52DF\u91D1\u7BB1\u3092\u5DE5\u5177\u3067\u3053\u3058\u958B\u3051\u3088\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u5165\u308A\u53E3\u306E\u30B3\u30F3\u30B3\u30FC\u30B9", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5DE5\u5177\u3092\u6301\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u99C5\u306E\u5207\u7B26\u58F2\u308A\u5834\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "駅の募金箱を工具でこじ開けようとしている人がいる", required: true },
+        { id: "r2", label: "駅の入り口のコンコース", required: true },
+        { id: "r3", label: "けが人はいないが工具を持っている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "駅の切符売り場の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u306B\u6539\u672D\u306E\u99C5\u54E1\u3055\u3093\u3078\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B",
+          label: "近づかずに改札の駅員さんへ知らせ、警察へ通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5DE5\u5177\u3092\u6301\u3063\u3066\u3044\u308B\u4EBA\u306B\u306F\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u99C5\u54E1\u3055\u3093\u3068\u8B66\u5BDF\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "正解！工具を持っている人には絶対に近づかず、駅員さんと警察にまかせよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u3069\u308D\u307C\u3046\uFF01\u300D\u3068\u53EB\u3073\u306A\u304C\u3089\u98DB\u3073\u304B\u304B\u308B",
+          label: "「どろぼう！」と叫びながら飛びかかる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5DE5\u5177\u3067\u3051\u304C\u3092\u3055\u305B\u3089\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308A\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！工具でけがをさせられるおそれがあり大変危険だよ。"
         },
         {
           id: "a3",
-          label: "\u3059\u3050\u305D\u3070\u3067\u9854\u3092\u3058\u3063\u3068\u306E\u305E\u304D\u8FBC\u3080",
+          label: "すぐそばで顔をじっとのぞき込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u3092\u523A\u6FC0\u3057\u306A\u3044\u3088\u3046\u3001\u3057\u3063\u304B\u308A\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！相手を刺激しないよう、しっかり離れよう。"
         }
       ],
-      explanation: "\u5DE5\u5177\u3067\u7269\u3092\u58CA\u3057\u3066\u3044\u308B\u4EBA\u306B\u306F\u7D76\u5BFE\u306B\u8FD1\u3065\u3044\u3066\u306F\u3044\u3051\u307E\u305B\u3093\u3002\u5B89\u5168\u306A\u8DDD\u96E2\u3092\u4FDD\u3063\u3066\u99C5\u54E1\u3055\u3093\u3068110\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "工具で物を壊している人には絶対に近づいてはいけません。安全な距離を保って駅員さんと110番に知らせましょう。"
     },
     {
       id: "crime_13",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "fence_peering",
       subtle: true,
-      title: "\u5B66\u6821\u306E\u30D5\u30A7\u30F3\u30B9\u306E\u5916\u304B\u3089\u5B50\u3069\u3082\u3092\u3057\u3064\u3053\u304F\u64AE\u5F71\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5B66\u6821\u306E\u30D5\u30A7\u30F3\u30B9\u306E\u3059\u304D\u9593\u304B\u3089\u3001\u95A2\u4FC2\u8005\u3067\u306F\u306A\u3055\u305D\u3046\u306A\u4EBA\u304C\u6821\u5EAD\u306E\u5B50\u3069\u3082\u306B\u30AB\u30E1\u30E9\u3092\u5411\u3051\u7D9A\u3051\u3066\u3044\u307E\u3059\u3002",
+      title: "学校のフェンスの外から子どもをしつこく撮影している",
+      sceneDesc: "よく見ると、学校のフェンスのすき間から、関係者ではなさそうな人が校庭の子どもにカメラを向け続けています。",
       correctNumber: "110",
-      numberHint: "\u5B66\u6821\u306E\u5916\u304B\u3089\u5B50\u3069\u3082\u3092\u3057\u3064\u3053\u304F\u64AE\u5F71\u3059\u308B\u4E0D\u5BE9\u306A\u884C\u70BA\u306F\u3001\u5148\u751F\u3068\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "学校の外から子どもをしつこく撮影する不審な行為は、先生と警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5B66\u6821\u306E\u30D5\u30A7\u30F3\u30B9\u306E\u5916\u304B\u3089\u5B50\u3069\u3082\u3092\u3057\u3064\u3053\u304F\u64AE\u5F71\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6821\u5EAD\u308F\u304D\u306E\u30D5\u30A7\u30F3\u30B9\u6CBF\u3044", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5B50\u3069\u3082\u305F\u3061\u304C\u4E0D\u5B89\u305D\u3046\u306B\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30AB\u30E1\u30E9\u306E\u5024\u6BB5\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "学校のフェンスの外から子どもをしつこく撮影している人がいる", required: true },
+        { id: "r2", label: "小学校の校庭わきのフェンス沿い", required: true },
+        { id: "r3", label: "けが人はいないが子どもたちが不安そうにしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "カメラの値段を予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30D5\u30A7\u30F3\u30B9\u304B\u3089\u96E2\u308C\u3001\u3059\u3050\u5148\u751F\u3084\u8077\u54E1\u5BA4\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "フェンスから離れ、すぐ先生や職員室の大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u81EA\u5206\u3067\u554F\u3044\u8A70\u3081\u305A\u3001\u3059\u3050\u5148\u751F\u306B\u77E5\u3089\u305B\u3066\u5B89\u5168\u306B\u78BA\u8A8D\u3057\u3066\u3082\u3089\u304A\u3046\u3002"
+          feedback: "正解！自分で問い詰めず、すぐ先生に知らせて安全に確認してもらおう。"
         },
         {
           id: "a2",
-          label: "\u30D5\u30A7\u30F3\u30B9\u306B\u8FD1\u3065\u3044\u3066\u30AB\u30E1\u30E9\u3092\u624B\u3067\u6255\u3044\u306E\u3051\u308B",
+          label: "フェンスに近づいてカメラを手で払いのける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3064\u304B\u307E\u308C\u305F\u308A\u30C8\u30E9\u30D6\u30EB\u306B\u5DFB\u304D\u8FBC\u307E\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！つかまれたりトラブルに巻き込まれる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u30AB\u30E1\u30E9\u306B\u5411\u304B\u3063\u3066\u30D4\u30FC\u30B9\u3057\u3066\u8A71\u3057\u304B\u3051\u308B",
+          label: "カメラに向かってピースして話しかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u77E5\u3089\u306A\u3044\u4EBA\u306B\u8FD1\u3065\u3044\u305F\u308A\u500B\u4EBA\u60C5\u5831\u3092\u8A71\u3057\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "きけん！知らない人に近づいたり個人情報を話してはいけないよ。"
         }
       ],
-      explanation: "\u5B66\u6821\u306E\u307E\u308F\u308A\u3067\u4E0D\u5BE9\u306A\u64AE\u5F71\u3084\u5F85\u3061\u4F0F\u305B\u3092\u898B\u304B\u3051\u305F\u3089\u3001\u8FD1\u3065\u304B\u305A\u306B\u3059\u3050\u5148\u751F\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3066\u8B66\u5BDF\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "学校のまわりで不審な撮影や待ち伏せを見かけたら、近づかずにすぐ先生や大人に知らせて警察へ連絡しましょう。"
     },
     {
       id: "crime_14",
       category: "crime",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "store_argument",
-      title: "\u5546\u5E97\u8857\u3067\u5927\u58F0\u3067\u6012\u9CF4\u308A\u5408\u3044\u7269\u3092\u6295\u3052\u3064\u3051\u3066\u3044\u308B",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u304A\u5E97\u306E\u524D\u3067\u3001\u5927\u58F0\u3067\u6012\u9CF4\u308A\u5408\u3044\u306A\u304C\u3089\u770B\u677F\u3084\u8377\u7269\u3092\u6295\u3052\u3064\u3051\u3066\u3044\u3066\u3001\u901A\u884C\u4EBA\u306B\u5F53\u305F\u308A\u305D\u3046\u3067\u5371\u967A\u3067\u3059\uFF01",
+      title: "商店街で大声で怒鳴り合い物を投げつけている",
+      sceneDesc: "商店街のお店の前で、大声で怒鳴り合いながら看板や荷物を投げつけていて、通行人に当たりそうで危険です！",
       correctNumber: "110",
-      numberHint: "\u7269\u3092\u6295\u3052\u305F\u308A\u66B4\u308C\u3066\u3044\u308B\u30C8\u30E9\u30D6\u30EB\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u3059\u3050\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "物を投げたり暴れているトラブルは、警察の「110番」にすぐ連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E97\u306E\u524D\u3067\u6012\u9CF4\u308A\u5408\u3044\u3001\u7269\u3092\u6295\u3052\u3064\u3051\u3066\u5371\u967A", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u4E2D\u307B\u3069\u306E\u304A\u5E97\u306E\u524D", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u898B\u3048\u306A\u3044\u304C\u5F53\u305F\u308A\u305D\u3046\u3067\u5371\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30B1\u30F3\u30AB\u306E\u7406\u7531\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お店の前で怒鳴り合い、物を投げつけて危険", required: true },
+        { id: "r2", label: "商店街の中ほどのお店の前", required: true },
+        { id: "r3", label: "今のところけが人は見えないが当たりそうで危ない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ケンカの理由を予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u5B89\u5168\u306A\u5834\u6240\u3078\u5927\u304D\u304F\u96E2\u308C\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3084\u304A\u5E97\u304B\u3089\u901A\u5831\u3059\u308B",
+          label: "すぐ安全な場所へ大きく離れ、近くの大人やお店から通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7269\u304C\u98DB\u3093\u3067\u304F\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u5DFB\u304D\u8FBC\u307E\u308C\u306A\u3044\u5834\u6240\u3078\u3059\u3050\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！物が飛んでくるかもしれないから、巻き込まれない場所へすぐ離れよう。"
         },
         {
           id: "a2",
-          label: "2\u4EBA\u306E\u9593\u306B\u5165\u3063\u3066\u300C\u30B1\u30F3\u30AB\u306F\u3084\u3081\u3066\uFF01\u300D\u3068\u6B62\u3081\u308B",
+          label: "2人の間に入って「ケンカはやめて！」と止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8208\u596E\u3057\u3066\u3044\u308B\u4EBA\u306E\u9593\u306B\u5165\u308B\u3068\u5927\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！興奮している人の間に入ると大けがをするおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u3059\u3050\u8FD1\u304F\u3067\u7ACB\u3061\u6B62\u307E\u3063\u3066\u305A\u3063\u3068\u898B\u7269\u3059\u308B",
+          label: "すぐ近くで立ち止まってずっと見物する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6295\u3052\u3089\u308C\u305F\u7269\u304C\u5F53\u305F\u3063\u305F\u308A\u3001\u5DFB\u304D\u8FBC\u307E\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！投げられた物が当たったり、巻き込まれる危険があるよ。"
         }
       ],
-      explanation: "\u66B4\u308C\u3066\u3044\u308B\u4EBA\u3084\u6FC0\u3057\u3044\u30B1\u30F3\u30AB\u3092\u898B\u305F\u3089\u3001\u7D76\u5BFE\u306B\u9593\u306B\u5165\u3063\u305F\u308A\u898B\u7269\u305B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "暴れている人や激しいケンカを見たら、絶対に間に入ったり見物せず、安全な場所へ離れて110番しましょう。"
     },
     {
       id: "crime_15",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "porch_theft",
       subtle: true,
-      title: "\u7384\u95A2\u5148\u306E\u5B85\u914D\u8377\u7269\u3092\u3053\u3063\u305D\u308A\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u914D\u9054\u54E1\u3067\u306F\u306A\u3044\u4EBA\u304C\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u8FBA\u308A\u3092\u3046\u304B\u304C\u3044\u306A\u304C\u3089\u3001\u4ED6\u4EBA\u306E\u5BB6\u306E\u7384\u95A2\u5148\u306B\u7F6E\u304B\u308C\u305F\u8377\u7269\u3092\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "玄関先の宅配荷物をこっそり持ち去ろうとしている",
+      sceneDesc: "よく見ると、配達員ではない人がキョロキョロ辺りをうかがいながら、他人の家の玄関先に置かれた荷物を持ち去ろうとしています！",
       correctNumber: "110",
-      numberHint: "\u4ED6\u4EBA\u306E\u8377\u7269\u3092\u52DD\u624B\u306B\u6301\u3061\u53BB\u308B\u76D7\u96E3\uFF08\u7F6E\u304D\u914D\u6CE5\u68D2\uFF09\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "他人の荷物を勝手に持ち去る盗難（置き配泥棒）は、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u7384\u95A2\u5148\u306B\u7F6E\u304B\u308C\u305F\u8377\u7269\u3092\u52DD\u624B\u306B\u6301\u3061\u53BB\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u6771\u5074\u306E\u5BB6\u306E\u7384\u95A2\u524D", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u3001\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u9003\u3052\u3088\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8377\u7269\u306E\u4E2D\u8EAB\u304C\u4F55\u304B\u5F53\u3066\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "玄関先に置かれた荷物を勝手に持ち去ろうとしている人がいる", required: true },
+        { id: "r2", label: "住宅街の東側の家の玄関前", required: true },
+        { id: "r3", label: "けが人はいない、キョロキョロして逃げようとしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "荷物の中身が何か当てて伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u3065\u304B\u305A\u306B\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3078\u901A\u5831\u3059\u308B",
+          label: "近づかずに安全な場所から大人に知らせ、警察へ通報する",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u914D\u9054\u54E1\u3055\u3093\u3068\u306E\u3061\u304C\u3044\u3092\u3088\u304F\u89B3\u5BDF\u3067\u304D\u305F\u306D\u3002\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u901A\u5831\u3057\u3088\u3046\u3002"
+          feedback: "正解！配達員さんとのちがいをよく観察できたね。安全な場所から通報しよう。"
         },
         {
           id: "a2",
-          label: "\u8D70\u3063\u3066\u884C\u3063\u3066\u8377\u7269\u3092\u5F15\u3063\u5F35\u3063\u3066\u53D6\u308A\u8FD4\u3059",
+          label: "走って行って荷物を引っ張って取り返す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7A81\u304D\u98DB\u3070\u3055\u308C\u3066\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！突き飛ばされてけがをするおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u4E00\u4EBA\u3067\u5BB6\u307E\u3067\u3053\u3063\u305D\u308A\u5F8C\u3092\u3064\u3051\u308B",
+          label: "一人で家までこっそり後をつける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F8C\u3092\u3064\u3051\u308B\u3068\u6C17\u3065\u304B\u308C\u3066\u5371\u967A\u306A\u76EE\u306B\u3042\u3046\u3088\u3002"
+          feedback: "きけん！後をつけると気づかれて危険な目にあうよ。"
         }
       ],
-      explanation: "\u914D\u9054\u54E1\u3055\u3093\u304C\u30A4\u30F3\u30BF\u30FC\u30DB\u30F3\u3092\u62BC\u3057\u3066\u5C4A\u3051\u308B\u59FF\u3068\u3061\u304C\u3044\u3001\u8FBA\u308A\u3092\u3046\u304B\u304C\u3044\u306A\u304C\u3089\u52DD\u624B\u306B\u6301\u3061\u53BB\u308B\u306E\u306F\u76D7\u96E3\u3067\u3059\u3002\u8FD1\u3065\u304B\u305A110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "配達員さんがインターホンを押して届ける姿とちがい、辺りをうかがいながら勝手に持ち去るのは盗難です。近づかず110番しましょう。"
     },
     {
       id: "crime_16",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "suspicious_follow",
-      title: "\u99C5\u306E\u307E\u308F\u308A\u3067\u5B50\u3069\u3082\u306E\u3042\u3068\u3092\u3057\u3064\u3053\u304F\u3064\u3044\u3066\u304F\u308B\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u30ED\u30FC\u30BF\u30EA\u30FC\u304B\u3089\u5E30\u308B\u5B50\u3069\u3082\u306E\u3059\u3050\u5F8C\u308D\u3092\u3001\u77E5\u3089\u306A\u3044\u4EBA\u304C\u4E0D\u81EA\u7136\u306A\u8DDD\u96E2\u3067\u3058\u3063\u3068\u898B\u306A\u304C\u3089\u4F55\u5EA6\u3082\u5F8C\u3092\u3064\u3051\u3066\u3044\u307E\u3059\uFF01",
+      title: "駅のまわりで子どものあとをしつこくついてくる人がいる",
+      sceneDesc: "駅のロータリーから帰る子どものすぐ後ろを、知らない人が不自然な距離でじっと見ながら何度も後をつけています！",
       correctNumber: "110",
-      numberHint: "\u5F8C\u3092\u3064\u3051\u3089\u308C\u308B\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u305F\u3089\u3001\u3059\u3050\u5927\u4EBA\u306E\u3044\u308B\u5834\u6240\u3078\u907F\u96E3\u3057\u3066\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "後をつけられる不審な行動を見たら、すぐ大人のいる場所へ避難して警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5B50\u3069\u3082\u306E\u3042\u3068\u3092\u3057\u3064\u3053\u304F\u3064\u3051\u3066\u3044\u308B\u4E0D\u5BE9\u306A\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u30ED\u30FC\u30BF\u30EA\u30FC\u304B\u3089\u897F\u3078\u5411\u304B\u3046\u6B69\u9053", required: true },
-        { id: "r3", label: "\u5B50\u3069\u3082\u304C\u6016\u304C\u3063\u3066\u6025\u304E\u8DB3\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u99C5\u306E\u6642\u8A08\u306E\u91DD\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "子どものあとをしつこくつけている不審な人がいる", required: true },
+        { id: "r2", label: "駅のロータリーから西へ向かう歩道", required: true },
+        { id: "r3", label: "子どもが怖がって急ぎ足になっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "駅の時計の針の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u4E00\u4EBA\u306B\u306A\u3089\u305A\u3001\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u8FD1\u304F\u306E\u300C\u5B50\u3069\u3082110\u756A\u306E\u5BB6\u300D\u30FB\u304A\u5E97\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "一人にならず、すぐ駅員さんや近くの「子ども110番の家」・お店の大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5927\u4EBA\u306E\u3044\u308B\u660E\u308B\u3044\u5834\u6240\u3078\u3059\u3050\u907F\u96E3\u3057\u3066\u52A9\u3051\u3092\u6C42\u3081\u3088\u3046\uFF01"
+          feedback: "大正解！大人のいる明るい場所へすぐ避難して助けを求めよう！"
         },
         {
           id: "a2",
-          label: "\u632F\u308A\u5411\u3044\u3066\u300C\u3064\u3044\u3066\u3053\u306A\u3044\u3067\uFF01\u300D\u3068\u4E00\u4EBA\u3067\u6012\u9CF4\u308A\u3064\u3051\u308B",
+          label: "振り向いて「ついてこないで！」と一人で怒鳴りつける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u3092\u523A\u6FC0\u3059\u308B\u3068\u3064\u304B\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u304B\u3089\u3001\u3059\u3050\u5927\u4EBA\u306E\u3044\u308B\u5834\u6240\u3078\u9003\u3052\u3088\u3046\u3002"
+          feedback: "きけん！相手を刺激するとつかまれるおそれがあるから、すぐ大人のいる場所へ逃げよう。"
         },
         {
           id: "a3",
-          label: "\u4EBA\u901A\u308A\u306E\u306A\u3044\u7D30\u3044\u88CF\u9053\u306B\u9003\u3052\u8FBC\u3080",
+          label: "人通りのない細い裏道に逃げ込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u76EE\u306E\u306A\u3044\u9053\u306F\u304B\u3048\u3063\u3066\u5371\u306A\u3044\u3088\u3002\u304A\u5E97\u3084\u99C5\u306A\u3069\u4EBA\u304C\u305F\u304F\u3055\u3093\u3044\u308B\u5834\u6240\u3078\u884C\u3053\u3046\uFF01"
+          feedback: "きけん！人目のない道はかえって危ないよ。お店や駅など人がたくさんいる場所へ行こう！"
         }
       ],
-      explanation: "\u5F8C\u308D\u3092\u3064\u3051\u3089\u308C\u3066\u3044\u308B\u3068\u611F\u3058\u305F\u308A\u898B\u304B\u3051\u305F\u308A\u3057\u305F\u3089\u3001\u4EBA\u901A\u308A\u306E\u591A\u3044\u304A\u5E97\u3084\u99C5\u54E1\u3055\u3093\u306E\u3068\u3053\u308D\u3078\u907F\u96E3\u3057\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "後ろをつけられていると感じたり見かけたりしたら、人通りの多いお店や駅員さんのところへ避難し、大人と一緒に110番しましょう。"
     },
     {
       id: "crime_17",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "stranger_lure",
-      title: "\u5546\u5E97\u8857\u306E\u88CF\u9053\u3067\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u3092\u8A98\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u3059\u307F\u306E\u4EBA\u901A\u308A\u304C\u5C11\u306A\u3044\u5834\u6240\u3067\u3001\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u306B\u300C\u4EBA\u6C17\u306E\u304A\u3082\u3061\u3083\u3092\u3042\u3052\u308B\u304B\u3089\u3053\u3063\u3061\u3078\u304A\u3044\u3067\u300D\u3068\u8155\u3092\u5F15\u3044\u3066\u3044\u307E\u3059\uFF01",
+      title: "商店街の裏道で知らない人が子どもを誘っている",
+      sceneDesc: "商店街のすみの人通りが少ない場所で、知らない人が子どもに「人気のおもちゃをあげるからこっちへおいで」と腕を引いています！",
       correctNumber: "110",
-      numberHint: "\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u3092\u8A98\u3063\u3066\u9023\u308C\u3066\u884C\u3053\u3046\u3068\u3059\u308B\u306E\u306F\u5927\u5909\u5371\u967A\uFF01\u3059\u3050\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u5927\u4EBA\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "知らない人が子どもを誘って連れて行こうとするのは大変危険！すぐ警察の「110番」と大人へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u77E5\u3089\u306A\u3044\u4EBA\u304C\u5B50\u3069\u3082\u306B\u58F0\u3092\u304B\u3051\u3066\u9023\u308C\u3066\u884C\u3053\u3046\u3068\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u5357\u5074\u306E\u7D30\u3044\u8DEF\u5730", required: true },
-        { id: "r3", label: "\u5B50\u3069\u3082\u304C\u6238\u60D1\u3063\u3066\u3044\u3066\u5371\u306A\u3044\u72B6\u6CC1", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u3082\u3061\u3083\u306E\u5024\u6BB5\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "知らない人が子どもに声をかけて連れて行こうとしている", required: true },
+        { id: "r2", label: "商店街の南側の細い路地", required: true },
+        { id: "r3", label: "子どもが戸惑っていて危ない状況", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "おもちゃの値段を予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u3060\u3051\u3067\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u8FD1\u304F\u306E\u304A\u5E97\u306E\u5927\u4EBA\u306B\u5927\u58F0\u3067\u77E5\u3089\u305B\u3066\u8B66\u5BDF\u3092\u547C\u3076",
+          label: "自分だけで近づかず、すぐ近くのお店の大人に大声で知らせて警察を呼ぶ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5546\u5E97\u8857\u306E\u304A\u5E97\u306E\u5927\u4EBA\u306B\u3059\u3050\u52A9\u3051\u3092\u6C42\u3081\u3066\u3001\u307F\u3093\u306A\u3067\u5B88\u308D\u3046\uFF01"
+          feedback: "大正解！商店街のお店の大人にすぐ助けを求めて、みんなで守ろう！"
         },
         {
           id: "a2",
-          label: "\u81EA\u5206\u3082\u304A\u3082\u3061\u3083\u304C\u307B\u3057\u3044\u306E\u3067\u8FD1\u3065\u3044\u3066\u8A71\u3057\u304B\u3051\u308B",
+          label: "自分もおもちゃがほしいので近づいて話しかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u77E5\u3089\u306A\u3044\u4EBA\u306E\u7518\u3044\u8A98\u3044\u306B\u306F\u7D76\u5BFE\u306B\u3064\u3044\u3066\u884C\u3063\u3066\u306F\u3044\u3051\u306A\u3044\u3088\uFF01"
+          feedback: "きけん！知らない人の甘い誘いには絶対について行ってはいけないよ！"
         },
         {
           id: "a3",
-          label: "\u6016\u304F\u306A\u3063\u305F\u306E\u3067\u3060\u308C\u306B\u3082\u8A00\u308F\u305A\u306B\u5E30\u3063\u3066\u3057\u307E\u3046",
+          label: "怖くなったのでだれにも言わずに帰ってしまう",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3059\u3050\u8FD1\u304F\u306E\u304A\u5E97\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308C\u3070\u3001\u305D\u306E\u5B50\u3092\u52A9\u3051\u308B\u3053\u3068\u304C\u3067\u304D\u308B\u3088\u3002"
+          feedback: "きけん！すぐ近くのお店の大人に知らせれば、その子を助けることができるよ。"
         }
       ],
-      explanation: "\u300C\u3044\u304B\u306E\u304A\u3059\u3057\uFF08\u3044\u304B\u306A\u3044\u30FB\u306E\u3089\u306A\u3044\u30FB\u304A\u304A\u3054\u3048\u3092\u3060\u3059\u30FB\u3059\u3050\u9003\u3052\u308B\u30FB\u3057\u3089\u305B\u308B\uFF09\u300D\u3092\u601D\u3044\u51FA\u305D\u3046\uFF01\u898B\u304B\u3051\u305F\u3089\u3059\u3050\u5927\u4EBA\u3068110\u756A\u3078\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "「いかのおすし（いかない・のらない・おおごえをだす・すぐ逃げる・しらせる）」を思い出そう！見かけたらすぐ大人と110番へ知らせよう。"
     },
     {
       id: "crime_18",
       category: "crime",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "fence_peering",
       subtle: true,
-      title: "\u516C\u5712\u306E\u30C8\u30A4\u30EC\u306E\u307E\u308F\u308A\u3092\u3046\u308D\u3046\u308D\u3057\u3066\u4E2D\u3092\u306E\u305E\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u306E\u516C\u8846\u30C8\u30A4\u30EC\u306E\u5165\u308A\u53E3\u4ED8\u8FD1\u3092\u3001\u7528\u4E8B\u3082\u306A\u3055\u305D\u3046\u306A\u4EBA\u304C\u4F55\u5EA6\u3082\u884C\u3063\u305F\u308A\u6765\u305F\u308A\u3057\u306A\u304C\u3089\u4E2D\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u3044\u307E\u3059\u3002",
+      title: "公園のトイレのまわりをうろうろして中をのぞいている",
+      sceneDesc: "よく見ると、公園の公衆トイレの入り口付近を、用事もなさそうな人が何度も行ったり来たりしながら中をのぞき込んでいます。",
       correctNumber: "110",
-      numberHint: "\u516C\u5712\u306E\u30C8\u30A4\u30EC\u3092\u306E\u305E\u304D\u8FBC\u3080\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u305F\u3089\u3001\u8FD1\u3065\u304B\u305A\u306B\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u5468\u308A\u306E\u5927\u4EBA\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "公園のトイレをのぞき込む不審な行動を見たら、近づかずに警察の「110番」と周りの大人へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u516C\u5712\u306E\u30C8\u30A4\u30EC\u306E\u307E\u308F\u308A\u3092\u3046\u308D\u3046\u308D\u3057\u3066\u4E2D\u3092\u306E\u305E\u3044\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5317\u5074\u306E\u30C8\u30A4\u30EC\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5B50\u3069\u3082\u304C\u8FD1\u304F\u3067\u904A\u3093\u3067\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u6728\u306E\u672C\u6570\u3092\u6570\u3048\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "公園のトイレのまわりをうろうろして中をのぞいている人がいる", required: true },
+        { id: "r2", label: "公園の北側のトイレ付近", required: true },
+        { id: "r3", label: "けが人はいないが子どもが近くで遊んでいる", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園の木の本数を数えて伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30C8\u30A4\u30EC\u306B\u8FD1\u3065\u304B\u305A\u3001\u660E\u308B\u304F\u4EBA\u306E\u591A\u3044\u5834\u6240\u3078\u79FB\u52D5\u3057\u3066\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "トイレに近づかず、明るく人の多い場所へ移動して大人や警察に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u4EBA\u76EE\u306E\u5C11\u306A\u3044\u30C8\u30A4\u30EC\u4ED8\u8FD1\u306F\u4E00\u4EBA\u3067\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "正解！人目の少ないトイレ付近は一人で近づかず、すぐ大人に知らせよう。"
         },
         {
           id: "a2",
-          label: "\u300C\u4F55\u3057\u3066\u308B\u3093\u3067\u3059\u304B\uFF1F\u300D\u3068\u4E00\u4EBA\u3067\u8FD1\u3065\u3044\u3066\u8A71\u3057\u304B\u3051\u308B",
+          label: "「何してるんですか？」と一人で近づいて話しかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E0D\u5BE9\u306A\u4EBA\u306B\u4E00\u4EBA\u3067\u8A71\u3057\u304B\u3051\u308B\u306E\u306F\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！不審な人に一人で話しかけるのはとても危ないよ。"
         },
         {
           id: "a3",
-          label: "\u6728\u306E\u9670\u306B\u96A0\u308C\u3066\u305A\u3063\u3068\u898B\u5F35\u308A\u7D9A\u3051\u308B",
+          label: "木の陰に隠れてずっと見張り続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u898B\u3064\u304B\u3063\u305F\u3089\u9003\u3052\u9045\u308C\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u3059\u3050\u4EBA\u306E\u591A\u3044\u5834\u6240\u3078\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！見つかったら逃げ遅れるかもしれないから、すぐ人の多い場所へ離れよう。"
         }
       ],
-      explanation: "\u516C\u5712\u306E\u30C8\u30A4\u30EC\u306A\u3069\u4EBA\u76EE\u304C\u5C11\u306A\u3044\u5834\u6240\u3067\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u305F\u3089\u3001\u4E00\u4EBA\u3067\u8FD1\u3065\u304B\u305A\u3059\u3050\u5927\u4EBA\u306E\u3044\u308B\u5834\u6240\u3078\u96E2\u308C\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "公園のトイレなど人目が少ない場所で不審な行動を見たら、一人で近づかずすぐ大人のいる場所へ離れて110番しましょう。"
     }
   ];
 
@@ -3080,1529 +3080,1529 @@
     {
       id: "water_01",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "drowning",
-      title: "\u5DDD\u3067\u4EBA\u304C\u304A\u307C\u308C\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5DDD\u306E\u4E2D\u3067\u4EBA\u304C\u6D41\u3055\u308C\u3001\u624B\u3092\u3070\u305F\u3064\u304B\u305B\u3066\u52A9\u3051\u3092\u547C\u3093\u3067\u3044\u307E\u3059\uFF01",
+      title: "川で人がおぼれている！",
+      sceneDesc: "川の中で人が流され、手をばたつかせて助けを呼んでいます！",
       correctNumber: "119",
-      numberHint: "\u5DDD\u3067\u304A\u307C\u308C\u3066\u3044\u308B\u4EBA\u3092\u6551\u52A9\u3059\u308B\u3068\u304D\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "川でおぼれている人を救助するときは、消防・救助隊の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5DDD\u3067\u4EBA\u304C\u304A\u307C\u308C\u3066\u6D41\u3055\u308C\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u6771\u306E\u5DDD\u3001\u6A4B\u306E\u8FD1\u304F", required: true },
-        { id: "r3", label: "\u304A\u307C\u308C\u3066\u3044\u308B\u306E\u306F1\u4EBA\u3001\u52A9\u3051\u3092\u6C42\u3081\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6A4B\u3092\u4F5C\u3063\u305F\u5E74\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "川で人がおぼれて流されている", required: true },
+        { id: "r2", label: "街の南東の川、橋の近く", required: true },
+        { id: "r3", label: "おぼれているのは1人、助けを求めている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "橋を作った年を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u5DDD\u3078\u98DB\u3073\u8FBC\u307E\u305A\u3001\u5927\u58F0\u3067\u5927\u4EBA\u3092\u547C\u3073\u3001\u6D6E\u304F\u7269\u304C\u3042\u308C\u3070\u5CB8\u304B\u3089\u6295\u3052\u308B",
+          label: "絶対に川へ飛び込まず、大声で大人を呼び、浮く物があれば岸から投げる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u81EA\u5206\u3067\u98DB\u3073\u8FBC\u3080\u3068\u4E00\u7DD2\u306B\u6D41\u3055\u308C\u308B\u304B\u3089\u3001\u5CB8\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！自分で飛び込むと一緒に流されるから、岸の安全な場所から助けを呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u6CF3\u304E\u304C\u5F97\u610F\u306A\u306E\u3067\u81EA\u5206\u3067\u5DDD\u306B\u98DB\u3073\u8FBC\u3093\u3067\u52A9\u3051\u306B\u884C\u304F",
+          label: "泳ぎが得意なので自分で川に飛び込んで助けに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5DDD\u306E\u6D41\u308C\u306F\u898B\u305F\u76EE\u3088\u308A\u305A\u3063\u3068\u5F37\u304F\u3001\u52A9\u3051\u3088\u3046\u3068\u3057\u305F\u4EBA\u3082\u304A\u307C\u308C\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "きけん！川の流れは見た目よりずっと強く、助けようとした人もおぼれてしまうよ！"
         },
         {
           id: "a3",
-          label: "\u6C34\u8FBA\u30AE\u30EA\u30AE\u30EA\u307E\u3067\u4E0B\u308A\u3066\u624B\u3092\u4F38\u3070\u3059",
+          label: "水辺ギリギリまで下りて手を伸ばす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F15\u3063\u5F35\u3089\u308C\u3066\u81EA\u5206\u3082\u5DDD\u306B\u843D\u3061\u3066\u3057\u307E\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！引っ張られて自分も川に落ちてしまう危険があるよ。"
         }
       ],
-      explanation: "\u6C34\u306E\u4E8B\u6545\u3067\u3044\u3061\u3070\u3093\u5927\u5207\u306A\u30EB\u30FC\u30EB\u306F\u300C\u7D76\u5BFE\u306B\u81EA\u5206\u3067\u5DDD\u3078\u98DB\u3073\u8FBC\u307E\u306A\u3044\u3053\u3068\u300D\u3002\u3059\u3050119\u756A\u3057\u3066\u5927\u4EBA\u3092\u547C\u3073\u3001\u5B89\u5168\u306A\u5CB8\u304B\u3089\u6D6E\u304F\u7269\u3092\u6295\u3052\u3088\u3046\u3002"
+      explanation: "水の事故でいちばん大切なルールは「絶対に自分で川へ飛び込まないこと」。すぐ119番して大人を呼び、安全な岸から浮く物を投げよう。"
     },
     {
       id: "water_02",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "river_stranded",
-      title: "\u5DDD\u306E\u5897\u6C34\u3067\u4E2D\u6D32\u306B\u53D6\u308A\u6B8B\u3055\u308C\u305F\u4EBA",
-      sceneDesc: "\u96E8\u304C\u964D\u3063\u3066\u5DDD\u306E\u6C34\u304C\u6025\u306B\u5897\u3048\u3001\u5DDD\u306E\u771F\u3093\u4E2D\u306E\u4E2D\u6D32\u306B\u4EBA\u304C\u53D6\u308A\u6B8B\u3055\u308C\u3066\u3044\u307E\u3059\uFF01",
+      title: "川の増水で中洲に取り残された人",
+      sceneDesc: "雨が降って川の水が急に増え、川の真ん中の中洲に人が取り残されています！",
       correctNumber: "119",
-      numberHint: "\u5897\u6C34\u3067\u53D6\u308A\u6B8B\u3055\u308C\u305F\u4EBA\u306E\u6551\u52A9\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "増水で取り残された人の救助は、消防・救助隊の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5DDD\u304C\u5897\u6C34\u3057\u3066\u4E2D\u6D32\u306B\u4EBA\u304C\u53D6\u308A\u6B8B\u3055\u308C\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5DDD\u306E\u6A4B\u3088\u308A\u4E0B\u6D41\u306E\u4E2D\u6D32", required: true },
-        { id: "r3", label: "1\u4EBA\u304C\u53D6\u308A\u6B8B\u3055\u308C\u3066\u3044\u3066\u6C34\u304C\u5897\u3048\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6628\u65E5\u306E\u964D\u6C34\u91CF\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "川が増水して中洲に人が取り残されている", required: true },
+        { id: "r2", label: "川の橋より下流の中洲", required: true },
+        { id: "r3", label: "1人が取り残されていて水が増えている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "昨日の降水量を予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5824\u9632\u306E\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089119\u756A\u3057\u3001\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "堤防の上の安全な場所から119番し、周りの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5897\u6C34\u3057\u305F\u5DDD\u306B\u306F\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u6551\u52A9\u968A\u3092\u5F85\u3068\u3046\u3002"
+          feedback: "正解！増水した川には絶対に近づかず、救助隊を待とう。"
         },
         {
           id: "a2",
-          label: "\u6D45\u305D\u3046\u306B\u898B\u3048\u308B\u3068\u3053\u308D\u3092\u6B69\u3044\u3066\u52A9\u3051\u306B\u884C\u304F",
+          label: "浅そうに見えるところを歩いて助けに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5897\u6C34\u3057\u305F\u5DDD\u306F\u3072\u3056\u306E\u9AD8\u3055\u3067\u3082\u8DB3\u3092\u3068\u3089\u308C\u3066\u6D41\u3055\u308C\u308B\u3088\u3002"
+          feedback: "きけん！増水した川はひざの高さでも足をとられて流されるよ。"
         },
         {
           id: "a3",
-          label: "\u5DDD\u8FBA\u307E\u3067\u4E0B\u308A\u3066\u30ED\u30FC\u30D7\u3092\u5C4A\u3051\u306B\u884C\u304F",
+          label: "川辺まで下りてロープを届けに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u6C34\u4F4D\u304C\u4E0A\u304C\u308B\u3068\u81EA\u5206\u3082\u9003\u3052\u3089\u308C\u306A\u304F\u306A\u308B\u3088\u3002"
+          feedback: "きけん！急に水位が上がると自分も逃げられなくなるよ。"
         }
       ],
-      explanation: "\u5897\u6C34\u3057\u305F\u5DDD\u306F\u6D41\u308C\u304C\u3068\u3066\u3082\u901F\u304F\u5371\u967A\u3067\u3059\u3002\u81EA\u5206\u3067\u306F\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5824\u9632\u306E\u4E0A\u304B\u3089119\u756A\u3057\u3066\u6551\u52A9\u968A\u306B\u307E\u304B\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "増水した川は流れがとても速く危険です。自分では近づかず、安全な堤防の上から119番して救助隊にまかせましょう。"
     },
     {
       id: "water_03",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "drowning",
-      title: "\u6A4B\u306E\u8FD1\u304F\u3067\u5B50\u3069\u3082\u304C\u5DDD\u306B\u843D\u3061\u305F",
-      sceneDesc: "\u6A4B\u306E\u305F\u3082\u3068\u306E\u5DDD\u8FBA\u3067\u3001\u5B50\u3069\u3082\u304C\u8DB3\u3092\u6ED1\u3089\u305B\u3066\u5DDD\u306B\u843D\u3061\u3066\u3057\u307E\u3044\u307E\u3057\u305F\uFF01",
+      title: "橋の近くで子どもが川に落ちた",
+      sceneDesc: "橋のたもとの川辺で、子どもが足を滑らせて川に落ちてしまいました！",
       correctNumber: "119",
-      numberHint: "\u5DDD\u306B\u843D\u3061\u305F\u4EBA\u3092\u52A9\u3051\u308B\u3068\u304D\u306F\u3001\u3059\u3050\u6D88\u9632\u30FB\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "川に落ちた人を助けるときは、すぐ消防・救急の「119番」を呼ぼう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5B50\u3069\u3082\u304C\u5DDD\u306B\u843D\u3061\u3066\u304A\u307C\u308C\u305D\u3046", required: true },
-        { id: "r2", label: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u3059\u3050\u8FD1\u304F", required: true },
-        { id: "r3", label: "\u843D\u3061\u305F\u306E\u306F\u5B50\u3069\u30821\u4EBA", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u306E\u8272\u304C\u304D\u308C\u3044\u304B\u3069\u3046\u304B\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "子どもが川に落ちておぼれそう", required: true },
+        { id: "r2", label: "川にかかる橋のすぐ近く", required: true },
+        { id: "r3", label: "落ちたのは子ども1人", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川の色がきれいかどうか伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5DDD\u306B\u306F\u5165\u3089\u305A\u3001\u3059\u3050\u5927\u4EBA\u3092\u547C\u3093\u3067\u300C\u6D6E\u3044\u3066\u5F85\u3066\u300D\u3068\u5CB8\u304B\u3089\u58F0\u3092\u304B\u3051\u308B",
+          label: "川には入らず、すぐ大人を呼んで「浮いて待て」と岸から声をかける",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u98DB\u3073\u8FBC\u307E\u305A\u306B\u5927\u4EBA\u3068\u6551\u52A9\u968A\u3092\u547C\u3073\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u898B\u5B88\u308D\u3046\u3002"
+          feedback: "大正解！飛び込まずに大人と救助隊を呼び、安全な場所から見守ろう。"
         },
         {
           id: "a2",
-          label: "\u3059\u3050\u306B\u5DDD\u3078\u98DB\u3073\u8FBC\u3093\u3067\u5F15\u304D\u4E0A\u3052\u308B",
+          label: "すぐに川へ飛び込んで引き上げる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u540C\u58EB\u3067\u52A9\u3051\u3088\u3046\u3068\u3057\u3066\u98DB\u3073\u8FBC\u3080\u306E\u306F\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！子ども同士で助けようとして飛び込むのはとても危険だよ。"
         },
         {
           id: "a3",
-          label: "\u6016\u304F\u306A\u3063\u3066\u3060\u308C\u306B\u3082\u8A00\u308F\u305A\u5E30\u3063\u3066\u3057\u307E\u3046",
+          label: "怖くなってだれにも言わず帰ってしまう",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E00\u79D2\u3067\u3082\u65E9\u304F\u5927\u4EBA\u3068119\u756A\u306B\u77E5\u3089\u305B\u308B\u3053\u3068\u304C\u547D\u3092\u6551\u3046\u3088\u3002"
+          feedback: "きけん！一秒でも早く大人と119番に知らせることが命を救うよ。"
         }
       ],
-      explanation: "\u53CB\u3060\u3061\u304C\u5DDD\u306B\u843D\u3061\u3066\u3082\u7D76\u5BFE\u306B\u98DB\u3073\u8FBC\u3093\u3067\u306F\u3044\u3051\u307E\u305B\u3093\u3002\u3059\u3050119\u756A\u3057\u3066\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u30DA\u30C3\u30C8\u30DC\u30C8\u30EB\u306A\u3069\u6D6E\u304F\u7269\u3092\u5CB8\u304B\u3089\u6295\u3052\u3088\u3046\u3002"
+      explanation: "友だちが川に落ちても絶対に飛び込んではいけません。すぐ119番して近くの大人を呼び、ペットボトルなど浮く物を岸から投げよう。"
     },
     {
       id: "water_04",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "landslide",
-      title: "\u88CF\u5C71\u3067\u571F\u7802\u304C\u5D29\u308C\u59CB\u3081\u3066\u3044\u308B",
-      sceneDesc: "\u5927\u96E8\u306E\u3042\u3068\u3001\u88CF\u5C71\u306E\u659C\u9762\u304B\u3089\u8336\u8272\u3044\u6CE5\u6C34\u3068\u5C0F\u77F3\u304C\u30D1\u30E9\u30D1\u30E9\u3068\u5D29\u308C\u843D\u3061\u3066\u3044\u307E\u3059\uFF01",
+      title: "裏山で土砂が崩れ始めている",
+      sceneDesc: "大雨のあと、裏山の斜面から茶色い泥水と小石がパラパラと崩れ落ちています！",
       correctNumber: "119",
-      numberHint: "\u571F\u7802\u5D29\u308C\u306E\u5371\u967A\u3084\u707D\u5BB3\u306E\u901A\u5831\u306F\u300C119\u756A\u300D\uFF08\u307E\u305F\u306F110\u756A\uFF09\u3067\u6025\u3044\u3067\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "土砂崩れの危険や災害の通報は「119番」（または110番）で急いで知らせよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5C71\u306E\u659C\u9762\u304B\u3089\u6CE5\u6C34\u3068\u571F\u7802\u304C\u5D29\u308C\u59CB\u3081\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5317\u897F\u306B\u3042\u308B\u88CF\u5C71\u306E\u3075\u3082\u3068", required: true },
-        { id: "r3", label: "\u8FD1\u304F\u306B\u4EBA\u304C\u3044\u306A\u3044\u304B\u78BA\u8A8D\u3067\u304D\u306A\u3044\u304C\u5927\u5909\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5C71\u306E\u6728\u306E\u7A2E\u985E\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "山の斜面から泥水と土砂が崩れ始めている", required: true },
+        { id: "r2", label: "街の北西にある裏山のふもと", required: true },
+        { id: "r3", label: "近くに人がいないか確認できないが大変危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "山の木の種類を説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5C71\u304B\u3089\u3059\u3050\u96E2\u308C\u3066\u9811\u4E08\u306A\u5EFA\u7269\u3084\u9AD8\u3044\u5834\u6240\u3078\u907F\u96E3\u3057\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "山からすぐ離れて頑丈な建物や高い場所へ避難し、大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5C0F\u77F3\u3084\u6CE5\u6C34\u306F\u571F\u7802\u5D29\u308C\u306E\u524D\u3076\u308C\u3002\u3059\u3050\u96E2\u308C\u3066\u907F\u96E3\u3057\u3088\u3046\uFF01"
+          feedback: "正解！小石や泥水は土砂崩れの前ぶれ。すぐ離れて避難しよう！"
         },
         {
           id: "a2",
-          label: "\u5C71\u306E\u3059\u3050\u305D\u3070\u307E\u3067\u884C\u3063\u3066\u3069\u308C\u304F\u3089\u3044\u5D29\u308C\u3066\u3044\u308B\u304B\u898B\u308B",
+          label: "山のすぐそばまで行ってどれくらい崩れているか見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5927\u304D\u306A\u571F\u7802\u304C\u4E00\u6C17\u306B\u5D29\u308C\u3066\u98F2\u307F\u8FBC\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！大きな土砂が一気に崩れて飲み込まれるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u307E\u3060\u5C0F\u3055\u3044\u304B\u3089\u5927\u4E08\u592B\u3068\u601D\u3063\u3066\u3075\u3082\u3068\u3067\u5F85\u3064",
+          label: "まだ小さいから大丈夫と思ってふもとで待つ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u571F\u7802\u5D29\u308C\u306F\u524D\u3076\u308C\u306E\u3059\u3050\u3042\u3068\u306B\u4E00\u6C17\u306B\u8D77\u304D\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！土砂崩れは前ぶれのすぐあとに一気に起きることがあるよ。"
         }
       ],
-      explanation: "\u659C\u9762\u304B\u3089\u306E\u6CE5\u6C34\u30FB\u5C0F\u77F3\u30FB\u5730\u9CF4\u308A\u306F\u571F\u7802\u707D\u5BB3\u306E\u524D\u3076\u308C\u3067\u3059\u3002\u898B\u305F\u3089\u3059\u3050\u5C71\u304B\u3089\u96E2\u308C\u3066\u907F\u96E3\u3057\u3001\u5927\u4EBA\u3068119\u756A\u3078\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "斜面からの泥水・小石・地鳴りは土砂災害の前ぶれです。見たらすぐ山から離れて避難し、大人と119番へ知らせよう。"
     },
     {
       id: "water_05",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "fallen_tree",
-      title: "\u5F37\u98A8\u3067\u5927\u6728\u304C\u5012\u308C\u3066\u9053\u3092\u3075\u3055\u3044\u3060",
-      sceneDesc: "\u5F37\u3044\u98A8\u3067\u5B66\u6821\u306E\u308F\u304D\u306E\u5927\u304D\u306A\u6728\u304C\u5012\u308C\u3001\u6B69\u9053\u3068\u8ECA\u9053\u3092\u3075\u3055\u3044\u3067\u3044\u307E\u3059\u3002\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
+      title: "強風で大木が倒れて道をふさいだ",
+      sceneDesc: "強い風で学校のわきの大きな木が倒れ、歩道と車道をふさいでいます。けが人はいません。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u304C\u304A\u3089\u305A\u9053\u8DEF\u304C\u3075\u3055\u304C\u308C\u3066\u901A\u884C\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "けが人がおらず道路がふさがれて通行が危険なときは、警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5927\u304D\u306A\u6728\u304C\u5012\u308C\u3066\u9053\u8DEF\u3092\u3075\u3055\u3044\u3067\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u6771\u5074\u306E\u9053\u8DEF", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u8ECA\u3084\u4EBA\u304C\u901A\u308C\u305A\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6728\u306E\u5E74\u9F62\u3092\u4E88\u60F3\u3057\u3066\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "大きな木が倒れて道路をふさいでいる", required: true },
+        { id: "r2", label: "小学校の東側の道路", required: true },
+        { id: "r3", label: "けが人はいないが車や人が通れず危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "木の年齢を予想して伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5012\u308C\u305F\u6728\u3084\u8FD1\u304F\u306E\u6728\u306E\u4E0B\u304B\u3089\u96E2\u308C\u3001\u5148\u751F\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "倒れた木や近くの木の下から離れ、先生や大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u96FB\u7DDA\u3092\u5DFB\u304D\u8FBC\u3093\u3067\u3044\u305F\u308A\u5225\u306E\u679D\u304C\u843D\u3061\u3066\u304F\u308B\u3053\u3068\u3082\u3042\u308B\u304B\u3089\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "正解！電線を巻き込んでいたり別の枝が落ちてくることもあるから離れよう。"
         },
         {
           id: "a2",
-          label: "\u5012\u308C\u305F\u6728\u306E\u4E0A\u3092\u4E57\u308A\u8D8A\u3048\u3066\u901A\u308B",
+          label: "倒れた木の上を乗り越えて通る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6728\u304C\u52D5\u3044\u305F\u308A\u3001\u3061\u304E\u308C\u305F\u96FB\u7DDA\u306B\u89E6\u308C\u3066\u611F\u96FB\u3059\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！木が動いたり、ちぎれた電線に触れて感電する危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u679D\u3092\u5F15\u3063\u5F35\u3063\u3066\u81EA\u5206\u3067\u3069\u304B\u305D\u3046\u3068\u3059\u308B",
+          label: "枝を引っ張って自分でどかそうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u91CD\u3044\u6728\u306F\u52D5\u304F\u3068\u4E0B\u6577\u304D\u306B\u306A\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！重い木は動くと下敷きになる危険があるよ。"
         }
       ],
-      explanation: "\u5F37\u98A8\u3067\u5012\u308C\u305F\u6728\u306B\u306F\u96FB\u7DDA\u304C\u7D61\u3093\u3067\u3044\u308B\u3053\u3068\u3082\u3042\u308A\u307E\u3059\u3002\u8FD1\u3065\u304B\u305A\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3068110\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "強風で倒れた木には電線が絡んでいることもあります。近づかず安全な場所から大人と110番に知らせましょう。"
     },
     {
       id: "water_06",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "fallen_wire",
-      title: "\u5207\u308C\u305F\u96FB\u7DDA\u304C\u5782\u308C\u4E0B\u304C\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u5F37\u98A8\u306E\u3042\u3068\u3001\u516C\u5712\u306E\u305D\u3070\u306E\u96FB\u67F1\u304B\u3089\u96FB\u7DDA\u304C\u5207\u308C\u3066\u5730\u9762\u8FD1\u304F\u307E\u3067\u5782\u308C\u4E0B\u304C\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "切れた電線が垂れ下がっている",
+      sceneDesc: "強風のあと、公園のそばの電柱から電線が切れて地面近くまで垂れ下がっています！",
       correctNumber: "110",
-      numberHint: "\u5207\u308C\u305F\u96FB\u7DDA\u3067\u9053\u8DEF\u3084\u516C\u5712\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u3084\u96FB\u529B\u4F1A\u793E\u3078\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "切れた電線で道路や公園が危険なときは警察（110番）や電力会社へすぐ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u96FB\u7DDA\u304C\u5207\u308C\u3066\u5730\u9762\u8FD1\u304F\u306B\u5782\u308C\u4E0B\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5165\u308A\u53E3\u306E\u96FB\u67F1\u306E\u305D\u3070", required: true },
-        { id: "r3", label: "\u307E\u3060\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u611F\u96FB\u3057\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u30D9\u30F3\u30C1\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "電線が切れて地面近くに垂れ下がっている", required: true },
+        { id: "r2", label: "公園の入り口の電柱のそば", required: true },
+        { id: "r3", label: "まだけが人はいないが感電しそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園のベンチの色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u30FB\u89E6\u308C\u305A\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u96E2\u308C\u308B\u3088\u3046\u77E5\u3089\u305B\u308B",
+          label: "絶対に近づかず・触れず、周りの人にも離れるよう知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5207\u308C\u305F\u96FB\u7DDA\u306B\u306F\u96FB\u6C17\u304C\u6D41\u308C\u3066\u3044\u3066\u3001\u89E6\u308C\u308B\u3068\u547D\u306B\u95A2\u308F\u308B\u3088\uFF01"
+          feedback: "大正解！切れた電線には電気が流れていて、触れると命に関わるよ！"
         },
         {
           id: "a2",
-          label: "\u6728\u306E\u68D2\u3067\u96FB\u7DDA\u3092\u306F\u3058\u3044\u3066\u7AEF\u306B\u5BC4\u305B\u308B",
+          label: "木の棒で電線をはじいて端に寄せる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u68D2\u3092\u901A\u3057\u3066\u611F\u96FB\u3059\u308B\u3053\u3068\u304C\u3042\u308B\u304B\u3089\u7D76\u5BFE\u306B\u89E6\u308C\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！棒を通して感電することがあるから絶対に触れないで！"
         },
         {
           id: "a3",
-          label: "\u96FB\u7DDA\u306E\u4E0B\u3092\u304B\u304C\u3093\u3067\u304F\u3050\u308A\u629C\u3051\u308B",
+          label: "電線の下をかがんでくぐり抜ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u98A8\u3067\u63FA\u308C\u3066\u4F53\u306B\u5F53\u305F\u308B\u3068\u611F\u96FB\u3057\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！風で揺れて体に当たると感電してしまうよ。"
         }
       ],
-      explanation: "\u5207\u308C\u305F\u96FB\u7DDA\u306B\u306F\u7D76\u5BFE\u306B\u8FD1\u3065\u3044\u305F\u308A\u89E6\u3063\u305F\u308A\u3057\u3066\u306F\u3044\u3051\u307E\u305B\u3093\u3002\u5927\u304D\u304F\u96E2\u308C\u3066\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3001\u8B66\u5BDF\u3084\u96FB\u529B\u4F1A\u793E\u3078\u9023\u7D61\u3057\u3088\u3046\u3002"
+      explanation: "切れた電線には絶対に近づいたり触ったりしてはいけません。大きく離れて大人に知らせ、警察や電力会社へ連絡しよう。"
     },
     {
       id: "water_07",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "road_flood",
-      title: "\u5927\u96E8\u3067\u9053\u8DEF\u304C\u51A0\u6C34\u3057\u8ECA\u304C\u7ACB\u3061\u5F80\u751F",
-      sceneDesc: "\u6FC0\u3057\u3044\u96E8\u3067\u4EA4\u5DEE\u70B9\u306E\u4F4E\u3044\u5834\u6240\u306B\u6C34\u304C\u305F\u307E\u308A\u3001\u8ECA\u304C\u52D5\u304B\u306A\u304F\u306A\u3063\u3066\u4E2D\u306B\u4EBA\u304C\u3044\u307E\u3059\uFF01",
+      title: "大雨で道路が冠水し車が立ち往生",
+      sceneDesc: "激しい雨で交差点の低い場所に水がたまり、車が動かなくなって中に人がいます！",
       correctNumber: "119",
-      numberHint: "\u6C34\u306B\u3064\u304B\u3063\u305F\u8ECA\u306E\u4E2D\u306B\u4EBA\u304C\u9589\u3058\u8FBC\u3081\u3089\u308C\u305D\u3046\u306A\u3068\u304D\u306F\u3001\u6551\u52A9\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "水につかった車の中に人が閉じ込められそうなときは、救助の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u9053\u8DEF\u304C\u51A0\u6C34\u3057\u3066\u8ECA\u304C\u52D5\u304B\u306A\u304F\u306A\u308A\u4EBA\u304C\u4E57\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u8ECA\u5185\u306B\u4EBA\u304C\u3044\u3066\u6C34\u4F4D\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96E8\u306E\u7C92\u306E\u5927\u304D\u3055\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "道路が冠水して車が動かなくなり人が乗っている", required: true },
+        { id: "r2", label: "街の中心の交差点", required: true },
+        { id: "r3", label: "車内に人がいて水位が上がっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "雨の粒の大きさを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6C34\u306B\u3064\u304B\u3063\u3066\u3044\u306A\u3044\u9AD8\u3044\u5834\u6240\u3078\u907F\u96E3\u3057\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "水につかっていない高い場所へ避難し、大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u51A0\u6C34\u3057\u305F\u9053\u8DEF\u306F\u30DE\u30F3\u30DB\u30FC\u30EB\u304C\u898B\u3048\u305A\u843D\u3061\u308B\u5371\u967A\u3082\u3042\u308B\u304B\u3089\u5165\u3089\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！冠水した道路はマンホールが見えず落ちる危険もあるから入らないでね。"
         },
         {
           id: "a2",
-          label: "\u6C34\u306E\u4E2D\u3092\u3058\u3083\u3076\u3058\u3083\u3076\u6B69\u3044\u3066\u8ECA\u3092\u62BC\u3057\u3066\u3042\u3052\u308B",
+          label: "水の中をじゃぶじゃぶ歩いて車を押してあげる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3075\u305F\u306E\u5916\u308C\u305F\u5074\u6E9D\u3084\u30DE\u30F3\u30DB\u30FC\u30EB\u306B\u843D\u3061\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！ふたの外れた側溝やマンホールに落ちる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u51A0\u6C34\u3057\u305F\u9053\u8DEF\u3067\u9577\u9774\u3067\u6C34\u904A\u3073\u3092\u3059\u308B",
+          label: "冠水した道路で長靴で水遊びをする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u6C34\u6DF1\u304C\u6DF1\u304F\u306A\u3063\u305F\u308A\u6D41\u3055\u308C\u305F\u308A\u3057\u3066\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！急に水深が深くなったり流されたりして大変危険だよ。"
         }
       ],
-      explanation: "\u51A0\u6C34\u3057\u305F\u9053\u8DEF\u306B\u306F\u5074\u6E9D\u3084\u30DE\u30F3\u30DB\u30FC\u30EB\u304C\u96A0\u308C\u3066\u3044\u3066\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u9AD8\u3044\u5834\u6240\u3078\u907F\u96E3\u3057\u3001\u4EBA\u304C\u9589\u3058\u8FBC\u3081\u3089\u308C\u3066\u3044\u305F\u3089\u3059\u3050119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "冠水した道路には側溝やマンホールが隠れていて大変危険です。高い場所へ避難し、人が閉じ込められていたらすぐ119番しよう。"
     },
     {
       id: "water_08",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "river_flood",
-      title: "\u5DDD\u306E\u6C34\u304C\u3042\u3075\u308C\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u5927\u96E8\u3067\u8336\u8272\u304F\u6FC1\u3063\u305F\u5DDD\u306E\u6C34\u304C\u5824\u9632\u306E\u4E0A\u30AE\u30EA\u30AE\u30EA\u307E\u3067\u8FEB\u308A\u3001\u3042\u3075\u308C\u305D\u3046\u3067\u3059\uFF01",
+      title: "川の水があふれそうになっている",
+      sceneDesc: "大雨で茶色く濁った川の水が堤防の上ギリギリまで迫り、あふれそうです！",
       correctNumber: "119",
-      numberHint: "\u5DDD\u304C\u3042\u3075\u308C\u305D\u3046\u306A\u707D\u5BB3\u306E\u5371\u967A\u306F\u3001\u3059\u3050\u5927\u4EBA\u3068\u300C119\u756A\u300D\u3084\u5F79\u6240\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "川があふれそうな災害の危険は、すぐ大人と「119番」や役所に知らせよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5DDD\u306E\u6C34\u304C\u5897\u3048\u7D9A\u3051\u3066\u3042\u3075\u308C\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u6771\u306E\u5DDD\u3068\u6A4B\u306E\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u8FD1\u304F\u306B\u4EBA\u304C\u3044\u306A\u3044\u304B\u5FC3\u914D\u3001\u3059\u3050\u907F\u96E3\u304C\u5FC5\u8981", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6A4B\u306E\u624B\u3059\u308A\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "川の水が増え続けてあふれそうになっている", required: true },
+        { id: "r2", label: "街の南東の川と橋のあたり", required: true },
+        { id: "r3", label: "近くに人がいないか心配、すぐ避難が必要", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "橋の手すりの色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5DDD\u304B\u3089\u3059\u3050\u96E2\u308C\u3066\u9AD8\u3044\u5834\u6240\u3084\u5B89\u5168\u306A\u5EFA\u7269\u3078\u907F\u96E3\u3057\u3001\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "川からすぐ離れて高い場所や安全な建物へ避難し、大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5DDD\u306E\u69D8\u5B50\u3092\u898B\u306B\u884C\u304B\u305A\u3001\u3059\u3050\u9AD8\u3044\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3088\u3046\u3002"
+          feedback: "正解！川の様子を見に行かず、すぐ高い安全な場所へ避難しよう。"
         },
         {
           id: "a2",
-          label: "\u6A4B\u306E\u4E0A\u304B\u3089\u5DDD\u306E\u6C34\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u5199\u771F\u3092\u64AE\u308B",
+          label: "橋の上から川の水をのぞき込んで写真を撮る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E00\u6C17\u306B\u6C34\u304C\u3042\u3075\u308C\u305F\u308A\u6A4B\u304C\u58CA\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！一気に水があふれたり橋が壊れる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u5DDD\u8FBA\u306B\u7F6E\u3044\u3066\u304D\u305F\u304A\u3082\u3061\u3083\u3092\u53D6\u308A\u306B\u884C\u304F",
+          label: "川辺に置いてきたおもちゃを取りに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5897\u6C34\u3057\u305F\u5DDD\u8FBA\u306B\u306F\u7D76\u5BFE\u306B\u623B\u3063\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "きけん！増水した川辺には絶対に戻ってはいけないよ。"
         }
       ],
-      explanation: "\u5927\u96E8\u306E\u3068\u304D\u306F\u300C\u5DDD\u306E\u69D8\u5B50\u3092\u898B\u306B\u884C\u304B\u306A\u3044\u300D\u3053\u3068\u304C\u9244\u5247\uFF01\u3042\u3075\u308C\u305D\u3046\u306A\u3089\u3059\u3050\u5DDD\u304B\u3089\u96E2\u308C\u3066\u9AD8\u3044\u5834\u6240\u3078\u907F\u96E3\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "大雨のときは「川の様子を見に行かない」ことが鉄則！あふれそうならすぐ川から離れて高い場所へ避難しましょう。"
     },
     {
       id: "water_09",
       category: "water_disaster",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "river_stranded",
-      title: "\u5897\u6C34\u306B\u6C17\u3065\u304B\u305A\u6CB3\u5DDD\u6577\u3067\u904A\u3093\u3067\u3044\u308B\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u4E0A\u6D41\u306E\u96E8\u3067\u6025\u306B\u5DDD\u306E\u6C34\u304C\u8336\u8272\u304F\u5897\u3048\u3066\u304D\u305F\u306E\u306B\u3001\u6CB3\u5DDD\u6577\u306E\u4EBA\u304C\u6C17\u3065\u304B\u305A\u904A\u3093\u3067\u3044\u307E\u3059\u3002",
+      title: "増水に気づかず河川敷で遊んでいる人がいる",
+      sceneDesc: "上流の雨で急に川の水が茶色く増えてきたのに、河川敷の人が気づかず遊んでいます。",
       correctNumber: "119",
-      numberHint: "\u6025\u306A\u5897\u6C34\u3067\u6D41\u3055\u308C\u305D\u3046\u306A\u5371\u967A\u304C\u3042\u308B\u3068\u304D\u306F\u3001\u3059\u3050\u5927\u4EBA\u3068\u300C119\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "急な増水で流されそうな危険があるときは、すぐ大人と「119番」に知らせよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5DDD\u304C\u6025\u306B\u5897\u6C34\u3057\u3066\u3044\u308B\u306E\u306B\u6CB3\u5DDD\u6577\u306B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u6A4B\u306E\u4E0B\u6D41\u306E\u6CB3\u5DDD\u6577", required: true },
-        { id: "r3", label: "\u6C34\u304B\u3055\u304C\u5897\u3048\u3066\u304D\u3066\u9003\u3052\u9045\u308C\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6CB3\u5DDD\u6577\u306E\u8349\u306E\u9AD8\u3055\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "川が急に増水しているのに河川敷に人がいる", required: true },
+        { id: "r2", label: "橋の下流の河川敷", required: true },
+        { id: "r3", label: "水かさが増えてきて逃げ遅れそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "河川敷の草の高さを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5824\u9632\u306E\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u304D\u306A\u58F0\u3067\u77E5\u3089\u305B\u3001\u5927\u4EBA\u3092\u547C\u3076",
+          label: "堤防の上の安全な場所から大きな声で知らせ、大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u81EA\u5206\u306F\u7D76\u5BFE\u306B\u6CB3\u5DDD\u6577\u3078\u4E0B\u308A\u305A\u3001\u4E0A\u304B\u3089\u58F0\u3092\u304B\u3051\u3066\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！自分は絶対に河川敷へ下りず、上から声をかけて大人を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u6CB3\u5DDD\u6577\u307E\u3067\u8D70\u3063\u3066\u4E0B\u308A\u3066\u547C\u3073\u306B\u884C\u304F",
+          label: "河川敷まで走って下りて呼びに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u307E\u3067\u5897\u6C34\u306B\u5DFB\u304D\u8FBC\u307E\u308C\u3066\u9003\u3052\u3089\u308C\u306A\u304F\u306A\u308B\u3088\u3002"
+          feedback: "きけん！自分まで増水に巻き込まれて逃げられなくなるよ。"
         },
         {
           id: "a3",
-          label: "\u81EA\u5206\u306E\u3053\u3068\u3067\u306F\u306A\u3044\u306E\u3067\u305D\u306E\u307E\u307E\u5E30\u308B",
+          label: "自分のことではないのでそのまま帰る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u58F0\u3092\u304B\u3051\u3066\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308C\u3070\u547D\u3092\u6551\u3048\u308B\u3088\u3002"
+          feedback: "きけん！安全な場所から声をかけて大人に知らせれば命を救えるよ。"
         }
       ],
-      explanation: "\u4E0A\u6D41\u3067\u96E8\u304C\u964D\u308B\u3068\u3001\u6674\u308C\u3066\u3044\u3066\u3082\u5DDD\u306F\u6025\u306B\u5897\u6C34\u3057\u307E\u3059\u3002\u81EA\u5206\u306F\u5B89\u5168\u306A\u5824\u9632\u306E\u4E0A\u304B\u3089\u77E5\u3089\u305B\u3001\u3059\u3050\u5927\u4EBA\u3084119\u756A\u3078\u9023\u7D61\u3057\u3088\u3046\u3002"
+      explanation: "上流で雨が降ると、晴れていても川は急に増水します。自分は安全な堤防の上から知らせ、すぐ大人や119番へ連絡しよう。"
     },
     {
       id: "water_10",
       category: "water_disaster",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "leaning_wall",
-      title: "\u5730\u9707\u306E\u3042\u3068\u30D6\u30ED\u30C3\u30AF\u5840\u304C\u5927\u304D\u304F\u50BE\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u5F37\u3044\u63FA\u308C\u306E\u3042\u3068\u3001\u4F4F\u5B85\u8857\u306E\u901A\u5B66\u8DEF\u308F\u304D\u306E\u30D6\u30ED\u30C3\u30AF\u5840\u306B\u5927\u304D\u306A\u3072\u3073\u304C\u5165\u308A\u3001\u9053\u8DEF\u5074\u3078\u50BE\u3044\u3066\u3044\u307E\u3059\uFF01",
+      title: "地震のあとブロック塀が大きく傾いている",
+      sceneDesc: "強い揺れのあと、住宅街の通学路わきのブロック塀に大きなひびが入り、道路側へ傾いています！",
       correctNumber: "110",
-      numberHint: "\u5D29\u308C\u305D\u3046\u306A\u5840\u3067\u9053\u8DEF\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u3001\u7ACB\u3061\u5165\u308A\u7981\u6B62\u306B\u3057\u3066\u304F\u308C\u308B\u8B66\u5BDF\uFF08110\u756A\uFF09\u3084\u5927\u4EBA\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "崩れそうな塀で道路が危険なときは、立ち入り禁止にしてくれる警察（110番）や大人へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u30D6\u30ED\u30C3\u30AF\u5840\u306B\u3072\u3073\u304C\u5165\u308A\u9053\u8DEF\u5074\u3078\u50BE\u3044\u3066\u5012\u308C\u305D\u3046", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u901A\u5B66\u8DEF\u305E\u3044", required: true },
-        { id: "r3", label: "\u307E\u3060\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u901A\u308B\u3068\u5371\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5840\u306B\u8CBC\u3089\u308C\u305F\u30DD\u30B9\u30BF\u30FC\u306E\u5185\u5BB9\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ブロック塀にひびが入り道路側へ傾いて倒れそう", required: true },
+        { id: "r2", label: "住宅街の通学路ぞい", required: true },
+        { id: "r3", label: "まだけが人はいないが通ると危ない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "塀に貼られたポスターの内容を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30D6\u30ED\u30C3\u30AF\u5840\u304B\u3089\u5927\u304D\u304F\u96E2\u308C\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u8FD1\u3065\u304B\u306A\u3044\u3088\u3046\u77E5\u3089\u305B\u308B",
+          label: "ブロック塀から大きく離れ、周りの人にも近づかないよう知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u4F59\u9707\u3067\u3044\u3064\u5012\u308C\u3066\u304F\u308B\u304B\u5206\u304B\u3089\u306A\u3044\u304B\u3089\u3001\u3057\u3063\u304B\u308A\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！余震でいつ倒れてくるか分からないから、しっかり離れよう。"
         },
         {
           id: "a2",
-          label: "\u3069\u308C\u304F\u3089\u3044\u3050\u3089\u3064\u304F\u304B\u624B\u3067\u62BC\u3057\u3066\u307F\u308B",
+          label: "どれくらいぐらつくか手で押してみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u62BC\u3057\u305F\u77AC\u9593\u306B\u5D29\u308C\u3066\u4E0B\u6577\u304D\u306B\u306A\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\uFF01"
+          feedback: "きけん！押した瞬間に崩れて下敷きになるおそれがあるよ！"
         },
         {
           id: "a3",
-          label: "\u5840\u306E\u3059\u3050\u6A2A\u3092\u6025\u3044\u3067\u8D70\u308A\u629C\u3051\u308B",
+          label: "塀のすぐ横を急いで走り抜ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u53CD\u5BFE\u5074\u306E\u5B89\u5168\u306A\u9053\u3078\u5927\u304D\u304F\u3088\u3051\u3066\u901A\u308D\u3046\u3002"
+          feedback: "きけん！反対側の安全な道へ大きくよけて通ろう。"
         }
       ],
-      explanation: "\u5730\u9707\u306E\u3042\u3068\u306F\u50BE\u3044\u305F\u30D6\u30ED\u30C3\u30AF\u5840\u3084\u81EA\u52D5\u8CA9\u58F2\u6A5F\u304C\u4F59\u9707\u3067\u5012\u308C\u308B\u5371\u967A\u304C\u3042\u308A\u307E\u3059\u3002\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u5927\u4EBA\u3084110\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "地震のあとは傾いたブロック塀や自動販売機が余震で倒れる危険があります。絶対に近づかず大人や110番に知らせましょう。"
     },
     {
       id: "water_11",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "sinkhole_road",
       subtle: true,
-      title: "\u516C\u5712\u306E\u6B69\u9053\u306B\u307D\u3063\u304B\u308A\u7A74\uFF08\u9665\u6CA1\uFF09\u304C\u958B\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5927\u96E8\u306E\u3042\u3068\u306E\u516C\u5712\u308F\u304D\u306E\u6B69\u9053\u306B\u4E38\u3044\u7A74\u304C\u958B\u3044\u3066\u3044\u3066\u3001\u307E\u308F\u308A\u306E\u571F\u3082\u5D29\u308C\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
+      title: "公園の歩道にぽっかり穴（陥没）が開いている",
+      sceneDesc: "よく見ると、大雨のあとの公園わきの歩道に丸い穴が開いていて、まわりの土も崩れそうになっています。けが人はいません。",
       correctNumber: "110",
-      numberHint: "\u9053\u8DEF\u3084\u6B69\u9053\u306B\u5927\u304D\u306A\u7A74\u304C\u958B\u3044\u3066\u5371\u967A\u306A\u3068\u304D\u306F\u3001\u7ACB\u3061\u5165\u308A\u898F\u5236\u3092\u3057\u3066\u304F\u308C\u308B\u8B66\u5BDF\u306E\u300C110\u756A\u300D\uFF08\u3084\u5F79\u6240\uFF09\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "道路や歩道に大きな穴が開いて危険なときは、立ち入り規制をしてくれる警察の「110番」（や役所）に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6B69\u9053\u306B\u307D\u3063\u304B\u308A\u7A74\u304C\u958B\u3044\u3066\u5D29\u308C\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5165\u308A\u53E3\u308F\u304D\u306E\u6B69\u9053", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u843D\u3061\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7A74\u306E\u5E95\u307E\u3067\u964D\u308A\u3066\u6E2C\u3063\u305F\u3068\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "歩道にぽっかり穴が開いて崩れそうになっている", required: true },
+        { id: "r2", label: "公園の入り口わきの歩道", required: true },
+        { id: "r3", label: "けが人はいないが落ちそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "穴の底まで降りて測ったと伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7A74\u306E\u3075\u3061\u306B\u8FD1\u3065\u304B\u305A\u5927\u304D\u304F\u96E2\u308C\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u6C17\u3092\u3064\u3051\u308B\u3088\u3046\u77E5\u3089\u305B\u308B",
+          label: "穴のふちに近づかず大きく離れ、周りの人にも気をつけるよう知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u9665\u6CA1\u3057\u305F\u7A74\u306E\u307E\u308F\u308A\u306F\u4E0B\u304C\u7A7A\u6D1E\u306B\u306A\u3063\u3066\u3044\u3066\u6025\u306B\u5D29\u308C\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "正解！陥没した穴のまわりは下が空洞になっていて急に崩れることがあるよ。"
         },
         {
           id: "a2",
-          label: "\u7A74\u306E\u3075\u3061\u306B\u7ACB\u3063\u3066\u4E2D\u3092\u306E\u305E\u304D\u8FBC\u3080",
+          label: "穴のふちに立って中をのぞき込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8DB3\u5143\u304C\u5D29\u308C\u3066\u7A74\u306E\u4E2D\u306B\u843D\u3061\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\uFF01"
+          feedback: "きけん！足元が崩れて穴の中に落ちてしまうおそれがあるよ！"
         },
         {
           id: "a3",
-          label: "\u7A74\u3092\u30B8\u30E3\u30F3\u30D7\u3057\u3066\u98DB\u3073\u8D8A\u3048\u3066\u904A\u3076",
+          label: "穴をジャンプして飛び越えて遊ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7740\u5730\u3057\u305F\u5834\u6240\u304C\u5D29\u308C\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！着地した場所が崩れて大けがをするよ。"
         }
       ],
-      explanation: "\u9053\u8DEF\u3084\u6B69\u9053\u306E\u9665\u6CA1\uFF08\u7A74\uFF09\u306F\u3001\u898B\u3048\u3066\u3044\u308B\u3088\u308A\u5E83\u304F\u4E0B\u304C\u3048\u3050\u308C\u3066\u3044\u308B\u3053\u3068\u304C\u3042\u308A\u307E\u3059\u3002\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A110\u756A\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "道路や歩道の陥没（穴）は、見えているより広く下がえぐれていることがあります。絶対に近づかず110番や大人に知らせよう。"
     },
     {
       id: "water_12",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "manhole_open",
-      title: "\u5927\u96E8\u3067\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u3075\u305F\u304C\u5916\u308C\u3066\u6C34\u304C\u5674\u304D\u51FA\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u6FC0\u3057\u3044\u96E8\u3067\u4F4F\u5B85\u8857\u306E\u9053\u8DEF\u306E\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u3075\u305F\u304C\u5916\u308C\u3001\u6C34\u304C\u30DC\u30B3\u30DC\u30B3\u3068\u5674\u304D\u51FA\u3057\u3066\u3044\u3066\u5927\u5909\u5371\u967A\u3067\u3059\uFF01",
+      title: "大雨でマンホールのふたが外れて水が噴き出している",
+      sceneDesc: "激しい雨で住宅街の道路のマンホールのふたが外れ、水がボコボコと噴き出していて大変危険です！",
       correctNumber: "110",
-      numberHint: "\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u3075\u305F\u304C\u5916\u308C\u3066\u9053\u8DEF\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\uFF08\u3084\u5F79\u6240\uFF09\u306B\u6025\u3044\u3067\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "マンホールのふたが外れて道路が危険なときは、警察の「110番」（や役所）に急いで知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u9053\u8DEF\u306E\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u3075\u305F\u304C\u5916\u308C\u3066\u6C34\u304C\u5674\u304D\u51FA\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u771F\u3093\u4E2D\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u4EBA\u3084\u8ECA\u304C\u843D\u3061\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u6A21\u69D8\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "道路のマンホールのふたが外れて水が噴き出している", required: true },
+        { id: "r2", label: "住宅街の真ん中の通り", required: true },
+        { id: "r3", label: "けが人はいないが人や車が落ちそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "マンホールの模様を説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6C34\u305F\u307E\u308A\u3084\u30DE\u30F3\u30DB\u30FC\u30EB\u306B\u8FD1\u3065\u304B\u305A\u3001\u9AD8\u3044\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "水たまりやマンホールに近づかず、高い安全な場所から大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u6C34\u3067\u898B\u3048\u306A\u304F\u306A\u3063\u305F\u30DE\u30F3\u30DB\u30FC\u30EB\u306B\u843D\u3061\u308B\u3068\u547D\u306B\u95A2\u308F\u308B\u304B\u3089\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！水で見えなくなったマンホールに落ちると命に関わるから離れよう。"
         },
         {
           id: "a2",
-          label: "\u91CD\u3044\u3075\u305F\u3092\u81EA\u5206\u3067\u623B\u305D\u3046\u3068\u8FD1\u3065\u304F",
+          label: "重いふたを自分で戻そうと近づく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6C34\u306E\u52E2\u3044\u306B\u62BC\u3055\u308C\u305F\u308A\u7A74\u306B\u843D\u3061\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！水の勢いに押されたり穴に落ちる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u5674\u304D\u51FA\u3059\u6C34\u3067\u9577\u9774\u306E\u307E\u307E\u904A\u3076",
+          label: "噴き出す水で長靴のまま遊ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4E0B\u6C34\u306B\u5438\u3044\u8FBC\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308A\u7D76\u5BFE\u306B\u3060\u3081\u3060\u3088\uFF01"
+          feedback: "きけん！下水に吸い込まれるおそれがあり絶対にだめだよ！"
         }
       ],
-      explanation: "\u5927\u96E8\u306E\u3068\u304D\u306B\u3075\u305F\u304C\u5916\u308C\u305F\u30DE\u30F3\u30DB\u30FC\u30EB\u306F\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3084110\u756A\u3078\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "大雨のときにふたが外れたマンホールは大変危険です。絶対に近づかず、安全な場所から大人や110番へ知らせましょう。"
     },
     {
       id: "water_13",
       category: "water_disaster",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "loose_sign",
-      title: "\u5F37\u98A8\u3067\u304A\u5E97\u306E\u5927\u304D\u306A\u770B\u677F\u304C\u4ECA\u306B\u3082\u843D\u3061\u305D\u3046",
-      sceneDesc: "\u5F37\u3044\u98A8\u3067\u5546\u5E97\u8857\u306E\u304A\u5E97\u306E\u5927\u304D\u306A\u770B\u677F\u306E\u306D\u3058\u304C\u5916\u308C\u3001\u982D\u306E\u4E0A\u3067\u30B0\u30E9\u30B0\u30E9\u63FA\u308C\u3066\u4ECA\u306B\u3082\u843D\u3061\u305D\u3046\u3067\u3059\uFF01",
+      title: "強風でお店の大きな看板が今にも落ちそう",
+      sceneDesc: "強い風で商店街のお店の大きな看板のねじが外れ、頭の上でグラグラ揺れて今にも落ちそうです！",
       correctNumber: "110",
-      numberHint: "\u770B\u677F\u304C\u843D\u3061\u305D\u3046\u3067\u901A\u884C\u4EBA\u304C\u5371\u967A\u306A\u3068\u304D\u306F\u3001\u7ACB\u3061\u5165\u308A\u7981\u6B62\u306B\u3057\u3066\u304F\u308C\u308B\u8B66\u5BDF\uFF08110\u756A\uFF09\u3084\u304A\u5E97\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "看板が落ちそうで通行人が危険なときは、立ち入り禁止にしてくれる警察（110番）やお店へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E97\u306E\u5927\u304D\u306A\u770B\u677F\u304C\u5916\u308C\u304B\u3051\u3066\u4ECA\u306B\u3082\u843D\u3061\u305D\u3046", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u6771\u5074\u306E\u304A\u5E97\u306E\u524D", required: true },
-        { id: "r3", label: "\u307E\u3060\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u4E0B\u306B\u4EBA\u304C\u901A\u308B\u3068\u5371\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u770B\u677F\u306B\u66F8\u304B\u308C\u305F\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お店の大きな看板が外れかけて今にも落ちそう", required: true },
+        { id: "r2", label: "商店街の東側のお店の前", required: true },
+        { id: "r3", label: "まだけが人はいないが下に人が通ると危ない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "看板に書かれた値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u770B\u677F\u306E\u4E0B\u304B\u3089\u5927\u304D\u304F\u96E2\u308C\u3001\u304A\u5E97\u306E\u4EBA\u3084\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "看板の下から大きく離れ、お店の人や周りの大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u5F37\u98A8\u306E\u65E5\u306F\u982D\u4E0A\u306E\u770B\u677F\u3084\u30C8\u30BF\u30F3\u304C\u843D\u3061\u3066\u304F\u308B\u304B\u3089\u3001\u4E0B\u3092\u901A\u3089\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！強風の日は頭上の看板やトタンが落ちてくるから、下を通らないでね。"
         },
         {
           id: "a2",
-          label: "\u770B\u677F\u306E\u771F\u4E0B\u306B\u7ACB\u3063\u3066\u624B\u3067\u652F\u3048\u3088\u3046\u3068\u3059\u308B",
+          label: "看板の真下に立って手で支えようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u91CD\u3044\u770B\u677F\u304C\u843D\u3061\u3066\u304D\u305F\u3089\u5927\u3051\u304C\u3092\u3057\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "きけん！重い看板が落ちてきたら大けがをしてしまうよ！"
         },
         {
           id: "a3",
-          label: "\u843D\u3061\u308B\u524D\u306B\u6025\u3044\u3067\u4E0B\u3092\u8D70\u308A\u629C\u3051\u308B",
+          label: "落ちる前に急いで下を走り抜ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8D70\u3063\u3066\u3044\u308B\u3061\u3087\u3046\u3069\u305D\u306E\u77AC\u9593\u306B\u843D\u3061\u3066\u304F\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u3088\u3002"
+          feedback: "きけん！走っているちょうどその瞬間に落ちてくるかもしれないよ。"
         }
       ],
-      explanation: "\u5F37\u98A8\u3084\u53F0\u98A8\u306E\u3068\u304D\u306F\u5916\u308C\u304B\u3051\u305F\u770B\u677F\u3084\u74E6\u306B\u6CE8\u610F\u3002\u771F\u4E0B\u306B\u306F\u5165\u3089\u305A\u5927\u304D\u304F\u96E2\u308C\u3066\u3001\u5927\u4EBA\u3084110\u756A\u3078\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "強風や台風のときは外れかけた看板や瓦に注意。真下には入らず大きく離れて、大人や110番へ知らせましょう。"
     },
     {
       id: "water_14",
       category: "water_disaster",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "landslide",
       subtle: true,
-      title: "\u88CF\u5C71\u306E\u308F\u304D\u6C34\u304C\u6025\u306B\u8336\u8272\u304F\u6FC1\u3063\u3066\u571F\u306E\u306B\u304A\u3044\u304C\u3059\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u88CF\u5C71\u306E\u3075\u3082\u3068\u306E\u308F\u304D\u6C34\u304C\u6025\u306B\u8336\u8272\u304F\u6FC1\u308A\u3001\u6728\u304C\u30DF\u30B7\u30DF\u30B7\u3068\u50BE\u304D\u59CB\u3081\u3066\u3044\u307E\u3059\u3002\u571F\u7802\u5D29\u308C\u306E\u30B5\u30A4\u30F3\u3067\u3059\uFF01",
+      title: "裏山のわき水が急に茶色く濁って土のにおいがする",
+      sceneDesc: "よく見ると、裏山のふもとのわき水が急に茶色く濁り、木がミシミシと傾き始めています。土砂崩れのサインです！",
       correctNumber: "119",
-      numberHint: "\u571F\u7802\u5D29\u308C\u306E\u524D\u3076\u308C\u3092\u898B\u305F\u3089\u3001\u3059\u3050\u907F\u96E3\u3057\u3066\u6D88\u9632\u30FB\u707D\u5BB3\u901A\u5831\u306E\u300C119\u756A\u300D\u3084\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "土砂崩れの前ぶれを見たら、すぐ避難して消防・災害通報の「119番」や大人に知らせよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u88CF\u5C71\u306E\u308F\u304D\u6C34\u304C\u6025\u306B\u6FC1\u308A\u3001\u6728\u304C\u50BE\u3044\u3066\u571F\u7802\u5D29\u308C\u306E\u524D\u3076\u308C\u304C\u3042\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5317\u897F\u306E\u88CF\u5C71\u306E\u3075\u3082\u3068", required: true },
-        { id: "r3", label: "\u307E\u3060\u5D29\u308C\u3066\u306F\u3044\u306A\u3044\u304C\u3059\u3050\u907F\u96E3\u304C\u5FC5\u8981\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u308F\u304D\u6C34\u306E\u51B7\u305F\u3055\u3092\u89E6\u3063\u3066\u78BA\u304B\u3081\u305F\u3068\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "裏山のわき水が急に濁り、木が傾いて土砂崩れの前ぶれがある", required: true },
+        { id: "r2", label: "街の北西の裏山のふもと", required: true },
+        { id: "r3", label: "まだ崩れてはいないがすぐ避難が必要そう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "わき水の冷たさを触って確かめたと伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u5C71\u304B\u3089\u96E2\u308C\u3066\u5B89\u5168\u306A\u5EFA\u7269\u3078\u907F\u96E3\u3057\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u77E5\u3089\u305B\u308B",
+          label: "すぐ山から離れて安全な建物へ避難し、周りの人にも知らせる",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\uFF01\u571F\u7802\u5D29\u308C\u306E\u5C0F\u3055\u306A\u524D\u3076\u308C\u306B\u6C17\u3065\u3044\u3066\u65E9\u304F\u907F\u96E3\u3067\u304D\u308C\u3070\u547D\u3092\u5B88\u308C\u308B\u3088\uFF01"
+          feedback: "すばらしい！土砂崩れの小さな前ぶれに気づいて早く避難できれば命を守れるよ！"
         },
         {
           id: "a2",
-          label: "\u672C\u5F53\u306B\u5D29\u308C\u308B\u304B\u5C71\u306E\u8FD1\u304F\u3067\u3057\u3070\u3089\u304F\u89B3\u5BDF\u3059\u308B",
+          label: "本当に崩れるか山の近くでしばらく観察する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u571F\u7802\u5D29\u308C\u306F\u4E00\u77AC\u3067\u8D77\u304D\u308B\u304B\u3089\u3001\u524D\u3076\u308C\u3092\u898B\u305F\u3089\u3059\u3050\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "きけん！土砂崩れは一瞬で起きるから、前ぶれを見たらすぐ離れよう。"
         },
         {
           id: "a3",
-          label: "\u6FC1\u3063\u305F\u6C34\u3092\u30D0\u30B1\u30C4\u306B\u304F\u3093\u3067\u898B\u306B\u884C\u304F",
+          label: "濁った水をバケツにくんで見に行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u659C\u9762\u306E\u305D\u3070\u306B\u8FD1\u3065\u304F\u306E\u306F\u7D76\u5BFE\u306B\u3060\u3081\u3060\u3088\u3002"
+          feedback: "きけん！斜面のそばに近づくのは絶対にだめだよ。"
         }
       ],
-      explanation: "\u300C\u308F\u304D\u6C34\u304C\u6025\u306B\u6FC1\u308B\u30FB\u6B62\u307E\u308B\u300D\u300C\u6728\u304C\u50BE\u304F\u300D\u300C\u571F\u304F\u3055\u3044\u306B\u304A\u3044\u304C\u3059\u308B\u300D\u306F\u571F\u7802\u707D\u5BB3\u306E\u524D\u3076\u308C\u3067\u3059\u3002\u3059\u3050\u5C71\u304B\u3089\u96E2\u308C\u3066\u5927\u4EBA\u3068119\u756A\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "「わき水が急に濁る・止まる」「木が傾く」「土くさいにおいがする」は土砂災害の前ぶれです。すぐ山から離れて大人と119番に知らせよう。"
     },
     {
       id: "water_15",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "broken_railing",
       subtle: true,
-      title: "\u6A4B\u306E\u624B\u3059\u308A\u306E\u4E00\u90E8\u304C\u58CA\u308C\u3066\u5927\u304D\u306A\u3059\u304D\u9593\u304C\u3067\u304D\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u624B\u3059\u308A\u304C\u4E00\u90E8\u6298\u308C\u3066\u5916\u308C\u3001\u5C0F\u3055\u306A\u5B50\u3069\u3082\u306A\u3089\u5DDD\u3078\u843D\u3061\u3066\u3057\u307E\u3044\u305D\u3046\u306A\u3059\u304D\u9593\u304C\u3067\u304D\u3066\u3044\u307E\u3059\u3002",
+      title: "橋の手すりの一部が壊れて大きなすき間ができている",
+      sceneDesc: "よく見ると、川にかかる橋の手すりが一部折れて外れ、小さな子どもなら川へ落ちてしまいそうなすき間ができています。",
       correctNumber: "110",
-      numberHint: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u3051\u308C\u3069\u6A4B\u306E\u624B\u3059\u308A\u304C\u58CA\u308C\u3066\u8EE2\u843D\u306E\u5371\u967A\u304C\u3042\u308B\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\uFF08\u3084\u5F79\u6240\uFF09\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "けが人はいないけれど橋の手すりが壊れて転落の危険があるときは、警察の「110番」（や役所）に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6A4B\u306E\u624B\u3059\u308A\u304C\u58CA\u308C\u3066\u5DDD\u306B\u843D\u3061\u305D\u3046\u306A\u3059\u304D\u9593\u304C\u3042\u308B", required: true },
-        { id: "r2", label: "\u5DDD\u306B\u304B\u304B\u308B\u6A4B\u306E\u6B69\u9053\u308F\u304D", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u5B50\u3069\u3082\u304C\u843D\u3061\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u306B\u3044\u308B\u9B5A\u306E\u7A2E\u985E\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "橋の手すりが壊れて川に落ちそうなすき間がある", required: true },
+        { id: "r2", label: "川にかかる橋の歩道わき", required: true },
+        { id: "r3", label: "けが人はいないが子どもが落ちそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川にいる魚の種類を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u58CA\u308C\u305F\u624B\u3059\u308A\u306E\u305D\u3070\u306B\u5BC4\u3089\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "壊れた手すりのそばに寄らず、安全な場所から大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u58CA\u308C\u305F\u624B\u3059\u308A\u306F\u3050\u3089\u3064\u3044\u3066\u3044\u308B\u304B\u3089\u3001\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！壊れた手すりはぐらついているから、絶対に近づかないでね。"
         },
         {
           id: "a2",
-          label: "\u3059\u304D\u9593\u304B\u3089\u4E0B\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u5DDD\u3092\u898B\u308B",
+          label: "すき間から下をのぞき込んで川を見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30D0\u30E9\u30F3\u30B9\u3092\u5D29\u3057\u3066\u5DDD\u306B\u843D\u3061\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "きけん！バランスを崩して川に落ちてしまうよ！"
         },
         {
           id: "a3",
-          label: "\u6298\u308C\u305F\u624B\u3059\u308A\u3092\u3072\u3082\u3067\u7D50\u3093\u3067\u81EA\u5206\u3067\u76F4\u3059",
+          label: "折れた手すりをひもで結んで自分で直す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5371\u967A\u306A\u5834\u6240\u3067\u306E\u4FEE\u7406\u306F\u5C02\u9580\u306E\u5927\u4EBA\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "きけん！危険な場所での修理は専門の大人にまかせよう。"
         }
       ],
-      explanation: "\u6A4B\u306E\u624B\u3059\u308A\u3084\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u304C\u58CA\u308C\u3066\u3044\u308B\u3068\u8EE2\u843D\u306E\u5371\u967A\u304C\u3042\u308A\u307E\u3059\u3002\u8FD1\u3065\u304B\u305A\u3001\u5927\u4EBA\u3084\u8B66\u5BDF\uFF08110\u756A\uFF09\u3078\u65E9\u3081\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "橋の手すりやガードレールが壊れていると転落の危険があります。近づかず、大人や警察（110番）へ早めに知らせましょう。"
     }
   ];
   var COMPREHENSIVE_SCENARIOS = [
     {
       id: "comp_01",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "signal_out",
-      title: "\u4EA4\u5DEE\u70B9\u306E\u4FE1\u53F7\u6A5F\u304C\u5168\u90E8\u6D88\u3048\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5927\u304D\u306A\u4EA4\u5DEE\u70B9\u306E\u4FE1\u53F7\u6A5F\u304C\u505C\u96FB\u3067\u6D88\u3048\u3066\u3057\u307E\u3044\u3001\u8ECA\u304C\u884C\u304D\u4EA4\u3063\u3066\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u3059\uFF01",
+      title: "交差点の信号機が全部消えている！",
+      sceneDesc: "大きな交差点の信号機が停電で消えてしまい、車が行き交ってぶつかりそうです！",
       correctNumber: "110",
-      numberHint: "\u4FE1\u53F7\u6A5F\u304C\u6D88\u3048\u3066\u4EA4\u901A\u6574\u7406\u304C\u5FC5\u8981\u306A\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "信号機が消えて交通整理が必要なときは、警察の「110番」に通報しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u4EA4\u5DEE\u70B9\u306E\u4FE1\u53F7\u6A5F\u304C\u5168\u90E8\u6D88\u3048\u3066\u3044\u3066\u5371\u967A", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u307E\u3060\u4E8B\u6545\u3084\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u6E0B\u6EDE\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4FE1\u53F7\u306E\u8272\u304C\u8D64\u304C\u597D\u304D\u304B\u9752\u304C\u597D\u304D\u304B\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "交差点の信号機が全部消えていて危険", required: true },
+        { id: "r2", label: "街の中心の大きな交差点", required: true },
+        { id: "r3", label: "まだ事故やけが人はいないが渋滞している", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "信号の色が赤が好きか青が好きか伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7121\u7406\u306B\u6A2A\u65AD\u305B\u305A\u3001\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u3067\u5927\u4EBA\u3084\u8B66\u5BDF\u5B98\u306E\u6307\u793A\u3092\u5F85\u3064",
+          label: "無理に横断せず、歩道の安全な場所で大人や警察官の指示を待つ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u4FE1\u53F7\u304C\u6D88\u3048\u305F\u4EA4\u5DEE\u70B9\u306F\u8ECA\u304C\u6B62\u307E\u3089\u306A\u3044\u3053\u3068\u304C\u3042\u308B\u304B\u3089\u7121\u7406\u306B\u6E21\u3089\u306A\u3044\u3067\u306D\u3002"
+          feedback: "正解！信号が消えた交差点は車が止まらないことがあるから無理に渡らないでね。"
         },
         {
           id: "a2",
-          label: "\u9752\u3082\u8D64\u3082\u306A\u3044\u304B\u3089\u6025\u3044\u3067\u8D70\u3063\u3066\u6A2A\u65AD\u3059\u308B",
+          label: "青も赤もないから急いで走って横断する",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u304C\u6B62\u307E\u3089\u305A\u306B\u7A81\u3063\u8FBC\u3093\u3067\u304F\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！車が止まらずに突っ込んでくるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u8ECA\u9053\u306B\u51FA\u3066\u624B\u3092\u4E0A\u3052\u3066\u8ECA\u3092\u6B62\u3081\u308B",
+          label: "車道に出て手を上げて車を止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EA4\u901A\u6574\u7406\u306F\u8B66\u5BDF\u5B98\u306B\u307E\u304B\u305B\u3066\u6B69\u9053\u306B\u3044\u3088\u3046\u3002"
+          feedback: "きけん！交通整理は警察官にまかせて歩道にいよう。"
         }
       ],
-      explanation: "\u4FE1\u53F7\u6A5F\u304C\u6D88\u3048\u3066\u3044\u308B\u3068\u304D\u306F\u8B66\u5BDF\uFF08110\u756A\uFF09\u304C\u4EA4\u901A\u6574\u7406\u3092\u884C\u3044\u307E\u3059\u3002\u7121\u7406\u306B\u6E21\u3089\u305A\u5B89\u5168\u306A\u6B69\u9053\u3067\u5F85\u3061\u307E\u3057\u3087\u3046\u3002"
+      explanation: "信号機が消えているときは警察（110番）が交通整理を行います。無理に渡らず安全な歩道で待ちましょう。"
     },
     {
       id: "comp_02",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "lost_child",
-      title: "\u5C0F\u3055\u306A\u8FF7\u5B50\u306E\u5B50\u3069\u3082\u304C\u6CE3\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u771F\u3093\u4E2D\u3067\u30013\u6B73\u304F\u3089\u3044\u306E\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C1\u4EBA\u3067\u6CE3\u3044\u3066\u89AA\u3092\u63A2\u3057\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "小さな迷子の子どもが泣いている",
+      sceneDesc: "商店街の真ん中で、3歳くらいの小さな子どもが1人で泣いて親を探しています。けがはありません。",
       correctNumber: "110",
-      numberHint: "\u8FF7\u5B50\u306E\u4FDD\u8B77\u3084\u89AA\u5FA1\u3055\u3093\u63A2\u3057\u306F\u3001\u8B66\u5BDF\uFF08110\u756A\u3084\u4EA4\u756A\uFF09\u306B\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "迷子の保護や親御さん探しは、警察（110番や交番）に連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u8FF7\u5B50\u306B\u306A\u3063\u30661\u4EBA\u3067\u6CE3\u3044\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u771F\u3093\u4E2D\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u304F\u5143\u6C17\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6D88\u9632\u8ECA\u3092\u547C\u3093\u3067\u307B\u3057\u3044\u3068\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "小さな子どもが迷子になって1人で泣いている", required: true },
+        { id: "r2", label: "商店街の真ん中あたり", required: true },
+        { id: "r3", label: "けがはなく元気そう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "消防車を呼んでほしいと伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u304F\u306E\u304A\u5E97\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u5F85\u3061\u3001\u8B66\u5BDF\u306B\u9023\u7D61\u3059\u308B",
+          label: "近くのお店の大人と一緒に安全な場所で待ち、警察に連絡する",
           verdict: "safe",
-          feedback: "\u3084\u3055\u3057\u3044\uFF06\u5927\u6B63\u89E3\uFF01\u304A\u5E97\u306E\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u5F85\u3066\u3070\u5B89\u5FC3\u3060\u306D\u3002"
+          feedback: "やさしい＆大正解！お店の人と一緒に安全な場所で待てば安心だね。"
         },
         {
           id: "a2",
-          label: "\u8FF7\u5B50\u306E\u5B50\u3092\u9023\u308C\u3066\u4E00\u4EBA\u3067\u8857\u4E2D\u3092\u6B69\u304D\u56DE\u308B",
+          label: "迷子の子を連れて一人で街中を歩き回る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u89AA\u5FA1\u3055\u3093\u3068\u3059\u308C\u9055\u3063\u305F\u308A\u3001\u9053\u8DEF\u3067\u5371\u306A\u3044\u76EE\u306B\u3042\u3046\u304B\u3082\u3057\u308C\u306A\u3044\u3088\u3002"
+          feedback: "きけん！親御さんとすれ違ったり、道路で危ない目にあうかもしれないよ。"
         },
         {
           id: "a3",
-          label: "\u6CE3\u3044\u3066\u3044\u308B\u3060\u3051\u306A\u306E\u3067\u653E\u3063\u3066\u304A\u304F",
+          label: "泣いているだけなので放っておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5C0F\u3055\u306A\u5B50\u304C1\u4EBA\u3067\u9053\u8DEF\u306B\u98DB\u3073\u51FA\u3059\u3068\u3068\u3066\u3082\u5371\u306A\u3044\u3088\u3002"
+          feedback: "きけん！小さな子が1人で道路に飛び出すととても危ないよ。"
         }
       ],
-      explanation: "\u8FF7\u5B50\u3092\u898B\u3064\u3051\u305F\u3089\u3001\u8FD1\u304F\u306E\u304A\u5E97\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u4FDD\u8B77\u3057\u3066\u8B66\u5BDF\uFF08110\u756A\u30FB\u4EA4\u756A\uFF09\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "迷子を見つけたら、近くのお店の大人と一緒に安全な場所で保護して警察（110番・交番）へ連絡しましょう。"
     },
     {
       id: "comp_03",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "gas_leak",
-      title: "\u4F4F\u5B85\u8857\u3067\u5F37\u3044\u30AC\u30B9\u306E\u306B\u304A\u3044\u304C\u3059\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u5916\u306B\u3042\u308B\u30AC\u30B9\u7BA1\u306E\u8FD1\u304F\u304B\u3089\u30B7\u30E5\u30FC\u30C3\u3068\u97F3\u304C\u3057\u3066\u3001\u5F37\u3044\u30AC\u30B9\u306E\u306B\u304A\u3044\u304C\u7ACB\u3061\u3053\u3081\u3066\u3044\u307E\u3059\uFF01",
+      title: "住宅街で強いガスのにおいがする",
+      sceneDesc: "住宅街の家の外にあるガス管の近くからシューッと音がして、強いガスのにおいが立ちこめています！",
       correctNumber: "119",
-      numberHint: "\u30AC\u30B9\u6F0F\u308C\u306F\u7206\u767A\u3084\u706B\u707D\u306E\u5371\u967A\uFF01\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\uFF08\u3068\u30AC\u30B9\u4F1A\u793E\uFF09\u3078\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "ガス漏れは爆発や火災の危険！すぐ消防の「119番」（とガス会社）へ連絡しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u30AC\u30B9\u306E\u3088\u3046\u306A\u5F37\u3044\u306B\u304A\u3044\u3068\u30B7\u30E5\u30FC\u30C3\u3068\u3044\u3046\u97F3\u304C\u3059\u308B", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u6771\u5074\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u7206\u767A\u3057\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4ECA\u65E5\u306E\u6669\u3054\u306F\u3093\u306E\u306B\u304A\u3044\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ガスのような強いにおいとシューッという音がする", required: true },
+        { id: "r2", label: "住宅街の東側の通り", required: true },
+        { id: "r3", label: "今のところけが人はいないが爆発しそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "今日の晩ごはんのにおいを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u706B\u6C17\u53B3\u7981\uFF01\u3059\u3050\u306B\u304A\u3044\u306E\u3057\u306A\u3044\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3078\u79FB\u52D5\u3057\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "火気厳禁！すぐにおいのしない離れた安全な場所へ移動し大人に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u30AC\u30B9\u306F\u5C0F\u3055\u306A\u706B\u82B1\u3067\u3082\u7206\u767A\u3059\u308B\u304B\u3089\u3001\u3059\u3050\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！ガスは小さな火花でも爆発するから、すぐ離れよう。"
         },
         {
           id: "a2",
-          label: "\u30AC\u30B9\u7BA1\u3092\u89E6\u3063\u3066\u3069\u3053\u304B\u3089\u6F0F\u308C\u3066\u3044\u308B\u304B\u78BA\u304B\u3081\u308B",
+          label: "ガス管を触ってどこから漏れているか確かめる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30AC\u30B9\u3092\u5438\u3044\u8FBC\u3093\u3060\u308A\u9759\u96FB\u6C17\u3067\u5F15\u706B\u3059\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！ガスを吸い込んだり静電気で引火する危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u306B\u304A\u3044\u304C\u3059\u308B\u5834\u6240\u3067\u96FB\u6C17\u306E\u30B9\u30A4\u30C3\u30C1\u3092\u30AB\u30C1\u30AB\u30C1\u62BC\u3059",
+          label: "においがする場所で電気のスイッチをカチカチ押す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u96FB\u6C17\u306E\u30B9\u30A4\u30C3\u30C1\u306E\u5C0F\u3055\u306A\u706B\u82B1\u3067\u7206\u767A\u3059\u308B\u3053\u3068\u304C\u3042\u308B\u3088\uFF01"
+          feedback: "きけん！電気のスイッチの小さな火花で爆発することがあるよ！"
         }
       ],
-      explanation: "\u30AC\u30B9\u6F0F\u308C\u3092\u611F\u3058\u305F\u3089\u706B\u3084\u96FB\u6C17\u30B9\u30A4\u30C3\u30C1\u306B\u7D76\u5BFE\u89E6\u308C\u305A\u3001\u98A8\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3066119\u756A\u30FB\u5927\u4EBA\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "ガス漏れを感じたら火や電気スイッチに絶対触れず、風上の安全な場所へ離れて119番・大人に知らせましょう。"
     },
     {
       id: "comp_04",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "grass_fire",
-      title: "\u516C\u5712\u3067\u82B1\u706B\u306E\u706B\u304C\u8349\u306B\u71C3\u3048\u79FB\u3063\u305F",
-      sceneDesc: "\u516C\u5712\u306E\u3059\u307F\u3067\u904A\u3093\u3067\u3044\u305F\u82B1\u706B\u306E\u706B\u304C\u3001\u4E7E\u3044\u305F\u8349\u306B\u71C3\u3048\u79FB\u3063\u3066\u708E\u304C\u5E83\u304C\u308A\u59CB\u3081\u3066\u3044\u307E\u3059\uFF01",
+      title: "公園で花火の火が草に燃え移った",
+      sceneDesc: "公園のすみで遊んでいた花火の火が、乾いた草に燃え移って炎が広がり始めています！",
       correctNumber: "119",
-      numberHint: "\u8349\u306B\u706B\u304C\u71C3\u3048\u79FB\u3063\u3066\u5E83\u304C\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u3001\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "草に火が燃え移って広がっているときは、すぐ消防の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u516C\u5712\u306E\u8349\u306B\u706B\u304C\u71C3\u3048\u79FB\u3063\u3066\u5E83\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u5357\u5074\u306E\u829D\u751F\u308F\u304D", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u6728\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u82B1\u706B\u306E\u7A2E\u985E\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "公園の草に火が燃え移って広がっている", required: true },
+        { id: "r2", label: "公園の南側の芝生わき", required: true },
+        { id: "r3", label: "けが人はいないが木に燃え移りそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "花火の種類だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u706B\u304B\u3089\u96E2\u308C\u3066\u5B89\u5168\u306A\u5834\u6240\u3078\u9003\u3052\u3001\u5468\u308A\u306E\u5927\u4EBA\u306B\u5927\u304D\u306A\u58F0\u3067\u77E5\u3089\u305B\u308B",
+          label: "火から離れて安全な場所へ逃げ、周りの大人に大きな声で知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u7121\u7406\u306B\u81EA\u5206\u3067\u6D88\u305D\u3046\u3068\u305B\u305A\u3001\u3059\u3050\u5927\u4EBA\u3068\u6D88\u9632\u3092\u547C\u307C\u3046\u3002"
+          feedback: "正解！無理に自分で消そうとせず、すぐ大人と消防を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u6012\u3089\u308C\u308B\u306E\u304C\u6016\u3044\u306E\u3067\u3060\u307E\u3063\u3066\u9003\u3052\u5E30\u308B",
+          label: "怒られるのが怖いのでだまって逃げ帰る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u77E5\u3089\u305B\u308B\u306E\u304C\u9045\u308C\u308B\u3068\u5927\u304D\u306A\u706B\u4E8B\u306B\u306A\u3063\u3066\u3057\u307E\u3046\u3088\u3002\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\uFF01"
+          feedback: "きけん！知らせるのが遅れると大きな火事になってしまうよ。すぐ知らせよう！"
         },
         {
           id: "a3",
-          label: "\u7D20\u624B\u3067\u8349\u3092\u5F15\u304D\u629C\u3044\u3066\u706B\u3092\u6B62\u3081\u3088\u3046\u3068\u3059\u308B",
+          label: "素手で草を引き抜いて火を止めようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5927\u3084\u3051\u3069\u3092\u3059\u308B\u304B\u3089\u7D76\u5BFE\u306B\u706B\u306B\u8FD1\u3065\u304B\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！大やけどをするから絶対に火に近づかないで！"
         }
       ],
-      explanation: "\u706B\u304C\u71C3\u3048\u79FB\u3063\u3066\u3057\u307E\u3063\u305F\u3089\u3001\u3053\u308F\u304C\u3089\u305A\u306B\u3059\u3050\u5927\u4EBA\u3068119\u756A\u3078\u77E5\u3089\u305B\u308B\u3053\u3068\u304C\u4F55\u3088\u308A\u5927\u5207\u3067\u3059\u3002"
+      explanation: "火が燃え移ってしまったら、こわがらずにすぐ大人と119番へ知らせることが何より大切です。"
     },
     {
       id: "comp_05",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "suspicious_box",
-      title: "\u99C5\u524D\u306B\u6301\u3061\u4E3B\u4E0D\u660E\u306E\u7BB1\u304C\u7F6E\u304B\u308C\u3066\u7570\u81ED\u304C\u3059\u308B",
-      sceneDesc: "\u99C5\u306E\u5165\u308A\u53E3\u306E\u30D9\u30F3\u30C1\u306E\u4E0B\u306B\u6301\u3061\u4E3B\u306E\u3044\u306A\u3044\u4E0D\u5BE9\u306A\u7BB1\u304C\u7F6E\u304B\u308C\u3001\u5909\u306A\u306B\u304A\u3044\u304C\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "駅前に持ち主不明の箱が置かれて異臭がする",
+      sceneDesc: "駅の入り口のベンチの下に持ち主のいない不審な箱が置かれ、変なにおいがしています。",
       correctNumber: "110",
-      numberHint: "\u4E0D\u5BE9\u7269\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u7D76\u5BFE\u306B\u89E6\u3089\u305A\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3068\u99C5\u54E1\u3055\u3093\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "不審物を見つけたときは、絶対に触らず警察の「110番」と駅員さんに知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6301\u3061\u4E3B\u4E0D\u660E\u306E\u4E0D\u5BE9\u306A\u7BB1\u304C\u3042\u308A\u5909\u306A\u306B\u304A\u3044\u304C\u3059\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u5165\u308A\u53E3\u306E\u30D9\u30F3\u30C1\u306E\u4E0B", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7BB1\u3092\u958B\u3051\u3066\u4E2D\u8EAB\u3092\u898B\u3066\u304B\u3089\u96FB\u8A71\u3059\u308B", required: false }
+        { id: "r1", label: "持ち主不明の不審な箱があり変なにおいがする", required: true },
+        { id: "r2", label: "駅の入り口のベンチの下", required: true },
+        { id: "r3", label: "今のところけが人はいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "箱を開けて中身を見てから電話する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u89E6\u3089\u305A\u5927\u304D\u304F\u96E2\u308C\u3001\u99C5\u54E1\u3055\u3093\u3068\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "絶対に触らず大きく離れ、駅員さんと警察に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u4E0D\u5BE9\u306A\u7BB1\u3084\u888B\u306B\u306F\u7D76\u5BFE\u89E6\u3089\u305A\u3001\u3059\u3050\u96E2\u308C\u3088\u3046\u3002"
+          feedback: "大正解！不審な箱や袋には絶対触らず、すぐ離れよう。"
         },
         {
           id: "a2",
-          label: "\u4E2D\u8EAB\u304C\u6C17\u306B\u306A\u308B\u306E\u3067\u7BB1\u3092\u958B\u3051\u3066\u307F\u308B",
+          label: "中身が気になるので箱を開けてみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5371\u967A\u7269\u304C\u5165\u3063\u3066\u3044\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u304B\u3089\u7D76\u5BFE\u306B\u958B\u3051\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！危険物が入っているおそれがあるから絶対に開けないで！"
         },
         {
           id: "a3",
-          label: "\u5FD8\u308C\u7269\u3060\u3068\u601D\u3063\u3066\u4EA4\u756A\u307E\u3067\u904B\u3093\u3067\u3042\u3052\u308B",
+          label: "忘れ物だと思って交番まで運んであげる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7570\u81ED\u3084\u4E0D\u5BE9\u306A\u70B9\u304C\u3042\u308B\u7269\u306F\u52D5\u304B\u3055\u305A\u306B\u8B66\u5BDF\u306B\u9023\u7D61\u3057\u3088\u3046\u3002"
+          feedback: "きけん！異臭や不審な点がある物は動かさずに警察に連絡しよう。"
         }
       ],
-      explanation: "\u99C5\u3084\u4EBA\u6DF7\u307F\u3067\u7570\u81ED\u3084\u4E0D\u5BE9\u306A\u70B9\u304C\u3042\u308B\u8377\u7269\u3092\u898B\u3064\u3051\u305F\u3089\u3001\u7D76\u5BFE\u306B\u89E6\u3063\u305F\u308A\u958B\u3051\u305F\u308A\u305B\u305A\u3001\u96E2\u308C\u3066\u99C5\u54E1\u3055\u3093\u3068110\u756A\u306B\u77E5\u3089\u305B\u307E\u3057\u3087\u3046\u3002"
+      explanation: "駅や人混みで異臭や不審な点がある荷物を見つけたら、絶対に触ったり開けたりせず、離れて駅員さんと110番に知らせましょう。"
     },
     {
       id: "comp_06",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "intruder",
-      title: "\u7A7A\u304D\u5DE3\u306B\u5165\u3089\u308C\u305F\u76F4\u5F8C\u3067\u5BB6\u306E\u4EBA\u304C\u56F0\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u30AC\u30E9\u30B9\u304C\u5272\u3089\u308C\u3066\u90E8\u5C4B\u304C\u8352\u3089\u3055\u308C\u3066\u304A\u308A\u3001\u5E30\u3063\u3066\u304D\u305F\u5BB6\u306E\u4EBA\u304C\u9A5A\u3044\u3066\u3044\u307E\u3059\u3002\u72AF\u4EBA\u306F\u3082\u3046\u3044\u307E\u305B\u3093\u3002",
+      title: "空き巣に入られた直後で家の人が困っている",
+      sceneDesc: "住宅街の家のガラスが割られて部屋が荒らされており、帰ってきた家の人が驚いています。犯人はもういません。",
       correctNumber: "110",
-      numberHint: "\u7A7A\u304D\u5DE3\u306E\u88AB\u5BB3\u306B\u3042\u3063\u305F\u3068\u304D\u306F\u3001\u8A3C\u62E0\u3092\u6B8B\u3059\u305F\u3081\u306B\u3082\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "空き巣の被害にあったときは、証拠を残すためにも警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u7A93\u30AC\u30E9\u30B9\u304C\u5272\u3089\u308C\u3066\u7A7A\u304D\u5DE3\u306B\u5165\u3089\u308C\u305F", required: true },
-        { id: "r2", label: "\u4F4F\u5B85\u8857\u306E\u771F\u3093\u4E2D\u306E\u5BB6", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u304A\u3089\u305A\u72AF\u4EBA\u3082\u898B\u5F53\u305F\u3089\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u90E8\u5C4B\u3092\u304D\u308C\u3044\u306B\u7247\u3065\u3051\u305F\u3068\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "窓ガラスが割られて空き巣に入られた", required: true },
+        { id: "r2", label: "住宅街の真ん中の家", required: true },
+        { id: "r3", label: "けが人はおらず犯人も見当たらない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "部屋をきれいに片づけたと伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5BB6\u306E\u4E2D\u3084\u5272\u308C\u305F\u30AC\u30E9\u30B9\u306B\u89E6\u3089\u305A\u3001\u5916\u306E\u5B89\u5168\u306A\u5834\u6240\u3067\u8B66\u5BDF\u3092\u5F85\u3064",
+          label: "家の中や割れたガラスに触らず、外の安全な場所で警察を待つ",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u72AF\u4EBA\u304C\u307E\u3060\u96A0\u308C\u3066\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044\u3057\u3001\u8A3C\u62E0\u3092\u6D88\u3055\u306A\u3044\u305F\u3081\u306B\u3082\u5916\u3067\u5F85\u3068\u3046\u3002"
+          feedback: "正解！犯人がまだ隠れているかもしれないし、証拠を消さないためにも外で待とう。"
         },
         {
           id: "a2",
-          label: "\u89AA\u5207\u3067\u5272\u308C\u305F\u30AC\u30E9\u30B9\u3084\u8352\u3089\u3055\u308C\u305F\u90E8\u5C4B\u3092\u7247\u3065\u3051\u308B",
+          label: "親切で割れたガラスや荒らされた部屋を片づける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u30AC\u30E9\u30B9\u3067\u3051\u304C\u3092\u3059\u308B\u3057\u3001\u8B66\u5BDF\u306E\u8ABF\u3079\u308B\u8A3C\u62E0\u3082\u6D88\u3048\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！ガラスでけがをするし、警察の調べる証拠も消えてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u4E00\u4EBA\u3067\u5BB6\u306E\u4E2D\u306E\u62BC\u3057\u5165\u308C\u3092\u63A2\u3057\u56DE\u308B",
+          label: "一人で家の中の押し入れを探し回る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3082\u3057\u72AF\u4EBA\u304C\u96A0\u308C\u3066\u3044\u305F\u3089\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！もし犯人が隠れていたらとても危険だよ。"
         }
       ],
-      explanation: "\u7A7A\u304D\u5DE3\u306E\u88AB\u5BB3\u306B\u6C17\u3065\u3044\u305F\u3089\u3001\u4E2D\u306B\u5165\u3063\u305F\u308A\u7247\u3065\u3051\u305F\u308A\u305B\u305A\u3001\u5916\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089110\u756A\u3057\u3066\u8B66\u5BDF\u5B98\u3092\u5F85\u3061\u307E\u3057\u3087\u3046\u3002"
+      explanation: "空き巣の被害に気づいたら、中に入ったり片づけたりせず、外の安全な場所から110番して警察官を待ちましょう。"
     },
     {
       id: "comp_07",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "collapsed_person",
-      title: "\u5DDD\u6CBF\u3044\u306E\u30D9\u30F3\u30C1\u3067\u610F\u8B58\u306E\u306A\u3044\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u5DDD\u6CBF\u3044\u306E\u904A\u6B69\u9053\u306E\u30D9\u30F3\u30C1\u3067\u3001\u4EBA\u304C\u5012\u308C\u3066\u3044\u3066\u58F0\u3092\u304B\u3051\u3066\u3082\u307E\u3063\u305F\u304F\u53CD\u5FDC\u304C\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "川沿いのベンチで意識のない人がいる",
+      sceneDesc: "川沿いの遊歩道のベンチで、人が倒れていて声をかけてもまったく反応がありません。",
       correctNumber: "119",
-      numberHint: "\u547C\u3073\u304B\u3051\u3066\u3082\u53CD\u5FDC\u304C\u306A\u3044\u30FB\u610F\u8B58\u304C\u306A\u3044\u3068\u304D\u306F\u3001\u4E00\u523B\u3082\u65E9\u304F\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "呼びかけても反応がない・意識がないときは、一刻も早く救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u4EBA\u304C\u5012\u308C\u3066\u3044\u3066\u547C\u3073\u304B\u3051\u3066\u3082\u53CD\u5FDC\u304C\u306A\u3044", required: true },
-        { id: "r2", label: "\u5DDD\u6CBF\u3044\u306E\u904A\u6B69\u9053\u306E\u30D9\u30F3\u30C1", required: true },
-        { id: "r3", label: "\u5012\u308C\u3066\u3044\u308B\u306E\u306F1\u4EBA\u3001\u610F\u8B58\u304C\u306A\u3044\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5DDD\u3092\u6CF3\u3044\u3067\u3044\u308B\u30AB\u30E2\u306E\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "人が倒れていて呼びかけても反応がない", required: true },
+        { id: "r2", label: "川沿いの遊歩道のベンチ", required: true },
+        { id: "r3", label: "倒れているのは1人、意識がない様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "川を泳いでいるカモの数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067119\u756A\u3057\u3001\u6551\u6025\u8ECA\u304C\u6765\u305F\u3089\u5834\u6240\u3092\u6848\u5185\u3059\u308B",
+          label: "すぐ近くの大人を呼んで119番し、救急車が来たら場所を案内する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5DDD\u6CBF\u3044\u306F\u5834\u6240\u304C\u5206\u304B\u308A\u306B\u304F\u3044\u304B\u3089\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u6848\u5185\u3067\u304D\u308B\u3068\u52A9\u304B\u308B\u306D\u3002"
+          feedback: "大正解！川沿いは場所が分かりにくいから、大人と一緒に案内できると助かるね。"
         },
         {
           id: "a2",
-          label: "\u5DDD\u306E\u6C34\u3092\u3059\u304F\u3063\u3066\u9854\u306B\u304B\u3051\u308B",
+          label: "川の水をすくって顔にかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6C34\u3092\u304B\u3051\u308B\u3068\u6C17\u7BA1\u306B\u5165\u3063\u3066\u5371\u967A\u306A\u3046\u3048\u3001\u81EA\u5206\u3082\u5DDD\u306B\u843D\u3061\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！水をかけると気管に入って危険なうえ、自分も川に落ちるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u663C\u5BDD\u3060\u308D\u3046\u3068\u601D\u3063\u3066\u305D\u306E\u307E\u307E\u7ACB\u3061\u53BB\u308B",
+          label: "昼寝だろうと思ってそのまま立ち去る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u547D\u306B\u95A2\u308F\u308B\u6025\u75C5\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u78BA\u304B\u3081\u3088\u3046\u3002"
+          feedback: "きけん！命に関わる急病かもしれないから、大人と一緒に確かめよう。"
         }
       ],
-      explanation: "\u547C\u3073\u304B\u3051\u3066\u3082\u53CD\u5FDC\u304C\u306A\u3044\u3068\u304D\u306F\u3059\u3050119\u756A\uFF01\u5DDD\u6CBF\u3044\u306A\u3069\u76EE\u5370\u304C\u5C11\u306A\u3044\u5834\u6240\u3067\u306F\u3001\u6A4B\u306E\u540D\u524D\u306A\u3069\u3092\u4F1D\u3048\u308B\u3068\u6551\u6025\u8ECA\u304C\u65E9\u304F\u7740\u3051\u307E\u3059\u3002"
+      explanation: "呼びかけても反応がないときはすぐ119番！川沿いなど目印が少ない場所では、橋の名前などを伝えると救急車が早く着けます。"
     },
     {
       id: "comp_08",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "reckless_car",
-      title: "\u5B66\u6821\u306E\u524D\u3067\u8ECA\u304C\u5927\u304D\u304F\u86C7\u884C\u3057\u3066\u5371\u967A\u904B\u8EE2",
-      sceneDesc: "\u5B66\u6821\u306E\u524D\u306E\u901A\u5B66\u8DEF\u3092\u3001\u8ECA\u304C\u3075\u3089\u3075\u3089\u3068\u5927\u304D\u304F\u86C7\u884C\u3057\u306A\u304C\u3089\u8D70\u3063\u3066\u3044\u3066\u5927\u5909\u5371\u967A\u3067\u3059\uFF01",
+      title: "学校の前で車が大きく蛇行して危険運転",
+      sceneDesc: "学校の前の通学路を、車がふらふらと大きく蛇行しながら走っていて大変危険です！",
       correctNumber: "110",
-      numberHint: "\u5371\u967A\u306A\u904B\u8EE2\u3092\u3057\u3066\u3044\u308B\u8ECA\u3092\u6B62\u3081\u308B\u306E\u306F\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "危険な運転をしている車を止めるのは警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u304C\u5927\u304D\u304F\u86C7\u884C\u3057\u3066\u5371\u967A\u306A\u904B\u8EE2\u3092\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5C0F\u5B66\u6821\u306E\u524D\u306E\u901A\u5B66\u8DEF", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u3076\u3064\u304B\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u81EA\u5206\u306E\u597D\u304D\u306A\u8ECA\u306E\u7A2E\u985E\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "車が大きく蛇行して危険な運転をしている", required: true },
+        { id: "r2", label: "小学校の前の通学路", required: true },
+        { id: "r3", label: "今のところけが人はいないがぶつかりそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "自分の好きな車の種類を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u306E\u5185\u5074\u3084\u6821\u9580\u306E\u4E2D\u306A\u3069\u5B89\u5168\u306A\u5834\u6240\u3078\u3059\u3050\u9000\u907F\u3057\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "ガードレールの内側や校門の中など安全な場所へすぐ退避し大人に知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u307E\u305A\u306F\u81EA\u5206\u304C\u8ECA\u306B\u3076\u3064\u304B\u3089\u306A\u3044\u5B89\u5168\u306A\u5834\u6240\u3078\u9000\u907F\u3057\u3088\u3046\uFF01"
+          feedback: "正解！まずは自分が車にぶつからない安全な場所へ退避しよう！"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u51FA\u3066\u5927\u304D\u304F\u624B\u3092\u632F\u3063\u3066\u6B62\u3081\u308B",
+          label: "車道に出て大きく手を振って止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3075\u3089\u3064\u3044\u3066\u3044\u308B\u8ECA\u306E\u524D\u306B\u51FA\u308B\u306E\u306F\u547D\u306B\u95A2\u308F\u308B\u3088\uFF01"
+          feedback: "きけん！ふらついている車の前に出るのは命に関わるよ！"
         },
         {
           id: "a3",
-          label: "\u8ECA\u306E\u30CA\u30F3\u30D0\u30FC\u3092\u898B\u3088\u3046\u3068\u8D70\u3063\u3066\u8FFD\u3044\u304B\u3051\u308B",
+          label: "車のナンバーを見ようと走って追いかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7121\u7406\u306B\u8FFD\u3044\u304B\u3051\u305A\u3001\u5B89\u5168\u7B2C\u4E00\u3067\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "きけん！無理に追いかけず、安全第一で大人と警察に知らせよう。"
         }
       ],
-      explanation: "\u5371\u967A\u306A\u904B\u8EE2\u306E\u8ECA\u3092\u898B\u305F\u3089\u3001\u307E\u305A\u81EA\u5206\u304C\u9053\u8DEF\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B110\u756A\u3078\u4F1D\u3048\u307E\u3057\u3087\u3046\u3002"
+      explanation: "危険な運転の車を見たら、まず自分が道路から離れた安全な場所へ避難し、大人と一緒に110番へ伝えましょう。"
     },
     {
       id: "comp_09",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "mountain_injury",
-      title: "\u88CF\u5C71\u3067\u30CF\u30A4\u30AB\u30FC\u304C\u8DB3\u3092\u6ED1\u3089\u305B\u3066\u52D5\u3051\u306A\u3044",
-      sceneDesc: "\u88CF\u5C71\u306E\u30CF\u30A4\u30AD\u30F3\u30B0\u30B3\u30FC\u30B9\u306E\u5165\u308A\u53E3\u4ED8\u8FD1\u3067\u3001\u767B\u5C71\u5BA2\u304C\u8DB3\u3092\u304F\u3058\u3044\u3066\u52D5\u3051\u305A\u52A9\u3051\u3092\u547C\u3093\u3067\u3044\u307E\u3059\u3002",
+      title: "裏山でハイカーが足を滑らせて動けない",
+      sceneDesc: "裏山のハイキングコースの入り口付近で、登山客が足をくじいて動けず助けを呼んでいます。",
       correctNumber: "119",
-      numberHint: "\u5C71\u3067\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u306E\u6551\u52A9\u306F\u3001\u6D88\u9632\u30FB\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "山でけがをして動けない人の救助は、消防・救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u5C71\u9053\u3067\u8DB3\u3092\u3051\u304C\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u88CF\u5C71\u306E\u30CF\u30A4\u30AD\u30F3\u30B0\u30B3\u30FC\u30B9\u5165\u308A\u53E3\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F1\u4EBA\u3001\u610F\u8B58\u306F\u3042\u308B\u304C\u6B69\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5C71\u306E\u9802\u4E0A\u306E\u666F\u8272\u3092\u8AAC\u660E\u3059\u308B", required: false }
+        { id: "r1", label: "山道で足をけがして動けない人がいる", required: true },
+        { id: "r2", label: "裏山のハイキングコース入り口付近", required: true },
+        { id: "r3", label: "けが人は1人、意識はあるが歩けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "山の頂上の景色を説明する", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3093\u3067119\u756A\u3057\u3001\u5165\u308A\u53E3\u3067\u6551\u52A9\u968A\u3092\u6848\u5185\u3059\u308B",
+          label: "安全な場所から近くの大人を呼んで119番し、入り口で救助隊を案内する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5C71\u306E\u5165\u308A\u53E3\u3067\u6848\u5185\u3067\u304D\u308C\u3070\u3001\u6551\u52A9\u968A\u304C\u8FF7\u308F\u305A\u65E9\u304F\u5230\u7740\u3067\u304D\u308B\u306D\u3002"
+          feedback: "大正解！山の入り口で案内できれば、救助隊が迷わず早く到着できるね。"
         },
         {
           id: "a2",
-          label: "\u4E00\u4EBA\u3067\u5C71\u9053\u306E\u659C\u9762\u3092\u964D\u308A\u3066\u80CC\u8CA0\u3063\u3066\u904B\u3076",
+          label: "一人で山道の斜面を降りて背負って運ぶ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u659C\u9762\u3067\u30D0\u30E9\u30F3\u30B9\u3092\u5D29\u3059\u3068\u4E8C\u4EBA\u3068\u3082\u6ED1\u843D\u3057\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！斜面でバランスを崩すと二人とも滑落して大けがをするよ。"
         },
         {
           id: "a3",
-          label: "\u305D\u306E\u307E\u307E\u5C71\u9053\u3092\u5965\u3078\u9032\u3093\u3067\u5225\u306E\u4EBA\u3092\u63A2\u3059",
+          label: "そのまま山道を奥へ進んで別の人を探す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u3060\u3051\u3067\u5C71\u306E\u5965\u306B\u5165\u308B\u3068\u906D\u96E3\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！子どもだけで山の奥に入ると遭難するおそれがあるよ。"
         }
       ],
-      explanation: "\u5C71\u3084\u6797\u3067\u306E\u3051\u304C\u4EBA\u306F119\u756A\uFF01\u5B50\u3069\u3082\u3060\u3051\u3067\u5C71\u5965\u3078\u5165\u3063\u305F\u308A\u7121\u7406\u306B\u904B\u3093\u3060\u308A\u305B\u305A\u3001\u5927\u4EBA\u3092\u547C\u3093\u3067\u5165\u308A\u53E3\u304B\u3089\u6848\u5185\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "山や林でのけが人は119番！子どもだけで山奥へ入ったり無理に運んだりせず、大人を呼んで入り口から案内しましょう。"
     },
     {
       id: "comp_10",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "car_crash",
-      title: "\u4EA4\u5DEE\u70B9\u3067\u8ECA\u3068\u8ECA\u304C\u885D\u7A81\u30FB\u3051\u304C\u4EBA\u3042\u308A\uFF0B\u7159\u3082\u5C11\u3057",
-      sceneDesc: "\u4EA4\u5DEE\u70B9\u3067\u5927\u304D\u306A\u885D\u7A81\u4E8B\u6545\u304C\u767A\u751F\uFF01\u3051\u304C\u4EBA\u304C\u3044\u3066\u3001\u8ECA\u306E\u524D\u304B\u3089\u3046\u3063\u3059\u3089\u7159\u3082\u51FA\u3066\u3044\u307E\u3059\u3002",
+      title: "交差点で車と車が衝突・けが人あり＋煙も少し",
+      sceneDesc: "交差点で大きな衝突事故が発生！けが人がいて、車の前からうっすら煙も出ています。",
       correctNumber: "119",
-      numberHint: "\u3051\u304C\u4EBA\u3068\u7159\u304C\u3042\u308B\u4E8B\u6545\u306F\u3001\u6551\u6025\u8ECA\u3068\u6D88\u9632\u8ECA\u3092\u3059\u3050\u547C\u3079\u308B\u300C119\u756A\u300D\u304C\u6700\u512A\u5148\u3060\u3088\uFF01",
+      numberHint: "けが人と煙がある事故は、救急車と消防車をすぐ呼べる「119番」が最優先だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u8ECA\u540C\u58EB\u304C\u885D\u7A81\u3057\u3001\u3051\u304C\u4EBA\u3068\u8ECA\u304B\u3089\u306E\u7159\u304C\u3042\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u8ECA\u306E\u4E2D\u306B\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7159\u304C\u3042\u308B\u3053\u3068\u306F\u8A00\u308F\u306A\u304F\u3066\u3088\u3044", required: false }
+        { id: "r1", label: "車同士が衝突し、けが人と車からの煙がある", required: true },
+        { id: "r2", label: "街の中心の大きな交差点", required: true },
+        { id: "r3", label: "車の中に動けない人がいる様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "煙があることは言わなくてよい", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u9053\u306B\u51FA\u305A\u3001\u4EA4\u5DEE\u70B9\u304B\u3089\u5C11\u3057\u96E2\u308C\u305F\u5B89\u5168\u306A\u6B69\u9053\u3067\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "車道に出ず、交差点から少し離れた安全な歩道で大人に知らせる",
           verdict: "safe",
-          feedback: "\u5B8C\u74A7\uFF01\u3051\u304C\u4EBA\u3082\u7159\u3082\u3042\u308B\u5927\u304D\u306A\u4E8B\u6545\u3067\u306F\u3001\u81EA\u5206\u306E\u5B89\u5168\u3092\u5B88\u308A\u3064\u3064\u3059\u3050119\u756A\u3057\u3088\u3046\u3002"
+          feedback: "完璧！けが人も煙もある大きな事故では、自分の安全を守りつつすぐ119番しよう。"
         },
         {
           id: "a2",
-          label: "\u7159\u304C\u51FA\u3066\u3044\u308B\u8ECA\u306B\u8FD1\u3065\u3044\u3066\u4E2D\u306E\u4EBA\u3092\u5F15\u3063\u5F35\u308A\u51FA\u3059",
+          label: "煙が出ている車に近づいて中の人を引っ張り出す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u708E\u304C\u4E0A\u304C\u3063\u305F\u308A\u4ED6\u306E\u8ECA\u306B\u3072\u304B\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002\u6551\u52A9\u968A\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "きけん！急に炎が上がったり他の車にひかれる危険があるよ。救助隊を呼ぼう！"
         },
         {
           id: "a3",
-          label: "\u4E8B\u6545\u306E\u305D\u3070\u306B\u7ACB\u3063\u3066\u52D5\u753B\u3092\u64AE\u308B",
+          label: "事故のそばに立って動画を撮る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u71C3\u3048\u4E0A\u304C\u3063\u305F\u3068\u304D\u306B\u5371\u306A\u3044\u3057\u3001\u6551\u52A9\u306E\u3058\u3083\u307E\u306B\u306A\u308B\u3088\u3002"
+          feedback: "きけん！燃え上がったときに危ないし、救助のじゃまになるよ。"
         }
       ],
-      explanation: "\u3051\u304C\u4EBA\u3068\u7159\u306E\u4E21\u65B9\u304C\u3042\u308B\u4E8B\u6545\u306F119\u756A\u3067\u4E21\u65B9\u3092\u6B63\u78BA\u306B\u4F1D\u3048\u308B\u3068\u3001\u6551\u6025\u8ECA\u3068\u6D88\u9632\u8ECA\u304C\u4E00\u7DD2\u306B\u51FA\u52D5\u3067\u304D\u307E\u3059\u3002\u5B89\u5168\u306B\u96E2\u308C\u3066\u898B\u5B88\u308D\u3046\uFF01"
+      explanation: "けが人と煙の両方がある事故は119番で両方を正確に伝えると、救急車と消防車が一緒に出動できます。安全に離れて見守ろう！"
     },
     {
       id: "comp_11",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_chimney_smoke",
       subtle: true,
-      title: "\u5BB6\u306E\u3048\u3093\u3068\u3064\u304B\u3089\u7D30\u3044\u767D\u3044\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u62E1\u5927\u3057\u3066\u898B\u308B\u3068\u3001\u4F4F\u5B85\u8857\u306E\u5BB6\u306E\u5C4B\u6839\u306E\u300C\u3048\u3093\u3068\u3064\u300D\u304B\u3089\u7D30\u304F\u767D\u3044\u7159\u304C\u9759\u304B\u306B\u4E0A\u304C\u3063\u3066\u3044\u307E\u3059\u3002\u708E\u3084\u9ED2\u3044\u7159\u3001\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u3084\u9A12\u304E\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "家のえんとつから細い白い煙が上がっている",
+      sceneDesc: "よく拡大して見ると、住宅街の家の屋根の「えんとつ」から細く白い煙が静かに上がっています。炎や黒い煙、焦げくさいにおいや騒ぎはありません。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u7A93\u304B\u3089\u3067\u306F\u306A\u304F\u300C\u3048\u3093\u3068\u3064\u300D\u304B\u3089\u306E\u9759\u304B\u306A\u767D\u3044\u7159\u3067\u3001\u708E\u3084\u9A12\u304E\u3082\u306A\u3044\u3088\u3002\u672C\u5F53\u306B110\u756A\u3084119\u756A\u304C\u5FC5\u8981\u304B\u306A\uFF1F",
+      numberHint: "よく観察しよう！窓からではなく「えんとつ」からの静かな白い煙で、炎や騒ぎもないよ。本当に110番や119番が必要かな？",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u85AA\u30B9\u30C8\u30FC\u30D6\u3084\u304A\u98A8\u5442\u306E\u5B89\u5168\u306A\u7159\u306A\u306E\u3067\u3001\u901A\u5831\u305B\u305A\u5B89\u5FC3\u3057\u3066\u898B\u5B88\u308B",
+          label: "薪ストーブやお風呂の安全な煙なので、通報せず安心して見守る",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u706B\u4E8B\u306E\u7159\u3068\u65E5\u5E38\u306E\u3048\u3093\u3068\u3064\u306E\u7159\u3092\u3057\u3063\u304B\u308A\u898B\u5206\u3051\u3089\u308C\u305F\u306D\uFF01"
+          feedback: "大正解！火事の煙と日常のえんとつの煙をしっかり見分けられたね！"
         },
         {
           id: "a2",
-          label: "\u5FF5\u306E\u305F\u3081119\u756A\u306B\u96FB\u8A71\u3057\u3066\u6D88\u9632\u8ECA\u3092\u547C\u3076",
+          label: "念のため119番に電話して消防車を呼ぶ",
           verdict: "danger",
-          feedback: "\u3061\u3087\u3063\u3068\u5F85\u3063\u3066\uFF01\u5B89\u5168\u306A\u65E5\u5E38\u306E\u7159\u3067\u6D88\u9632\u8ECA\u3092\u547C\u3076\u3068\u3001\u672C\u5F53\u306E\u706B\u4E8B\u306B\u51FA\u52D5\u3067\u304D\u306A\u304F\u306A\u308B\u3088\u3002"
+          feedback: "ちょっと待って！安全な日常の煙で消防車を呼ぶと、本当の火事に出動できなくなるよ。"
         },
         {
           id: "a3",
-          label: "\u5BB6\u306E\u5EAD\u306B\u52DD\u624B\u306B\u5165\u3063\u3066\u5C4B\u6839\u3092\u8ABF\u3079\u308B",
+          label: "家の庭に勝手に入って屋根を調べる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF06\u30DE\u30CA\u30FC\u9055\u53CD\uFF01\u3088\u305D\u306E\u5BB6\u306E\u6577\u5730\u306B\u306F\u52DD\u624B\u306B\u5165\u3089\u306A\u3044\u3088\u3046\u306B\u3057\u3088\u3046\u3002"
+          feedback: "きけん＆マナー違反！よその家の敷地には勝手に入らないようにしよう。"
         }
       ],
-      explanation: "\u3048\u3093\u3068\u3064\u304B\u3089\u7D30\u304F\u9759\u304B\u306B\u51FA\u308B\u767D\u3044\u7159\u306F\u3001\u30B9\u30C8\u30FC\u30D6\u3084\u304A\u98A8\u5442\u306A\u3069\u65E5\u5E38\u306E\u98A8\u666F\u3067\u3059\u3002\u9ED2\u7159\u3084\u708E\u3001\u7126\u3052\u81ED\u3055\u304C\u306A\u3044\u304B\u3088\u304F\u89B3\u5BDF\u3057\u3066\u898B\u5206\u3051\u3088\u3046\uFF01"
+      explanation: "えんとつから細く静かに出る白い煙は、ストーブやお風呂など日常の風景です。黒煙や炎、焦げ臭さがないかよく観察して見分けよう！"
     },
     {
       id: "comp_12",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_roadwork",
-      title: "\u5546\u5E97\u8857\u306E\u5165\u53E3\u3067\u9053\u8DEF\u3092\u6398\u3063\u3066\u3044\u308B\u4EBA\u305F\u3061\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u4F5C\u696D\u670D\u3068\u30D8\u30EB\u30E1\u30C3\u30C8\u3092\u3064\u3051\u305F\u4F5C\u696D\u54E1\u3055\u3093\u304C\u300C\u5DE5\u4E8B\u4E2D\u300D\u306E\u770B\u677F\u3068\u8D64\u3044\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u3092\u7ACB\u3066\u3066\u5B89\u5168\u306B\u4F5C\u696D\u3057\u3066\u3044\u307E\u3059\u3002\u8A98\u5C0E\u54E1\u3055\u3093\u3082\u3044\u307E\u3059\u3002",
+      title: "商店街の入口で道路を掘っている人たちがいる",
+      sceneDesc: "よく見ると、作業服とヘルメットをつけた作業員さんが「工事中」の看板と赤いカラーコーンを立てて安全に作業しています。誘導員さんもいます。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u78BA\u8A8D\u3057\u3088\u3046\uFF01\u30D8\u30EB\u30E1\u30C3\u30C8\u3084\u5DE5\u4E8B\u306E\u770B\u677F\u3001\u8A98\u5C0E\u54E1\u3055\u3093\u3082\u3044\u308B\u5B89\u5168\u306A\u9053\u8DEF\u5DE5\u4E8B\u3060\u3088\u3002\u901A\u5831\u304C\u5FC5\u8981\u304B\u8003\u3048\u3088\u3046\uFF01",
+      numberHint: "よく確認しよう！ヘルメットや工事の看板、誘導員さんもいる安全な道路工事だよ。通報が必要か考えよう！",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u5DE5\u4E8B\u306A\u306E\u3067\u901A\u5831\u305B\u305A\u3001\u8A98\u5C0E\u54E1\u3055\u3093\u306E\u6848\u5185\u306B\u3057\u305F\u304C\u3063\u3066\u8FC2\u56DE\u3057\u3066\u901A\u308B",
+          label: "安全な工事なので通報せず、誘導員さんの案内にしたがって迂回して通る",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\uFF01\u5B89\u5168\u306A\u5DE5\u4E8B\u3068\u898B\u5206\u3051\u3001\u8FD1\u3065\u304D\u3059\u304E\u305A\u30EB\u30FC\u30EB\u3092\u5B88\u3063\u3066\u901A\u308C\u308B\u306D\uFF01"
+          feedback: "すばらしい！安全な工事と見分け、近づきすぎずルールを守って通れるね！"
         },
         {
           id: "a2",
-          label: "\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u306E\u5185\u5074\u306B\u5165\u3063\u3066\u6A5F\u68B0\u3092\u8FD1\u304F\u3067\u898B\u308B",
+          label: "カラーコーンの内側に入って機械を近くで見る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B89\u5168\u306A\u5DE5\u4E8B\u3067\u3082\u3001\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u306E\u5185\u5074\u306F\u5371\u306A\u3044\u304B\u3089\u7D76\u5BFE\u306B\u5165\u3089\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！安全な工事でも、カラーコーンの内側は危ないから絶対に入らないで！"
         },
         {
           id: "a3",
-          label: "\u9053\u8DEF\u3092\u58CA\u3057\u3066\u3044\u308B\u3068\u601D\u3063\u3066110\u756A\u3059\u308B",
+          label: "道路を壊していると思って110番する",
           verdict: "danger",
-          feedback: "\u3088\u304F\u898B\u3088\u3046\uFF01\u770B\u677F\u3068\u5236\u670D\u30FB\u30D8\u30EB\u30E1\u30C3\u30C8\u304C\u3042\u308B\u6B63\u5F0F\u306A\u5DE5\u4E8B\u3060\u304B\u3089\u901A\u5831\u306F\u4E0D\u8981\u3060\u3088\u3002"
+          feedback: "よく見よう！看板と制服・ヘルメットがある正式な工事だから通報は不要だよ。"
         }
       ],
-      explanation: "\u770B\u677F\u3084\u30AB\u30E9\u30FC\u30B3\u30FC\u30F3\u3001\u8A98\u5C0E\u54E1\u304C\u3042\u308B\u5DE5\u4E8B\u306F\u8857\u3092\u76F4\u3059\u5B89\u5168\u306A\u4F5C\u696D\u3067\u3059\u3002\u901A\u5831\u306F\u4E0D\u8981\u3067\u3059\u304C\u3001\u30B3\u30FC\u30F3\u306E\u4E2D\u306B\u306F\u5165\u3089\u305A\u6848\u5185\u3069\u304A\u308A\u306B\u901A\u308D\u3046\u3002"
+      explanation: "看板やカラーコーン、誘導員がある工事は街を直す安全な作業です。通報は不要ですが、コーンの中には入らず案内どおりに通ろう。"
     },
     {
       id: "comp_13",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "safe_tag_play",
-      title: "\u516C\u5712\u3067\u5B50\u3069\u3082\u305F\u3061\u304C\u5927\u58F0\u3067\u8FFD\u3044\u304B\u3051\u3063\u3053\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u306E\u5E83\u5834\u3067\u5B50\u3069\u3082\u305F\u3061\u304C\u7B11\u9854\u3067\u9B3C\u3054\u3063\u3053\u3092\u3057\u3066\u5143\u6C17\u306B\u8D70\u308A\u56DE\u3063\u3066\u3044\u307E\u3059\u3002\u6CE3\u3044\u3066\u3044\u308B\u5B50\u3084\u3051\u304C\u3092\u3057\u3066\u3044\u308B\u4EBA\u306F\u3044\u307E\u305B\u3093\u3002",
+      title: "公園で子どもたちが大声で追いかけっこしている",
+      sceneDesc: "よく見ると、公園の広場で子どもたちが笑顔で鬼ごっこをして元気に走り回っています。泣いている子やけがをしている人はいません。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u9B3C\u3054\u3063\u3053\u3092\u3057\u3066\u3044\u308B\u3060\u3051\u3060\u3088\u3002\u4E8B\u4EF6\u3084\u3051\u304C\u304C\u8D77\u304D\u3066\u3044\u308B\u304B\u306A\uFF1F",
+      numberHint: "よく観察しよう！みんな笑顔で鬼ごっこをしているだけだよ。事件やけがが起きているかな？",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30C8\u30E9\u30D6\u30EB\u3067\u306F\u306A\u3044\u306E\u3067\u901A\u5831\u305B\u305A\u3001\u5B89\u5FC3\u3057\u3066\u8857\u306E\u898B\u56DE\u308A\u3092\u7D9A\u3051\u308B",
+          label: "トラブルではないので通報せず、安心して街の見回りを続ける",
           verdict: "safe",
-          feedback: "\u30CA\u30A4\u30B9\u5224\u65AD\uFF01\u672C\u5F53\u306B\u56F0\u3063\u3066\u3044\u308B\u4EBA\u304C\u3044\u308B\u304B\u843D\u3061\u7740\u3044\u3066\u78BA\u8A8D\u3067\u304D\u305F\u306D\uFF01"
+          feedback: "ナイス判断！本当に困っている人がいるか落ち着いて確認できたね！"
         },
         {
           id: "a2",
-          label: "\u5927\u58F0\u3092\u51FA\u3057\u3066\u3044\u308B\u304B\u3089110\u756A\u306B\u901A\u5831\u3059\u308B",
+          label: "大声を出しているから110番に通報する",
           verdict: "danger",
-          feedback: "\u3061\u3087\u3063\u3068\u5F85\u3063\u3066\uFF01\u516C\u5712\u3067\u5143\u6C17\u306B\u904A\u3093\u3067\u3044\u308B\u3060\u3051\u306A\u3089110\u756A\u306F\u4F7F\u308F\u306A\u3044\u3088\u3002"
+          feedback: "ちょっと待って！公園で元気に遊んでいるだけなら110番は使わないよ。"
         },
         {
           id: "a3",
-          label: "\u904A\u3093\u3067\u3044\u308B\u5B50\u306E\u90AA\u9B54\u3092\u3057\u3066\u7121\u7406\u3084\u308A\u6B62\u3081\u308B",
+          label: "遊んでいる子の邪魔をして無理やり止める",
           verdict: "danger",
-          feedback: "\u5B89\u5168\u306B\u904A\u3093\u3067\u3044\u308B\u3060\u3051\u3060\u304B\u3089\u3001\u305D\u306E\u307E\u307E\u6E29\u304B\u304F\u898B\u5B88\u308D\u3046\u3002"
+          feedback: "安全に遊んでいるだけだから、そのまま温かく見守ろう。"
         }
       ],
-      explanation: "\u7DCA\u6025\u901A\u5831\uFF08110\u756A\u30FB119\u756A\uFF09\u306F\u672C\u5F53\u306B\u52A9\u3051\u304C\u5FC5\u8981\u306A\u3068\u304D\u306E\u305F\u3081\u306E\u5927\u5207\u306A\u756A\u53F7\u3002\u65E5\u5E38\u306E\u98A8\u666F\u3068\u7570\u5909\u3092\u843D\u3061\u7740\u3044\u3066\u898B\u5206\u3051\u3088\u3046\uFF01"
+      explanation: "緊急通報（110番・119番）は本当に助けが必要なときのための大切な番号。日常の風景と異変を落ち着いて見分けよう！"
     },
     {
       id: "comp_14",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "bench_slump",
       subtle: true,
-      title: "\u99C5\u306E\u30D9\u30F3\u30C1\u3067\u5BDD\u3066\u3044\u308B\u3088\u3046\u306B\u898B\u3048\u308B\u304C\u547C\u5438\u304C\u82E6\u3057\u305D\u3046",
-      sceneDesc: "\u4E00\u898B\u3059\u308B\u3068\u30D9\u30F3\u30C1\u3067\u4F11\u3093\u3067\u3044\u308B\u4EBA\u306E\u3088\u3046\u3067\u3059\u304C\u3001\u3088\u304F\u898B\u308B\u3068\u9854\u8272\u304C\u9752\u767D\u304F\u3001\u80A9\u3067\u606F\u3092\u3057\u3066\u3044\u3066\u547C\u3073\u304B\u3051\u3066\u3082\u307B\u3068\u3093\u3069\u53CD\u5FDC\u304C\u3042\u308A\u307E\u305B\u3093\uFF01",
+      title: "駅のベンチで寝ているように見えるが呼吸が苦しそう",
+      sceneDesc: "一見するとベンチで休んでいる人のようですが、よく見ると顔色が青白く、肩で息をしていて呼びかけてもほとんど反応がありません！",
       correctNumber: "119",
-      numberHint: "\u305F\u3060\u306E\u663C\u5BDD\u3067\u306F\u306A\u304F\u3001\u9854\u8272\u304C\u9752\u767D\u304F\u3066\u547C\u5438\u304C\u82E6\u3057\u305D\u3046\uFF01\u547D\u306B\u95A2\u308F\u308B\u6025\u75C5\u3060\u304B\u3089\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "ただの昼寝ではなく、顔色が青白くて呼吸が苦しそう！命に関わる急病だから「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30D9\u30F3\u30C1\u3067\u9854\u8272\u304C\u9752\u767D\u304F\u547C\u5438\u304C\u82E6\u3057\u305D\u3046\u3067\u53CD\u5FDC\u304C\u5F31\u3044\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u6539\u672D\u8FD1\u304F\u306E\u30D9\u30F3\u30C1", required: true },
-        { id: "r3", label: "1\u4EBA\u3067\u52D5\u3051\u305A\u547C\u3073\u304B\u3051\u306B\u307B\u3068\u3093\u3069\u5FDC\u3048\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u305F\u3060\u306E\u663C\u5BDD\u304B\u3082\u3057\u308C\u306A\u3044\u3068\u8A00\u3046", required: false }
+        { id: "r1", label: "ベンチで顔色が青白く呼吸が苦しそうで反応が弱い人がいる", required: true },
+        { id: "r2", label: "駅の改札近くのベンチ", required: true },
+        { id: "r3", label: "1人で動けず呼びかけにほとんど応えない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ただの昼寝かもしれないと言う", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u99C5\u54E1\u3055\u3093\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001AED\u306E\u5834\u6240\u3082\u78BA\u8A8D\u3057\u3066\u3082\u3089\u3046",
+          label: "すぐ駅員さんや近くの大人を呼び、AEDの場所も確認してもらう",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\u89B3\u5BDF\u529B\uFF01\u305F\u3060\u4F11\u3093\u3067\u3044\u308B\u4EBA\u3068\u6025\u75C5\u4EBA\u306E\u3061\u304C\u3044\u3092\u898B\u629C\u3051\u305F\u306D\uFF01"
+          feedback: "すばらしい観察力！ただ休んでいる人と急病人のちがいを見抜けたね！"
         },
         {
           id: "a2",
-          label: "\u5BDD\u3066\u3044\u308B\u3060\u3051\u3060\u308D\u3046\u3068\u601D\u3063\u3066\u653E\u3063\u3066\u304A\u304F",
+          label: "寝ているだけだろうと思って放っておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9854\u8272\u304C\u9752\u767D\u304F\u547C\u5438\u304C\u82E6\u3057\u305D\u3046\u306A\u306E\u306F\u3068\u3066\u3082\u5371\u306A\u3044\u30B5\u30A4\u30F3\u3060\u3088\u3002"
+          feedback: "きけん！顔色が青白く呼吸が苦しそうなのはとても危ないサインだよ。"
         },
         {
           id: "a3",
-          label: "\u4F53\u3092\u5F37\u304F\u3086\u3055\u3076\u3063\u3066\u7ACB\u305F\u305B\u3088\u3046\u3068\u3059\u308B",
+          label: "体を強くゆさぶって立たせようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u3001\u3059\u3050\u99C5\u54E1\u3055\u3093\u3068\u6551\u6025\u8ECA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "きけん！無理に動かさず、すぐ駅員さんと救急車を呼ぼう。"
         }
       ],
-      explanation: "\u4F11\u3093\u3067\u3044\u308B\u3088\u3046\u306B\u898B\u3048\u3066\u3082\u300C\u9854\u8272\u304C\u9752\u767D\u3044\u30FB\u547C\u5438\u304C\u82E6\u3057\u305D\u3046\u30FB\u53CD\u5FDC\u304C\u306A\u3044\u300D\u3068\u304D\u306F\u3059\u3050119\u756A\uFF01\u7D30\u304B\u3044\u30B5\u30A4\u30F3\u3092\u898B\u9003\u3055\u306A\u3044\u89B3\u5BDF\u529B\u304C\u547D\u3092\u6551\u3044\u307E\u3059\u3002"
+      explanation: "休んでいるように見えても「顔色が青白い・呼吸が苦しそう・反応がない」ときはすぐ119番！細かいサインを見逃さない観察力が命を救います。"
     },
     {
       id: "comp_15",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "safe_bbq_smoke",
-      title: "\u6CB3\u5DDD\u6577\u306E\u8A31\u53EF\u30A8\u30EA\u30A2\u3067\u5BB6\u65CF\u304C\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3092\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u6CB3\u5DDD\u6577\u306E\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u5E83\u5834\u3067\u5927\u4EBA\u304C\u898B\u5B88\u308A\u306A\u304C\u3089\u30B3\u30F3\u30ED\u3067\u6599\u7406\u3092\u3057\u3066\u3044\u307E\u3059\u3002\u6D88\u706B\u7528\u306E\u6C34\u30D0\u30B1\u30C4\u3082\u3042\u308A\u3001\u8349\u306B\u706B\u304C\u79FB\u308B\u69D8\u5B50\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "河川敷の許可エリアで家族がバーベキューをしている",
+      sceneDesc: "よく見ると、河川敷のバーベキュー広場で大人が見守りながらコンロで料理をしています。消火用の水バケツもあり、草に火が移る様子はありません。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u706B\u306F\u30B3\u30F3\u30ED\u306E\u4E2D\u3060\u3051\u3067\u6C34\u30D0\u30B1\u30C4\u3082\u7528\u610F\u3055\u308C\u3001\u5927\u4EBA\u304C\u898B\u5B88\u3063\u3066\u3044\u308B\u3088\u3002\u706B\u4E8B\u304B\u306A\uFF1F\u5B89\u5168\u306A\u65E5\u5E38\u304B\u306A\uFF1F",
+      numberHint: "よく観察しよう！火はコンロの中だけで水バケツも用意され、大人が見守っているよ。火事かな？安全な日常かな？",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30EB\u30FC\u30EB\u3092\u5B88\u3063\u305F\u5B89\u5168\u306A\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306A\u306E\u3067\u901A\u5831\u305B\u305A\u898B\u5B88\u308B",
+          label: "ルールを守った安全なバーベキューなので通報せず見守る",
           verdict: "safe",
-          feedback: "\u5B8C\u74A7\uFF01\u5371\u967A\u306A\u8349\u3080\u3089\u706B\u707D\u3068\u3001\u5B89\u5168\u306A\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306E\u9055\u3044\u3092\u3057\u3063\u304B\u308A\u898B\u5206\u3051\u3089\u308C\u305F\u306D\uFF01"
+          feedback: "完璧！危険な草むら火災と、安全なバーベキューの違いをしっかり見分けられたね！"
         },
         {
           id: "a2",
-          label: "\u7159\u304C\u51FA\u3066\u3044\u308B\u304B\u3089\u3059\u3050119\u756A\u3067\u6D88\u9632\u8ECA\u3092\u547C\u3076",
+          label: "煙が出ているからすぐ119番で消防車を呼ぶ",
           verdict: "danger",
-          feedback: "\u3088\u304F\u898B\u3088\u3046\uFF01\u30B3\u30F3\u30ED\u306E\u4E2D\u3060\u3051\u3067\u6C34\u3082\u7528\u610F\u3055\u308C\u305F\u5B89\u5168\u306A\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3060\u3088\u3002"
+          feedback: "よく見よう！コンロの中だけで水も用意された安全なバーベキューだよ。"
         },
         {
           id: "a3",
-          label: "\u52DD\u624B\u306B\u30B3\u30F3\u30ED\u306B\u5DDD\u306E\u6C34\u3092\u304B\u3051\u306B\u884C\u304F",
+          label: "勝手にコンロに川の水をかけに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u71B1\u3044\u84B8\u6C17\u304C\u51FA\u3066\u3084\u3051\u3069\u3059\u308B\u3057\u3001\u5B89\u5168\u306B\u697D\u3057\u3093\u3067\u3044\u308B\u4EBA\u306E\u8FF7\u60D1\u306B\u306A\u308B\u3088\u3002"
+          feedback: "きけん！熱い蒸気が出てやけどするし、安全に楽しんでいる人の迷惑になるよ。"
         }
       ],
-      explanation: "\u7159\u304C\u51FA\u3066\u3044\u3066\u3082\u3001\u8A31\u53EF\u30A8\u30EA\u30A2\u3067\u30B3\u30F3\u30ED\u3092\u4F7F\u3044\u6C34\u30D0\u30B1\u30C4\u3082\u3042\u308B\u5B89\u5168\u306A\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u306A\u3089\u901A\u5831\u4E0D\u8981\u3067\u3059\u3002\u8349\u306B\u71C3\u3048\u79FB\u3063\u3066\u3044\u306A\u3044\u304B\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01"
+      explanation: "煙が出ていても、許可エリアでコンロを使い水バケツもある安全なバーベキューなら通報不要です。草に燃え移っていないかよく観察しよう！"
     },
     {
       id: "comp_16",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "lost_child_station",
-      title: "\u99C5\u524D\u306E\u4EBA\u3054\u307F\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u8FF7\u5B50\u306B\u306A\u3063\u3066\u6CE3\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u99C5\u306E\u6539\u672D\u306E\u524D\u3067\u3001\u5C0F\u3055\u306A\u30EA\u30E5\u30C3\u30AF\u3092\u80CC\u8CA0\u3063\u305F4\u6B73\u304F\u3089\u3044\u306E\u5B50\u3069\u3082\u304C\u4E00\u4EBA\u3067\u6D99\u3092\u6D41\u3057\u306A\u304C\u3089\u300C\u304A\u6BCD\u3055\u3093\u3069\u3053\u2026\u300D\u3068\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "駅前の人ごみで小さな子どもが迷子になって泣いている",
+      sceneDesc: "駅の改札の前で、小さなリュックを背負った4歳くらいの子どもが一人で涙を流しながら「お母さんどこ…」とキョロキョロしています。けがはありません。",
       correctNumber: "110",
-      numberHint: "\u8FF7\u5B50\u306E\u4FDD\u8B77\u3084\u5BB6\u65CF\u3078\u3064\u306A\u3050\u5BFE\u5FDC\u306F\u3001\u99C5\u54E1\u3055\u3093\u3068\u3042\u308F\u305B\u3066\u8B66\u5BDF\u306E\u300C110\u756A\u300D\uFF08\u307E\u305F\u306F\u4EA4\u756A\uFF09\u3060\u3088\uFF01",
+      numberHint: "迷子の保護や家族へつなぐ対応は、駅員さんとあわせて警察の「110番」（または交番）だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u4E00\u4EBA\u3067\u6CE3\u3044\u3066\u8FF7\u5B50\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u306E\u6539\u672D\u306E\u524D\u3042\u305F\u308A", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u304F\u3001\u30EA\u30E5\u30C3\u30AF\u3092\u80CC\u8CA0\u3063\u305F4\u6B73\u304F\u3089\u3044\u306E\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u6551\u6025\u8ECA\u3067\u75C5\u9662\u3078\u904B\u3093\u3067\u307B\u3057\u3044\u3068\u8A00\u3046", required: false }
+        { id: "r1", label: "小さな子どもが一人で泣いて迷子になっている", required: true },
+        { id: "r2", label: "駅の改札の前あたり", required: true },
+        { id: "r3", label: "けがはなく、リュックを背負った4歳くらいの子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "救急車で病院へ運んでほしいと言う", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6539\u672D\u306E\u99C5\u54E1\u3055\u3093\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u4ED8\u304D\u6DFB\u3044\u3001\u8B66\u5BDF\u3078\u9023\u7D61\u3059\u308B",
+          label: "改札の駅員さんと一緒に安全な場所で付き添い、警察へ連絡する",
           verdict: "safe",
-          feedback: "\u3084\u3055\u3057\u3044\uFF06\u5927\u6B63\u89E3\uFF01\u99C5\u54E1\u3055\u3093\u3068\u4E00\u7DD2\u306B\u5F85\u3066\u3070\u3001\u8FF7\u5B50\u306E\u5B50\u3082\u5B89\u5FC3\u3060\u306D\u3002"
+          feedback: "やさしい＆大正解！駅員さんと一緒に待てば、迷子の子も安心だね。"
         },
         {
           id: "a2",
-          label: "\u8FF7\u5B50\u306E\u5B50\u306E\u624B\u3092\u5F15\u3044\u3066\u99C5\u524D\u30ED\u30FC\u30BF\u30EA\u30FC\u306E\u8ECA\u9053\u308F\u304D\u3092\u63A2\u3057\u56DE\u308B",
+          label: "迷子の子の手を引いて駅前ロータリーの車道わきを探し回る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8ECA\u9053\u308F\u304D\u306F\u5371\u306A\u3044\u3057\u3001\u63A2\u3057\u306B\u6765\u305F\u304A\u6BCD\u3055\u3093\u3068\u3059\u308C\u9055\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！車道わきは危ないし、探しに来たお母さんとすれ違ってしまうよ。"
         },
         {
           id: "a3",
-          label: "\u3059\u3050\u304A\u6BCD\u3055\u3093\u304C\u6765\u308B\u3060\u308D\u3046\u3068\u601D\u3063\u3066\u4E00\u4EBA\u3067\u653E\u3063\u3066\u304A\u304F",
+          label: "すぐお母さんが来るだろうと思って一人で放っておく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u3054\u307F\u3067\u5C0F\u3055\u306A\u5B50\u304C\u4E00\u4EBA\u304D\u308A\u3060\u3068\u3001\u30DB\u30FC\u30E0\u3084\u8ECA\u9053\u306B\u51FA\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！人ごみで小さな子が一人きりだと、ホームや車道に出てしまうおそれがあるよ。"
         }
       ],
-      explanation: "\u99C5\u3067\u8FF7\u5B50\u3092\u898B\u3064\u3051\u305F\u3089\u3001\u79FB\u52D5\u3055\u305B\u305A\u306B\u99C5\u54E1\u3055\u3093\u3078\u77E5\u3089\u305B\u3001\u5B89\u5168\u306A\u5834\u6240\u3067\u4FDD\u8B77\u3057\u306A\u304C\u3089\u8B66\u5BDF\uFF08110\u756A\u30FB\u4EA4\u756A\uFF09\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "駅で迷子を見つけたら、移動させずに駅員さんへ知らせ、安全な場所で保護しながら警察（110番・交番）へ連絡しましょう。"
     },
     {
       id: "comp_17",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "lost_child",
-      title: "\u516C\u5712\u306E\u904A\u5177\u306E\u305D\u3070\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u4E00\u4EBA\u3067\u6CE3\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u8FD1\u304F\u3067\u3001\u307E\u308F\u308A\u306B\u4FDD\u8B77\u8005\u306E\u59FF\u304C\u898B\u5F53\u305F\u3089\u305A\u3001\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u4E00\u4EBA\u3067\u5EA7\u308A\u8FBC\u3093\u3067\u6CE3\u3044\u3066\u3044\u307E\u3059\u3002\u3051\u304C\u306F\u306A\u3055\u305D\u3046\u3067\u3059\u3002",
+      title: "公園の遊具のそばで小さな子どもが一人で泣いている",
+      sceneDesc: "公園のすべり台の近くで、まわりに保護者の姿が見当たらず、小さな子どもが一人で座り込んで泣いています。けがはなさそうです。",
       correctNumber: "110",
-      numberHint: "\u4FDD\u8B77\u8005\u304C\u8FD1\u304F\u306B\u3044\u306A\u3044\u8FF7\u5B50\u306E\u4FDD\u8B77\u306F\u3001\u8B66\u5BDF\uFF08110\u756A\u3084\u4EA4\u756A\uFF09\u306B\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "保護者が近くにいない迷子の保護は、警察（110番や交番）に連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u516C\u5712\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u4E00\u4EBA\u3067\u6CE3\u3044\u3066\u8FF7\u5B50\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u8FD1\u304F", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u3055\u305D\u3046\u3060\u304C\u4FDD\u8B77\u8005\u304C\u8FD1\u304F\u306B\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u3059\u3079\u308A\u53F0\u306E\u8272\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "公園で小さな子どもが一人で泣いて迷子になっている", required: true },
+        { id: "r2", label: "公園のすべり台の近く", required: true },
+        { id: "r3", label: "けがはなさそうだが保護者が近くにいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "すべり台の色だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u516C\u5712\u306B\u3044\u308B\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u58F0\u3092\u304B\u3051\u3001\u5B89\u5168\u306A\u5834\u6240\u3067\u4E00\u7DD2\u306B\u8B66\u5BDF\u3092\u5F85\u3064",
+          label: "公園にいる近くの大人に声をかけ、安全な場所で一緒に警察を待つ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5468\u308A\u306E\u5927\u4EBA\u306B\u3082\u5354\u529B\u3057\u3066\u3082\u3089\u3044\u3001\u5B89\u5168\u306A\u5834\u6240\u3067\u5F85\u3068\u3046\u3002"
+          feedback: "大正解！周りの大人にも協力してもらい、安全な場所で待とう。"
         },
         {
           id: "a2",
-          label: "\u81EA\u5206\u306E\u81EA\u8EE2\u8ECA\u306E\u5F8C\u308D\u306B\u4E57\u305B\u3066\u5BB6\u307E\u3067\u9001\u308D\u3046\u3068\u3059\u308B",
+          label: "自分の自転車の後ろに乗せて家まで送ろうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u540C\u58EB\u306E\u4E8C\u4EBA\u4E57\u308A\u306F\u5371\u306A\u3044\u3057\u3001\u4F4F\u6240\u3082\u5206\u304B\u3089\u306A\u3044\u304B\u3089\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u307E\u304B\u305B\u3088\u3046\u3002"
+          feedback: "きけん！子ども同士の二人乗りは危ないし、住所も分からないから大人と警察にまかせよう。"
         },
         {
           id: "a3",
-          label: "\u6CE3\u304D\u3084\u3080\u307E\u3067\u307B\u3063\u3066\u304A\u3044\u3066\u904A\u3073\u3092\u7D9A\u3051\u308B",
+          label: "泣きやむまでほっておいて遊びを続ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5C0F\u3055\u306A\u5B50\u304C\u9053\u8DEF\u3084\u6C60\u306E\u305D\u3070\u306B\u884C\u3063\u3066\u3057\u307E\u3046\u3068\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！小さな子が道路や池のそばに行ってしまうと大変危険だよ。"
         }
       ],
-      explanation: "\u516C\u5712\u3067\u4E00\u4EBA\u304D\u308A\u306E\u8FF7\u5B50\u3092\u898B\u3064\u3051\u305F\u3089\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u5BC4\u308A\u6DFB\u3044\u3001\u8B66\u5BDF\uFF08110\u756A\u30FB\u4EA4\u756A\uFF09\u306B\u4FDD\u8B77\u3092\u304A\u9858\u3044\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "公園で一人きりの迷子を見つけたら、近くの大人と一緒に安全な場所で寄り添い、警察（110番・交番）に保護をお願いしましょう。"
     },
     {
       id: "comp_18",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "wandering_elderly",
-      title: "\u304A\u5E74\u5BC4\u308A\u304C\u30D1\u30B8\u30E3\u30DE\u59FF\u3067\u4EA4\u5DEE\u70B9\u306E\u8FD1\u304F\u3092\u3075\u3089\u3075\u3089\u6B69\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u5927\u304D\u306A\u4EA4\u5DEE\u70B9\u306E\u305D\u3070\u3067\u3001\u30D1\u30B8\u30E3\u30DE\u3068\u30B5\u30F3\u30C0\u30EB\u59FF\u306E\u304A\u5E74\u5BC4\u308A\u304C\u300C\u3042\u308C\u3001\u3046\u3061\u306F\u3069\u3053\u3060\u3063\u305F\u304B\u306A\u2026\u300D\u3068\u4E0D\u5B89\u305D\u3046\u306B\u8ECA\u9053\u30AE\u30EA\u30AE\u30EA\u3092\u6B69\u3044\u3066\u3044\u307E\u3059\uFF01",
+      title: "お年寄りがパジャマ姿で交差点の近くをふらふら歩いている",
+      sceneDesc: "大きな交差点のそばで、パジャマとサンダル姿のお年寄りが「あれ、うちはどこだったかな…」と不安そうに車道ギリギリを歩いています！",
       correctNumber: "110",
-      numberHint: "\u9053\u306B\u8FF7\u3063\u3066\u5371\u967A\u306A\u5834\u6240\u3092\u6B69\u3044\u3066\u3044\u308B\u304A\u5E74\u5BC4\u308A\u306E\u4FDD\u8B77\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u3059\u3050\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "道に迷って危険な場所を歩いているお年寄りの保護は、警察の「110番」にすぐ連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E74\u5BC4\u308A\u304C\u30D1\u30B8\u30E3\u30DE\u59FF\u3067\u9053\u306B\u8FF7\u3044\u8ECA\u9053\u8FD1\u304F\u3092\u6B69\u3044\u3066\u3044\u3066\u5371\u967A", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u5FC3\u306E\u5927\u304D\u306A\u4EA4\u5DEE\u70B9\u306E\u6B69\u9053\u308F\u304D", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u3055\u305D\u3046\u3060\u304C\u81EA\u5206\u306E\u5BB6\u304C\u5206\u304B\u3089\u305A\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30D1\u30B8\u30E3\u30DE\u306E\u67C4\u306E\u611F\u60F3\u3060\u3051\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お年寄りがパジャマ姿で道に迷い車道近くを歩いていて危険", required: true },
+        { id: "r2", label: "街の中心の大きな交差点の歩道わき", required: true },
+        { id: "r3", label: "けがはなさそうだが自分の家が分からず困っている様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "パジャマの柄の感想だけを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u9053\u306B\u51FA\u306A\u3044\u3088\u3046\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u8B66\u5BDF\u306B\u4FDD\u8B77\u3092\u304A\u9858\u3044\u3059\u308B",
+          label: "車道に出ないよう気をつけながら近くの大人を呼び、警察に保護をお願いする",
           verdict: "safe",
-          feedback: "\u3068\u3066\u3082\u3084\u3055\u3057\u3044\uFF06\u5927\u6B63\u89E3\uFF01\u5927\u4EBA\u306E\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u6B69\u9053\u3078\u898B\u5B88\u308A\u306A\u304C\u3089\u8B66\u5BDF\u3092\u547C\u307C\u3046\u3002"
+          feedback: "とてもやさしい＆大正解！大人の人と一緒に安全な歩道へ見守りながら警察を呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u3073\u3063\u304F\u308A\u3055\u305B\u308B\u3088\u3046\u306B\u5F8C\u308D\u304B\u3089\u6025\u306B\u8155\u3092\u5F37\u304F\u5F15\u3063\u5F35\u308B",
+          label: "びっくりさせるように後ろから急に腕を強く引っ張る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9A5A\u3044\u3066\u8EE2\u3093\u3060\u308A\u3001\u304B\u3048\u3063\u3066\u8ECA\u9053\u3078\u98DB\u3073\u51FA\u3057\u3066\u3057\u307E\u3046\u3053\u3068\u304C\u3042\u308B\u3088\u3002\u3084\u3055\u3057\u304F\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u58F0\u3092\u304B\u3051\u3088\u3046\u3002"
+          feedback: "きけん！驚いて転んだり、かえって車道へ飛び出してしまうことがあるよ。やさしく大人と一緒に声をかけよう。"
         },
         {
           id: "a3",
-          label: "\u305D\u306E\u3046\u3061\u601D\u3044\u51FA\u305B\u308B\u3060\u308D\u3046\u3068\u601D\u3063\u3066\u901A\u308A\u904E\u304E\u308B",
+          label: "そのうち思い出せるだろうと思って通り過ぎる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EA4\u5DEE\u70B9\u306E\u8ECA\u9053\u306B\u51FA\u308B\u3068\u5927\u304D\u306A\u4E8B\u6545\u306B\u3064\u306A\u304C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！交差点の車道に出ると大きな事故につながるおそれがあるよ。"
         }
       ],
-      explanation: "\u5B63\u7BC0\u306B\u5408\u308F\u306A\u3044\u670D\u88C5\u3084\u30D1\u30B8\u30E3\u30DE\u59FF\u3067\u4E0D\u5B89\u305D\u3046\u306B\u6B69\u3044\u3066\u3044\u308B\u304A\u5E74\u5BC4\u308A\u306F\u3001\u9053\u306B\u8FF7\u3063\u3066\u3044\u308B\u30B5\u30A4\u30F3\u3067\u3059\u3002\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u898B\u5B88\u308A\u3001110\u756A\u3078\u9023\u7D61\u3057\u3088\u3046\u3002"
+      explanation: "季節に合わない服装やパジャマ姿で不安そうに歩いているお年寄りは、道に迷っているサインです。大人と一緒に安全な場所で見守り、110番へ連絡しよう。"
     },
     {
       id: "comp_19",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "wandering_elderly",
       subtle: true,
-      title: "\u9053\u306B\u8FF7\u3063\u305F\u304A\u5E74\u5BC4\u308A\u304C\u6691\u3055\u3067\u3075\u3089\u3064\u304D\u5EA7\u308A\u8FBC\u3093\u3067\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u5546\u5E97\u8857\u306E\u3072\u306A\u305F\u3067\u9053\u306B\u8FF7\u3063\u305F\u304A\u5E74\u5BC4\u308A\u304C\u5EA7\u308A\u8FBC\u307F\u3001\u9854\u304C\u771F\u3063\u8D64\u3067\u6C57\u3060\u304F\u306B\u306A\u3063\u3066\u300C\u307F\u305A\u2026\u304F\u3089\u3063\u3068\u3057\u3066\u2026\u300D\u3068\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "道に迷ったお年寄りが暑さでふらつき座り込んでいる",
+      sceneDesc: "よく見ると、商店街のひなたで道に迷ったお年寄りが座り込み、顔が真っ赤で汗だくになって「みず…くらっとして…」とぼんやりしています！",
       correctNumber: "119",
-      numberHint: "\u9053\u306B\u8FF7\u3063\u3066\u3044\u308B\u3060\u3051\u3067\u306A\u304F\u3001\u9854\u304C\u8D64\u304F\u307C\u3093\u3084\u308A\u3057\u3066\u71B1\u4E2D\u75C7\u306E\u5371\u967A\u304C\u3042\u308B\u3088\uFF01\u547D\u3092\u5B88\u308B\u6551\u6025\u306E\u300C119\u756A\u300D\u3092\u6700\u512A\u5148\u3057\u3088\u3046\uFF01",
+      numberHint: "道に迷っているだけでなく、顔が赤くぼんやりして熱中症の危険があるよ！命を守る救急の「119番」を最優先しよう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u304A\u5E74\u5BC4\u308A\u304C\u6691\u3055\u3067\u3075\u3089\u3064\u3044\u3066\u5EA7\u308A\u8FBC\u307F\u3001\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u6771\u5074\u306E\u901A\u308A", required: true },
-        { id: "r3", label: "\u9854\u304C\u8D64\u304F\u547C\u3073\u304B\u3051\u3078\u306E\u8FD4\u4E8B\u304C\u5F31\u304F\u71B1\u4E2D\u75C7\u306E\u7591\u3044\u304C\u3042\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5143\u6C17\u305D\u3046\u3060\u304B\u3089\u69D8\u5B50\u898B\u3067\u3044\u3044\u3068\u8A00\u3046", required: false }
+        { id: "r1", label: "お年寄りが暑さでふらついて座り込み、ぼんやりしている", required: true },
+        { id: "r2", label: "商店街の東側の通り", required: true },
+        { id: "r3", label: "顔が赤く呼びかけへの返事が弱く熱中症の疑いがある", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "元気そうだから様子見でいいと言う", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u304A\u5E97\u306E\u4EBA\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u6DBC\u3057\u3044\u65E5\u304B\u3052\u3078\u4F11\u307E\u305B\u308B\u306E\u3092\u624B\u4F1D\u3063\u3066\u3082\u3089\u3046",
+          label: "すぐお店の人や近くの大人を呼び、涼しい日かげへ休ませるのを手伝ってもらう",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\u89B3\u5BDF\u3068\u5224\u65AD\uFF01\u8FF7\u5B50\u3068\u71B1\u4E2D\u75C7\u306E\u30B5\u30A4\u30F3\u3092\u898B\u629C\u3044\u3066119\u756A\u3067\u304D\u305F\u306D\uFF01"
+          feedback: "すばらしい観察と判断！迷子と熱中症のサインを見抜いて119番できたね！"
         },
         {
           id: "a2",
-          label: "\u610F\u8B58\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u4EBA\u306E\u53E3\u306B\u7121\u7406\u3084\u308A\u6C34\u3092\u6D41\u3057\u8FBC\u3080",
+          label: "意識がぼんやりしている人の口に無理やり水を流し込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u4EBA\u306B\u7121\u7406\u306B\u6C34\u3092\u98F2\u307E\u305B\u308B\u3068\u6C17\u7BA1\u306B\u5165\u3063\u3066\u5371\u306A\u3044\u3088\u3002\u3059\u3050\u5927\u4EBA\u3068\u6551\u6025\u8ECA\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "きけん！ぼんやりしている人に無理に水を飲ませると気管に入って危ないよ。すぐ大人と救急車を呼ぼう！"
         },
         {
           id: "a3",
-          label: "\u3072\u306A\u305F\u306B\u5EA7\u3089\u305B\u305F\u307E\u307E\u9060\u304F\u304B\u3089\u898B\u3066\u3044\u308B\u3060\u3051\u306B\u3059\u308B",
+          label: "ひなたに座らせたまま遠くから見ているだけにする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u71B1\u4E2D\u75C7\u306F\u3069\u3093\u3069\u3093\u60AA\u5316\u3059\u308B\u304B\u3089\u3001\u3059\u3050\u5927\u4EBA\u3092\u547C\u3093\u3067119\u756A\u3057\u3088\u3046\u3002"
+          feedback: "きけん！熱中症はどんどん悪化するから、すぐ大人を呼んで119番しよう。"
         }
       ],
-      explanation: "\u8FF7\u5B50\u306E\u304A\u5E74\u5BC4\u308A\u3067\u3082\u300C\u9854\u304C\u8D64\u3044\u30FB\u3075\u3089\u3064\u304F\u30FB\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u300D\u3068\u304D\u306F\u71B1\u4E2D\u75C7\u3084\u6025\u75C5\u306E\u5371\u967A\uFF01\u307E\u305A119\u756A\u3057\u3001\u3059\u3050\u5927\u4EBA\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "迷子のお年寄りでも「顔が赤い・ふらつく・返事がぼんやりしている」ときは熱中症や急病の危険！まず119番し、すぐ大人を呼びましょう。"
     },
     {
       id: "comp_20",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "suspicious_box",
       subtle: true,
-      title: "\u516C\u5712\u306E\u30D9\u30F3\u30C1\u306E\u4E0B\u306B\u6301\u3061\u4E3B\u4E0D\u660E\u306E\u30AB\u30D0\u30F3\u304C\u7F6E\u304B\u308C\u5909\u306A\u97F3\u304C\u3059\u308B",
-      sceneDesc: "\u3088\u304F\u898B\u308B\u3068\u3001\u516C\u5712\u306E\u30D9\u30F3\u30C1\u306E\u4E0B\u306B\u8AB0\u3082\u6301\u3061\u4E3B\u304C\u3044\u306A\u3044\u4E0D\u5BE9\u306A\u30AB\u30D0\u30F3\u304C\u7F6E\u304B\u308C\u3001\u4E2D\u304B\u3089\u30AB\u30C1\u30AB\u30C1\u3068\u5909\u306A\u97F3\u304C\u3057\u3066\u5C11\u3057\u7126\u3052\u304F\u3055\u3044\u306B\u304A\u3044\u304C\u3057\u3066\u3044\u307E\u3059\uFF01",
+      title: "公園のベンチの下に持ち主不明のカバンが置かれ変な音がする",
+      sceneDesc: "よく見ると、公園のベンチの下に誰も持ち主がいない不審なカバンが置かれ、中からカチカチと変な音がして少し焦げくさいにおいがしています！",
       correctNumber: "110",
-      numberHint: "\u6301\u3061\u4E3B\u4E0D\u660E\u3067\u5909\u306A\u97F3\u3084\u306B\u304A\u3044\u304C\u3059\u308B\u4E0D\u5BE9\u7269\u306F\u3001\u7D76\u5BFE\u306B\u89E6\u308C\u305A\u306B\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3078\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "持ち主不明で変な音やにおいがする不審物は、絶対に触れずに警察の「110番」へ知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6301\u3061\u4E3B\u4E0D\u660E\u306E\u30AB\u30D0\u30F3\u304C\u7F6E\u304B\u308C\u3001\u5909\u306A\u97F3\u3068\u306B\u304A\u3044\u304C\u3059\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u771F\u3093\u4E2D\u306E\u30D9\u30F3\u30C1\u306E\u4E0B", required: true },
-        { id: "r3", label: "\u4ECA\u306E\u3068\u3053\u308D\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u304C\u8FD1\u3065\u304F\u3068\u5371\u306A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30D5\u30A1\u30B9\u30CA\u30FC\u3092\u958B\u3051\u3066\u4E2D\u3092\u78BA\u8A8D\u3057\u305F\u3068\u8A00\u3046", required: false }
+        { id: "r1", label: "持ち主不明のカバンが置かれ、変な音とにおいがする", required: true },
+        { id: "r2", label: "公園の真ん中のベンチの下", required: true },
+        { id: "r3", label: "今のところけが人はいないが近づくと危なそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ファスナーを開けて中を確認したと言う", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u89E6\u3089\u305A\u5927\u304D\u304F\u96E2\u308C\u3001\u516C\u5712\u306E\u5927\u4EBA\u3084\u5468\u308A\u306E\u4EBA\u306B\u3082\u96E2\u308C\u308B\u3088\u3046\u77E5\u3089\u305B\u308B",
+          label: "絶対に触らず大きく離れ、公園の大人や周りの人にも離れるよう知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u4E0D\u5BE9\u306A\u30AB\u30D0\u30F3\u3084\u7BB1\u306B\u306F\u7D76\u5BFE\u306B\u89E6\u308C\u305A\u3001\u3059\u3050\u96E2\u308C\u3066\u901A\u5831\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！不審なカバンや箱には絶対に触れず、すぐ離れて通報しよう！"
         },
         {
           id: "a2",
-          label: "\u5FD8\u308C\u7269\u304B\u3082\u3057\u308C\u306A\u3044\u306E\u3067\u30AB\u30D0\u30F3\u3092\u6301\u3061\u4E0A\u3052\u3066\u632F\u3063\u3066\u307F\u308B",
+          label: "忘れ物かもしれないのでカバンを持ち上げて振ってみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u632F\u52D5\u3067\u7834\u88C2\u3057\u305F\u308A\u4E2D\u8EAB\u304C\u6F0F\u308C\u51FA\u3059\u304A\u305D\u308C\u304C\u3042\u308B\u304B\u3089\u7D76\u5BFE\u306B\u89E6\u308C\u306A\u3044\u3067\uFF01"
+          feedback: "きけん！振動で破裂したり中身が漏れ出すおそれがあるから絶対に触れないで！"
         },
         {
           id: "a3",
-          label: "\u30D9\u30F3\u30C1\u306B\u5EA7\u3063\u3066\u97F3\u306E\u6B63\u4F53\u3092\u8033\u3092\u8FD1\u3065\u3051\u3066\u805E\u304F",
+          label: "ベンチに座って音の正体を耳を近づけて聞く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3059\u3050\u5927\u304D\u304F\u96E2\u308C\u3066\u8B66\u5BDF\u5B98\u306B\u5B89\u5168\u3092\u78BA\u8A8D\u3057\u3066\u3082\u3089\u304A\u3046\u3002"
+          feedback: "きけん！すぐ大きく離れて警察官に安全を確認してもらおう。"
         }
       ],
-      explanation: "\u5909\u306A\u97F3\u3084\u306B\u304A\u3044\u3001\u4E0D\u81EA\u7136\u306A\u7F6E\u304B\u308C\u65B9\u3092\u3057\u3066\u3044\u308B\u8377\u7269\u3092\u898B\u305F\u3089\u3001\u7D76\u5BFE\u306B\u89E6\u308C\u305F\u308A\u958B\u3051\u305F\u308A\u305B\u305A\u3001\u96E2\u308C\u3066\u5927\u4EBA\u3068110\u756A\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "変な音やにおい、不自然な置かれ方をしている荷物を見たら、絶対に触れたり開けたりせず、離れて大人と110番へ連絡しましょう。"
     },
     {
       id: "comp_21",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "safe_parent_child",
       subtle: true,
-      title: "\u99C5\u306E\u524D\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u62E1\u5927\u3057\u3066\u898B\u308B\u3068\u3001\u3059\u3050\u96A3\u3067\u304A\u6BCD\u3055\u3093\u3068\u3057\u3063\u304B\u308A\u624B\u3092\u3064\u306A\u304E\u306A\u304C\u3089\u3001\u306B\u3053\u306B\u3053\u7B11\u9854\u3067\u6539\u672D\u304B\u3089\u51FA\u3066\u304F\u308B\u304A\u7236\u3055\u3093\u3092\u63A2\u3057\u3066\u624B\u3092\u632F\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "駅の前で小さな子どもがキョロキョロしている",
+      sceneDesc: "よく拡大して見ると、すぐ隣でお母さんとしっかり手をつなぎながら、にこにこ笑顔で改札から出てくるお父さんを探して手を振っています！",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u4E00\u4EBA\u3067\u6CE3\u3044\u3066\u3044\u308B\u8FF7\u5B50\u3067\u306F\u306A\u304F\u3001\u304A\u6BCD\u3055\u3093\u3068\u624B\u3092\u3064\u306A\u3044\u3067\u7B11\u9854\u3067\u5F85\u3061\u5408\u308F\u305B\u3092\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u5FC5\u8981\u304B\u306A\uFF1F",
+      numberHint: "よく観察しよう！一人で泣いている迷子ではなく、お母さんと手をつないで笑顔で待ち合わせをしているよ。通報は必要かな？",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u4FDD\u8B77\u8005\u3068\u4E00\u7DD2\u306E\u5B89\u5168\u306A\u5F85\u3061\u5408\u308F\u305B\u306A\u306E\u3067\u3001\u901A\u5831\u305B\u305A\u6E29\u304B\u304F\u898B\u5B88\u308B",
+          label: "保護者と一緒の安全な待ち合わせなので、通報せず温かく見守る",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u8FF7\u5B50\u3068\u697D\u3057\u3044\u5F85\u3061\u5408\u308F\u305B\u3092\u3057\u3063\u304B\u308A\u898B\u5206\u3051\u3089\u308C\u305F\u306D\uFF01"
+          feedback: "大正解！迷子と楽しい待ち合わせをしっかり見分けられたね！"
         },
         {
           id: "a2",
-          label: "\u30AD\u30E7\u30ED\u30AD\u30E7\u30ED\u3057\u3066\u3044\u308B\u304B\u3089\u5FF5\u306E\u305F\u3081110\u756A\u3059\u308B",
+          label: "キョロキョロしているから念のため110番する",
           verdict: "danger",
-          feedback: "\u3088\u304F\u898B\u3088\u3046\uFF01\u304A\u6BCD\u3055\u3093\u3068\u624B\u3092\u3064\u306A\u3044\u3067\u7B11\u9854\u3067\u5F85\u3063\u3066\u3044\u308B\u5B89\u5168\u306A\u65E5\u5E38\u306E\u98A8\u666F\u3060\u3088\u3002"
+          feedback: "よく見よう！お母さんと手をつないで笑顔で待っている安全な日常の風景だよ。"
         },
         {
           id: "a3",
-          label: "\u8D70\u3063\u3066\u8FD1\u3065\u3044\u3066\u300C\u8FF7\u5B50\u3067\u3059\u304B\uFF01\u300D\u3068\u5927\u58F0\u3067\u9A5A\u304F\u307B\u3069\u53EB\u3076",
+          label: "走って近づいて「迷子ですか！」と大声で驚くほど叫ぶ",
           verdict: "danger",
-          feedback: "\u4FDD\u8B77\u8005\u3068\u4E00\u7DD2\u306B\u697D\u3057\u3093\u3067\u3044\u308B\u3060\u3051\u3060\u304B\u3089\u3001\u3073\u3063\u304F\u308A\u3055\u305B\u305A\u306B\u898B\u5B88\u308D\u3046\u3002"
+          feedback: "保護者と一緒に楽しんでいるだけだから、びっくりさせずに見守ろう。"
         }
       ],
-      explanation: "\u5C0F\u3055\u306A\u5B50\u3069\u3082\u3092\u898B\u304B\u3051\u305F\u3089\u3001\u8FD1\u304F\u306B\u4FDD\u8B77\u8005\u304C\u3044\u308B\u304B\u3001\u56F0\u3063\u305F\u308A\u6CE3\u3044\u305F\u308A\u3057\u3066\u3044\u306A\u3044\u304B\u3092\u843D\u3061\u7740\u3044\u3066\u89B3\u5BDF\u3057\u3066\u304B\u3089\u5224\u65AD\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "小さな子どもを見かけたら、近くに保護者がいるか、困ったり泣いたりしていないかを落ち着いて観察してから判断しましょう。"
     },
     {
       id: "comp_22",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "safe_elderly_walk",
       subtle: true,
-      title: "\u4F4F\u5B85\u8857\u306E\u6B69\u9053\u3092\u3086\u3063\u304F\u308A\u6B69\u304F\u304A\u5E74\u5BC4\u308A\u304C\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u62E1\u5927\u3057\u3066\u898B\u308B\u3068\u3001\u5E3D\u5B50\u3068\u30B9\u30CB\u30FC\u30AB\u30FC\u3092\u5C65\u3044\u305F\u304A\u5E74\u5BC4\u308A\u304C\u3001\u3057\u3063\u304B\u308A\u3057\u305F\u8DB3\u53D6\u308A\u3067\u30A8\u30B3\u30D0\u30C3\u30B0\u3092\u6301\u3061\u3001\u8FD1\u6240\u306E\u4EBA\u3068\u7B11\u9854\u3067\u3042\u3044\u3055\u3064\u3057\u306A\u304C\u3089\u6B69\u3044\u3066\u3044\u307E\u3059\u3002",
+      title: "住宅街の歩道をゆっくり歩くお年寄りがいる",
+      sceneDesc: "よく拡大して見ると、帽子とスニーカーを履いたお年寄りが、しっかりした足取りでエコバッグを持ち、近所の人と笑顔であいさつしながら歩いています。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u30D1\u30B8\u30E3\u30DE\u3084\u88F8\u8DB3\u3067\u56F0\u3063\u3066\u3044\u308B\u306E\u3067\u306F\u306A\u304F\u3001\u304D\u3061\u3093\u3068\u3057\u305F\u670D\u88C5\u3067\u7B11\u9854\u3067\u304A\u8CB7\u3044\u7269\u306E\u304A\u6563\u6B69\u4E2D\u3060\u3088\uFF01",
+      numberHint: "よく観察しよう！パジャマや裸足で困っているのではなく、きちんとした服装で笑顔でお買い物のお散歩中だよ！",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5143\u6C17\u306B\u304A\u6563\u6B69\u3057\u3066\u3044\u308B\u65E5\u5E38\u306E\u98A8\u666F\u306A\u306E\u3067\u3001\u901A\u5831\u305B\u305A\u5B89\u5FC3\u3057\u3066\u898B\u5B88\u308B",
+          label: "元気にお散歩している日常の風景なので、通報せず安心して見守る",
           verdict: "safe",
-          feedback: "\u30CA\u30A4\u30B9\u89B3\u5BDF\u529B\uFF01\u672C\u5F53\u306B\u56F0\u3063\u3066\u3044\u308B\u4EBA\u3068\u5143\u6C17\u306A\u304A\u6563\u6B69\u306E\u9055\u3044\u3092\u898B\u6975\u3081\u3089\u308C\u305F\u306D\uFF01"
+          feedback: "ナイス観察力！本当に困っている人と元気なお散歩の違いを見極められたね！"
         },
         {
           id: "a2",
-          label: "\u3086\u3063\u304F\u308A\u6B69\u3044\u3066\u3044\u308B\u304B\u3089\u8FF7\u5B50\u3060\u3068\u601D\u3063\u3066110\u756A\u3059\u308B",
+          label: "ゆっくり歩いているから迷子だと思って110番する",
           verdict: "danger",
-          feedback: "\u3088\u304F\u898B\u3088\u3046\uFF01\u6B69\u9053\u306E\u5185\u5074\u3092\u3057\u3063\u304B\u308A\u6B69\u3044\u3066\u7B11\u9854\u3067\u3042\u3044\u3055\u3064\u3057\u3066\u3044\u308B\u3088\u3002\u901A\u5831\u306F\u4E0D\u8981\u3060\u306D\u3002"
+          feedback: "よく見よう！歩道の内側をしっかり歩いて笑顔であいさつしているよ。通報は不要だね。"
         },
         {
           id: "a3",
-          label: "\u6025\u306B\u6551\u6025\u8ECA\uFF08119\u756A\uFF09\u3092\u547C\u3076",
+          label: "急に救急車（119番）を呼ぶ",
           verdict: "danger",
-          feedback: "\u5177\u5408\u304C\u60AA\u305D\u3046\u306A\u30B5\u30A4\u30F3\u306F\u306A\u3044\u3088\u3002\u672C\u5F53\u306B\u5FC5\u8981\u306A\u3068\u304D\u306E\u305F\u3081\u306B119\u756A\u3092\u4F7F\u304A\u3046\u3002"
+          feedback: "具合が悪そうなサインはないよ。本当に必要なときのために119番を使おう。"
         }
       ],
-      explanation: "\u670D\u88C5\u3084\u8868\u60C5\u3001\u6B69\u304D\u65B9\u3092\u3088\u304F\u89B3\u5BDF\u3059\u308B\u3053\u3068\u304C\u5927\u5207\uFF01\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50\u304C\u306A\u3051\u308C\u3070\u3001\u65E5\u5E38\u306E\u3084\u3055\u3057\u3044\u98A8\u666F\u3068\u3057\u3066\u898B\u5B88\u308A\u307E\u3057\u3087\u3046\u3002"
+      explanation: "服装や表情、歩き方をよく観察することが大切！困っている様子がなければ、日常のやさしい風景として見守りましょう。"
     },
     {
       id: "comp_23",
       category: "comprehensive",
-      difficulty: "\u5FDC\u7528",
+      difficulty: "応用",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "safe_street_performer",
-      title: "\u5546\u5E97\u8857\u306E\u5E83\u5834\u3067\u4EBA\u3060\u304B\u308A\u3068\u5927\u304D\u306A\u6B53\u58F0\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B",
-      sceneDesc: "\u3088\u304F\u62E1\u5927\u3057\u3066\u898B\u308B\u3068\u3001\u304A\u305D\u308D\u3044\u306E\u30A8\u30D7\u30ED\u30F3\u3092\u7740\u305F\u5546\u5E97\u8857\u306E\u30A4\u30D9\u30F3\u30C8\u4FC2\u306E\u4EBA\u304C\u3001\u30AB\u30E9\u30D5\u30EB\u306A\u98A8\u8239\u3092\u914D\u3063\u3066\u3044\u3066\u3001\u5B50\u3069\u3082\u305F\u3061\u304C\u7B11\u9854\u3067\u62CD\u624B\u3092\u3057\u3066\u3044\u307E\u3059\u3002",
+      title: "商店街の広場で人だかりと大きな歓声が上がっている",
+      sceneDesc: "よく拡大して見ると、おそろいのエプロンを着た商店街のイベント係の人が、カラフルな風船を配っていて、子どもたちが笑顔で拍手をしています。",
       correctNumber: "none",
-      numberHint: "\u3088\u304F\u89B3\u5BDF\u3057\u3088\u3046\uFF01\u6012\u9CF4\u308A\u58F0\u3084\u30B1\u30F3\u30AB\u3067\u306F\u306A\u304F\u3001\u98A8\u8239\u3092\u914D\u308B\u30A4\u30D9\u30F3\u30C8\u3067\u307F\u3093\u306A\u7B11\u9854\u3067\u62CD\u624B\u3057\u3066\u3044\u308B\u3088\uFF01",
+      numberHint: "よく観察しよう！怒鳴り声やケンカではなく、風船を配るイベントでみんな笑顔で拍手しているよ！",
       dispatchUnit: "none",
       reportOptions: [],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B89\u5168\u306A\u8857\u306E\u30A4\u30D9\u30F3\u30C8\u306A\u306E\u3067\u901A\u5831\u305B\u305A\u3001\u307B\u304B\u306E\u5834\u6240\u306E\u898B\u56DE\u308A\u3092\u7D9A\u3051\u308B",
+          label: "安全な街のイベントなので通報せず、ほかの場所の見回りを続ける",
           verdict: "safe",
-          feedback: "\u3070\u3063\u3061\u308A\uFF01\u5927\u304D\u306A\u58F0\u3084\u4EBA\u3060\u304B\u308A\u306E\u4E2D\u8EAB\u3092\u3057\u3063\u304B\u308A\u89B3\u5BDF\u3067\u304D\u305F\u306D\uFF01"
+          feedback: "ばっちり！大きな声や人だかりの中身をしっかり観察できたね！"
         },
         {
           id: "a2",
-          label: "\u4EBA\u304C\u96C6\u307E\u3063\u3066\u3044\u308B\u304B\u3089\u4E8B\u4EF6\u3060\u3068\u601D\u3063\u3066110\u756A\u3059\u308B",
+          label: "人が集まっているから事件だと思って110番する",
           verdict: "danger",
-          feedback: "\u3088\u304F\u898B\u3088\u3046\uFF01\u307F\u3093\u306A\u7B11\u9854\u3067\u98A8\u8239\u3092\u53D7\u3051\u53D6\u3063\u3066\u3044\u308B\u697D\u3057\u3044\u30A4\u30D9\u30F3\u30C8\u3060\u3088\u3002"
+          feedback: "よく見よう！みんな笑顔で風船を受け取っている楽しいイベントだよ。"
         },
         {
           id: "a3",
-          label: "\u4EBA\u3060\u304B\u308A\u306E\u4E2D\u306B\u52E2\u3044\u3088\u304F\u8D70\u308A\u8FBC\u3093\u3067\u62BC\u3057\u306E\u3051\u308B",
+          label: "人だかりの中に勢いよく走り込んで押しのける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u304C\u96C6\u307E\u3063\u3066\u3044\u308B\u5834\u6240\u3067\u306F\u62BC\u3057\u305F\u308A\u8D70\u3063\u305F\u308A\u305B\u305A\u5B89\u5168\u306B\u901A\u308D\u3046\u3002"
+          feedback: "きけん！人が集まっている場所では押したり走ったりせず安全に通ろう。"
         }
       ],
-      explanation: "\u4EBA\u3060\u304B\u308A\u3084\u5927\u304D\u306A\u58F0\u306B\u6C17\u3065\u3044\u305F\u3089\u3001\u307E\u305A\u306F\u62E1\u5927\u3057\u3066\u300C\u56F0\u3063\u3066\u3044\u308B\u4EBA\u3084\u5371\u967A\u304C\u3042\u308B\u304B\u300D\u3092\u89B3\u5BDF\u3059\u308B\u30AF\u30BB\u3092\u3064\u3051\u3088\u3046\uFF01"
+      explanation: "人だかりや大きな声に気づいたら、まずは拡大して「困っている人や危険があるか」を観察するクセをつけよう！"
     }
   ];
 
@@ -4611,422 +4611,422 @@
     {
       id: "wt_rain_river_swell",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "rain_river_swell",
       onlyWeathers: ["rainy"],
-      title: "\u96E8\u3067\u5897\u6C34\u3057\u305F\u5DDD\u8FBA\u306B\u5B50\u3069\u3082\u304C\u8FD1\u3065\u3044\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5F37\u3044\u96E8\u3067\u5DDD\u306E\u6C34\u304C\u8336\u8272\u304F\u306B\u3054\u308A\u3001\u6C34\u4F4D\u304C\u6025\u306B\u4E0A\u304C\u3063\u3066\u3044\u307E\u3059\uFF01\u305D\u308C\u306A\u306E\u306B\u5DDD\u8FBA\u30AE\u30EA\u30AE\u30EA\u3067\u6D41\u308C\u3066\u304D\u305F\u30DC\u30FC\u30EB\u3092\u53D6\u308D\u3046\u3068\u3057\u3066\u3044\u308B\u5B50\u3069\u3082\u304C\u3044\u3066\u3001\u4ECA\u306B\u3082\u8DB3\u304C\u3059\u3079\u308A\u305D\u3046\u3067\u3059\u3002",
+      title: "雨で増水した川辺に子どもが近づいている！",
+      sceneDesc: "強い雨で川の水が茶色くにごり、水位が急に上がっています！それなのに川辺ギリギリで流れてきたボールを取ろうとしている子どもがいて、今にも足がすべりそうです。",
       correctNumber: "119",
-      numberHint: "\u5897\u6C34\u3057\u305F\u5DDD\u306B\u843D\u3061\u305D\u3046\u306A\u7DCA\u6025\u306E\u6551\u52A9\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "増水した川に落ちそうな緊急の救助は、消防・救助隊の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u96E8\u3067\u5897\u6C34\u3057\u305F\u5DDD\u8FBA\u306B\u5B50\u3069\u3082\u304C\u8FD1\u3065\u3044\u3066\u5371\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u6771\u306E\u5DDD\u3001\u6A4B\u306E\u8FD1\u304F\u306E\u6CB3\u5DDD\u6577", required: true },
-        { id: "r3", label: "\u5DDD\u306E\u6C34\u304C\u306B\u3054\u3063\u3066\u6025\u306B\u5897\u3048\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30DC\u30FC\u30EB\u306E\u8272\u3084\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "雨で増水した川辺に子どもが近づいて危ない", required: true },
+        { id: "r2", label: "街の南東の川、橋の近くの河川敷", required: true },
+        { id: "r3", label: "川の水がにごって急に増えている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ボールの色や値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u306F\u5DDD\u8FBA\u306B\u4E0B\u308A\u305A\u3001\u5B89\u5168\u306A\u5824\u9632\u306E\u4E0A\u304B\u3089\u300C\u5371\u306A\u3044\u304B\u3089\u623B\u3063\u3066\uFF01\u300D\u3068\u58F0\u3092\u304B\u3051\u3001\u5927\u4EBA\u3092\u547C\u3076",
+          label: "自分は川辺に下りず、安全な堤防の上から「危ないから戻って！」と声をかけ、大人を呼ぶ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u96E8\u306E\u65E5\u306E\u5DDD\u8FBA\u306F\u3068\u3066\u3082\u3059\u3079\u308A\u3084\u3059\u304F\u5371\u967A\u3060\u304B\u3089\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！雨の日の川辺はとてもすべりやすく危険だから、安全な場所から助けを呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u4EE3\u308F\u308A\u306B\u30DC\u30FC\u30EB\u3092\u53D6\u3063\u3066\u3042\u3052\u308B\u305F\u3081\u3001\u81EA\u5206\u304C\u5DDD\u8FBA\u307E\u3067\u4E0B\u308A\u308B",
+          label: "代わりにボールを取ってあげるため、自分が川辺まで下りる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u96E8\u3067\u306C\u308C\u305F\u5DDD\u8FBA\u306F\u3059\u3079\u308A\u3084\u3059\u304F\u3001\u6025\u306B\u5897\u6C34\u3059\u308B\u3068\u6D41\u3055\u308C\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！雨でぬれた川辺はすべりやすく、急に増水すると流されてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u5098\u3092\u5DEE\u3057\u51FA\u3057\u3066\u5DDD\u8FBA\u306E\u5B50\u3069\u3082\u3092\u5F15\u3063\u5F35\u308D\u3046\u3068\u3059\u308B",
+          label: "傘を差し出して川辺の子どもを引っ張ろうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8DB3\u3092\u3059\u3079\u3089\u305B\u3066\u4E00\u7DD2\u306B\u5DDD\u3078\u843D\u3061\u3066\u3057\u307E\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！足をすべらせて一緒に川へ落ちてしまう危険があるよ。"
         }
       ],
-      explanation: "\u96E8\u306E\u65E5\u306F\u4E0A\u6D41\u306E\u96E8\u3067\u5DDD\u304C\u6025\u306B\u5897\u6C34\u3057\u3001\u6D41\u308C\u3082\u901F\u304F\u306A\u308A\u307E\u3059\u3002\u3069\u3093\u306A\u5927\u5207\u306A\u7269\u304C\u6D41\u308C\u3066\u3082\u7D76\u5BFE\u306B\u5DDD\u3078\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3084119\u756A\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "雨の日は上流の雨で川が急に増水し、流れも速くなります。どんな大切な物が流れても絶対に川へ近づかず、安全な場所から大人や119番に知らせよう。"
     },
     {
       id: "wt_rain_slip_bike",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "rain_slip_bike",
       onlyWeathers: ["rainy"],
-      title: "\u96E8\u3067\u3059\u3079\u3063\u3066\u81EA\u8EE2\u8ECA\u304C\u8EE2\u5012\u3057\u3001\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u96E8\u3067\u306C\u308C\u305F\u4EA4\u5DEE\u70B9\u306E\u767D\u7DDA\u3068\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u4E0A\u3067\u81EA\u8EE2\u8ECA\u304C\u30B9\u30EA\u30C3\u30D7\u3057\u3066\u8EE2\u5012\u3057\u307E\u3057\u305F\uFF01\u4E57\u3063\u3066\u3044\u305F\u4EBA\u304C\u982D\u3068\u3072\u3056\u3092\u62BC\u3055\u3048\u3066\u3046\u305A\u304F\u307E\u308A\u3001\u7ACB\u3061\u4E0A\u304C\u308C\u307E\u305B\u3093\u3002",
+      title: "雨ですべって自転車が転倒し、動けない人がいる",
+      sceneDesc: "雨でぬれた交差点の白線とマンホールの上で自転車がスリップして転倒しました！乗っていた人が頭とひざを押さえてうずくまり、立ち上がれません。",
       correctNumber: "119",
-      numberHint: "\u8EE2\u5012\u3057\u3066\u982D\u3092\u6253\u3061\u3001\u52D5\u3051\u306A\u3044\u3051\u304C\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "転倒して頭を打ち、動けないけが人がいるときは救急車の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u96E8\u306E\u9053\u8DEF\u3067\u81EA\u8EE2\u8ECA\u304C\u8EE2\u5012\u3057\u3001\u4EBA\u304C\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u592E\u306E\u4EA4\u5DEE\u70B9\u306E\u8FD1\u304F", required: true },
-        { id: "r3", label: "1\u4EBA\u304C\u982D\u3068\u3072\u3056\u3092\u62BC\u3055\u3048\u3066\u3046\u305A\u304F\u307E\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u81EA\u8EE2\u8ECA\u306E\u304B\u3054\u306B\u5165\u3063\u3066\u3044\u305F\u8CB7\u3044\u7269\u306E\u5185\u5BB9\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "雨の道路で自転車が転倒し、人がけがをして動けない", required: true },
+        { id: "r2", label: "街の中央の交差点の近く", required: true },
+        { id: "r3", label: "1人が頭とひざを押さえてうずくまっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "自転車のかごに入っていた買い物の内容を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8ECA\u306B\u6C17\u3092\u3064\u3051\u3066\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u58F0\u3092\u304B\u3051\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u306B\u3082\u52A9\u3051\u3092\u6C42\u3081\u308B",
+          label: "車に気をつけて安全な歩道から声をかけ、近くの大人にも助けを求める",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u96E8\u306E\u65E5\u306F\u8ECA\u304B\u3089\u3082\u898B\u3048\u306B\u304F\u3044\u306E\u3067\u3001\u81EA\u5206\u306E\u5B89\u5168\u3092\u78BA\u304B\u3081\u3066\u304B\u3089\u5927\u4EBA\u3068\u5354\u529B\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！雨の日は車からも見えにくいので、自分の安全を確かめてから大人と協力しよう！"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306E\u771F\u3093\u4E2D\u306B\u98DB\u3073\u51FA\u3057\u3066\u3001\u3072\u3068\u308A\u3067\u81EA\u8EE2\u8ECA\u3068\u4EBA\u3092\u6301\u3061\u4E0A\u3052\u308B",
+          label: "車道の真ん中に飛び出して、ひとりで自転車と人を持ち上げる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u96E8\u306E\u65E5\u306F\u8ECA\u306E\u30D6\u30EC\u30FC\u30AD\u3082\u52B9\u304D\u306B\u304F\u304F\u3001\u8ECA\u9053\u306B\u98DB\u3073\u51FA\u3059\u3068\u4E8C\u6B21\u4E8B\u6545\u306B\u306A\u308B\u3088\u3002"
+          feedback: "きけん！雨の日は車のブレーキも効きにくく、車道に飛び出すと二次事故になるよ。"
         },
         {
           id: "a3",
-          label: "\u982D\u3092\u6253\u3063\u305F\u4EBA\u3092\u7121\u7406\u306B\u7ACB\u305F\u305B\u3066\u6B69\u304B\u305B\u308B",
+          label: "頭を打った人を無理に立たせて歩かせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u982D\u3092\u6253\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u3001\u6551\u6025\u968A\u306E\u5230\u7740\u3092\u5F85\u3064\u3053\u3068\u304C\u5927\u5207\u3060\u3088\u3002"
+          feedback: "きけん！頭を打っているときは無理に動かさず、救急隊の到着を待つことが大切だよ。"
         }
       ],
-      explanation: "\u96E8\u306E\u65E5\u306F\u9053\u8DEF\u306E\u767D\u7DDA\u3084\u30DE\u30F3\u30DB\u30FC\u30EB\u304C\u3068\u3066\u3082\u3059\u3079\u308A\u3084\u3059\u304F\u306A\u308A\u307E\u3059\u3002\u8EE2\u3093\u3067\u982D\u3092\u6253\u3063\u305F\u4EBA\u304C\u3044\u305F\u3089\u3001\u8ECA\u306B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u3059\u3050119\u756A\u3057\u3066\u5927\u4EBA\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "雨の日は道路の白線やマンホールがとてもすべりやすくなります。転んで頭を打った人がいたら、車に気をつけながらすぐ119番して大人を呼びましょう。"
     },
     {
       id: "wt_rain_road_flood",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "station",
-      locationName: "\u99C5",
+      locationName: "駅",
       visualType: "road_flood",
       onlyWeathers: ["rainy"],
-      title: "\u5927\u96E8\u3067\u99C5\u524D\u9053\u8DEF\u304C\u51A0\u6C34\u3057\u3001\u8ECA\u304C\u6C34\u306B\u3064\u304B\u3063\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5F37\u3044\u96E8\u3067\u6392\u6C34\u6E9D\u304B\u3089\u6C34\u304C\u3042\u3075\u308C\u3001\u99C5\u524D\u306E\u4F4E\u3044\u9053\u8DEF\u304C\u5927\u304D\u306A\u6C34\u305F\u307E\u308A\u306E\u3088\u3046\u306B\u51A0\u6C34\u3057\u3066\u3044\u307E\u3059\uFF01\u8ECA\u304C\u6C34\u306E\u4E2D\u3067\u30A8\u30F3\u30B8\u30F3\u304C\u6B62\u307E\u308A\u3001\u4E2D\u306E\u4EBA\u304C\u30C9\u30A2\u3092\u958B\u3051\u3089\u308C\u305A\u56F0\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "大雨で駅前道路が冠水し、車が水につかっている！",
+      sceneDesc: "強い雨で排水溝から水があふれ、駅前の低い道路が大きな水たまりのように冠水しています！車が水の中でエンジンが止まり、中の人がドアを開けられず困っています。",
       correctNumber: "119",
-      numberHint: "\u51A0\u6C34\u3057\u305F\u8ECA\u306B\u4EBA\u304C\u9589\u3058\u8FBC\u3081\u3089\u308C\u3066\u52A9\u3051\u304C\u5FC5\u8981\u306A\u3068\u304D\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "冠水した車に人が閉じ込められて助けが必要なときは、消防・救助隊の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5927\u96E8\u3067\u9053\u8DEF\u304C\u51A0\u6C34\u3057\u3001\u8ECA\u306E\u4E2D\u306B\u4EBA\u304C\u53D6\u308A\u6B8B\u3055\u308C\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u99C5\u524D\u306E\u4F4E\u3044\u9053\u8DEF", required: true },
-        { id: "r3", label: "\u30BF\u30A4\u30E4\u304C\u534A\u5206\u4EE5\u4E0A\u6C34\u306B\u3064\u304B\u308A\u3001\u30C9\u30A2\u304C\u958B\u304B\u306A\u3044\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96FB\u8ECA\u306E\u6642\u523B\u8868\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "大雨で道路が冠水し、車の中に人が取り残されている", required: true },
+        { id: "r2", label: "駅前の低い道路", required: true },
+        { id: "r3", label: "タイヤが半分以上水につかり、ドアが開かない様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "電車の時刻表を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6C34\u306B\u3064\u304B\u3063\u305F\u9053\u8DEF\u306B\u306F\u5165\u3089\u305A\u3001\u9AD8\u3044\u5B89\u5168\u306A\u5834\u6240\u304B\u3089119\u756A\u3068\u5927\u4EBA\u306B\u77E5\u3089\u305B\u308B",
+          label: "水につかった道路には入らず、高い安全な場所から119番と大人に知らせる",
           verdict: "safe",
-          feedback: "\u30D0\u30C3\u30C1\u30EA\uFF01\u51A0\u6C34\u3057\u305F\u9053\u8DEF\u306F\u30D5\u30BF\u306E\u958B\u3044\u305F\u5074\u6E9D\u304C\u898B\u3048\u305A\u5371\u967A\u306A\u306E\u3067\u3001\u9AD8\u3044\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\u3002"
+          feedback: "バッチリ！冠水した道路はフタの開いた側溝が見えず危険なので、高い場所から助けを呼ぼう。"
         },
         {
           id: "a2",
-          label: "\u9577\u3050\u3064\u3092\u306F\u3044\u3066\u3044\u308B\u306E\u3067\u6C34\u306E\u4E2D\u3092\u6B69\u3044\u3066\u8ECA\u306E\u30C9\u30A2\u3092\u5F15\u3063\u3071\u308A\u306B\u884C\u304F",
+          label: "長ぐつをはいているので水の中を歩いて車のドアを引っぱりに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u306B\u3054\u3063\u305F\u6C34\u306E\u4E0B\u306B\u306F\u5074\u6E9D\u3084\u30DE\u30F3\u30DB\u30FC\u30EB\u306E\u7A74\u304C\u96A0\u308C\u3066\u3044\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！にごった水の下には側溝やマンホールの穴が隠れていることがあるよ。"
         },
         {
           id: "a3",
-          label: "\u6C34\u306E\u4E2D\u306B\u5165\u3063\u3066\u8ECA\u306E\u3046\u3057\u308D\u304B\u3089\u62BC\u3057\u3066\u52D5\u304B\u3059",
+          label: "水の中に入って車のうしろから押して動かす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6C34\u5727\u3067\u8ECA\u306F\u3068\u3066\u3082\u91CD\u304F\u3001\u8DB3\u3092\u3068\u3089\u308C\u3066\u8EE2\u3076\u5371\u967A\u3082\u3042\u308B\u3088\u3002"
+          feedback: "きけん！水圧で車はとても重く、足をとられて転ぶ危険もあるよ。"
         }
       ],
-      explanation: "\u5927\u96E8\u3067\u51A0\u6C34\u3057\u305F\u9053\u8DEF\u306F\u6DF1\u3055\u3084\u8DB3\u5143\u306E\u7A74\u304C\u308F\u304B\u3089\u305A\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u7D76\u5BFE\u306B\u6C34\u306E\u4E2D\u3078\u5165\u3089\u305A\u3001\u5B89\u5168\u306A\u9AD8\u3044\u5834\u6240\u304B\u3089119\u756A\u3057\u3066\u6551\u52A9\u3092\u5F85\u3061\u307E\u3057\u3087\u3046\u3002"
+      explanation: "大雨で冠水した道路は深さや足元の穴がわからず大変危険です。絶対に水の中へ入らず、安全な高い場所から119番して救助を待ちましょう。"
     },
     {
       id: "wt_night_unlit_bike",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "unlit_bike",
       onlyTimes: ["night"],
-      title: "\u591C\u306E\u6697\u3044\u9053\u3067\u7121\u706F\u706B\u306E\u81EA\u8EE2\u8ECA\u304C\u3075\u3089\u3075\u3089\u66B4\u8D70\u3057\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u591C\u306B\u306A\u3063\u3066\u771F\u3063\u6697\u306A\u4F4F\u5B85\u8857\u306E\u9053\u8DEF\u3092\u3001\u30E9\u30A4\u30C8\u3082\u3064\u3051\u305A\u306B\u731B\u30B9\u30D4\u30FC\u30C9\u3067\u30B8\u30B0\u30B6\u30B0\u8D70\u308B\u81EA\u8EE2\u8ECA\u304C\u3044\u307E\u3059\uFF01\u6B69\u884C\u8005\u3084\u8ECA\u3068\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u5927\u5909\u5371\u967A\u3067\u3059\u3002",
+      title: "夜の暗い道で無灯火の自転車がふらふら暴走している！",
+      sceneDesc: "夜になって真っ暗な住宅街の道路を、ライトもつけずに猛スピードでジグザグ走る自転車がいます！歩行者や車とぶつかりそうで大変危険です。",
       correctNumber: "110",
-      numberHint: "\u5371\u967A\u306A\u904B\u8EE2\u3084\u4EA4\u901A\u30C8\u30E9\u30D6\u30EB\u3092\u53D6\u308A\u3057\u307E\u3063\u3066\u3082\u3089\u3046\u306E\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "危険な運転や交通トラブルを取りしまってもらうのは、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u7121\u706F\u706B\u306E\u81EA\u8EE2\u8ECA\u304C\u731B\u30B9\u30D4\u30FC\u30C9\u3067\u5371\u967A\u306A\u904B\u8EE2\u3092\u3057\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u897F\u306E\u4F4F\u5B85\u8857\u306E\u9053\u8DEF", required: true },
-        { id: "r3", label: "\u6B69\u884C\u8005\u3068\u3076\u3064\u304B\u308A\u305D\u3046\u3067\u5371\u967A\u306A\u72B6\u6CC1", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u81EA\u8EE2\u8ECA\u306E\u30D9\u30EB\u306E\u97F3\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "無灯火の自転車が猛スピードで危険な運転をしている", required: true },
+        { id: "r2", label: "街の南西の住宅街の道路", required: true },
+        { id: "r3", label: "歩行者とぶつかりそうで危険な状況", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "自転車のベルの音色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u9053\u8DEF\u306E\u7AEF\u306E\u5B89\u5168\u306A\u5834\u6240\u3084\u660E\u308B\u3044\u304A\u5E97\u306E\u524D\u306B\u9000\u907F\u3057\u3066\u3001\u5927\u4EBA\u3068\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u308B",
+          label: "道路の端の安全な場所や明るいお店の前に退避して、大人と警察に知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u591C\u306E\u7121\u706F\u706B\u81EA\u8EE2\u8ECA\u306F\u3068\u3066\u3082\u898B\u3048\u306B\u304F\u3044\u306E\u3067\u3001\u307E\u305A\u5B89\u5168\u306A\u660E\u308B\u3044\u5834\u6240\u3078\u9000\u907F\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！夜の無灯火自転車はとても見えにくいので、まず安全な明るい場所へ退避しよう！"
         },
         {
           id: "a2",
-          label: "\u9053\u306E\u771F\u3093\u4E2D\u306B\u7ACB\u3061\u3075\u3055\u304C\u3063\u3066\u300C\u30E9\u30A4\u30C8\u3092\u3064\u3051\u3066\uFF01\u300D\u3068\u6B62\u3081\u308B",
+          label: "道の真ん中に立ちふさがって「ライトをつけて！」と止める",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u304C\u6C17\u3065\u304B\u305A\u305D\u306E\u307E\u307E\u3076\u3064\u304B\u3063\u3066\u304F\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！相手が気づかずそのままぶつかってくる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u8D70\u3063\u3066\u8FFD\u3044\u304B\u3051\u3066\u81EA\u8EE2\u8ECA\u306E\u30CF\u30F3\u30C9\u30EB\u3092\u3064\u304B\u3080",
+          label: "走って追いかけて自転車のハンドルをつかむ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8EE2\u5012\u3057\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！転倒して大けがをするおそれがあるよ。"
         }
       ],
-      explanation: "\u591C\u306E\u7121\u706F\u706B\u81EA\u8EE2\u8ECA\u306F\u8ECA\u3084\u6B69\u884C\u8005\u304B\u3089\u898B\u3048\u305A\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u81EA\u5206\u3082\u5915\u65B9\u301C\u591C\u306F\u5FC5\u305A\u30E9\u30A4\u30C8\u3092\u3064\u3051\u3001\u5371\u967A\u306A\u81EA\u8EE2\u8ECA\u3092\u898B\u305F\u3089\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u3051\u3066\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "夜の無灯火自転車は車や歩行者から見えず大変危険です。自分も夕方〜夜は必ずライトをつけ、危険な自転車を見たら安全な場所へ避けて大人や警察に知らせよう。"
     },
     {
       id: "wt_night_prowler",
       category: "crime",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "dark_prowler",
       onlyTimes: ["night"],
-      title: "\u591C\u306E\u6697\u3044\u4F4F\u5B85\u8857\u3067\u5BB6\u306E\u7A93\u3092\u306E\u305E\u304D\u8FBC\u3080\u4E0D\u5BE9\u306A\u4EBA",
-      sceneDesc: "\u591C\u306B\u306A\u3063\u3066\u660E\u304B\u308A\u304C\u6D88\u3048\u3066\u3044\u308B\u5BB6\u306E\u307E\u308F\u308A\u3092\u3001\u9ED2\u3044\u670D\u3092\u7740\u305F\u4EBA\u304C\u5C0F\u3055\u306A\u61D0\u4E2D\u96FB\u706F\u3067\u7167\u3089\u3057\u306A\u304C\u3089\u3001\u7A93\u306E\u30AB\u30AE\u304C\u958B\u3044\u3066\u3044\u306A\u3044\u304B\u78BA\u304B\u3081\u3066\u3044\u307E\u3059\uFF01",
+      title: "夜の暗い住宅街で家の窓をのぞき込む不審な人",
+      sceneDesc: "夜になって明かりが消えている家のまわりを、黒い服を着た人が小さな懐中電灯で照らしながら、窓のカギが開いていないか確かめています！",
       correctNumber: "110",
-      numberHint: "\u7A7A\u304D\u5DE3\u3084\u4E0D\u5BE9\u306A\u884C\u52D5\u3092\u898B\u304B\u3051\u305F\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "空き巣や不審な行動を見かけたときは、警察の「110番」に通報しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u6697\u3044\u5BB6\u306E\u307E\u308F\u308A\u3092\u61D0\u4E2D\u96FB\u706F\u3067\u7167\u3089\u3057\u3001\u7A93\u3092\u8ABF\u3079\u3066\u3044\u308B\u4E0D\u5BE9\u8005\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u897F\u306E\u4F4F\u5B85\u8857", required: true },
-        { id: "r3", label: "\u9ED2\u3044\u670D\u3092\u7740\u305F1\u4EBA\u304C\u3046\u308D\u3064\u3044\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u305D\u306E\u5BB6\u306E\u8868\u672D\u306E\u6F22\u5B57\u306E\u753B\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "暗い家のまわりを懐中電灯で照らし、窓を調べている不審者がいる", required: true },
+        { id: "r2", label: "街の南西の住宅街", required: true },
+        { id: "r3", label: "黒い服を着た1人がうろついている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "その家の表札の漢字の画数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7D76\u5BFE\u306B\u898B\u3064\u304B\u3089\u306A\u3044\u3088\u3046\u8DDD\u96E2\u3092\u3068\u308A\u3001\u660E\u308B\u3044\u5834\u6240\u3084\u5B89\u5168\u306A\u5BB6\u306E\u4E2D\u304B\u3089110\u756A\u3059\u308B",
+          label: "絶対に見つからないよう距離をとり、明るい場所や安全な家の中から110番する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u591C\u306E\u4E0D\u5BE9\u8005\u306B\u306F\u8FD1\u3065\u304B\u305A\u3001\u660E\u308B\u3044\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8B66\u5BDF\u306B\u307E\u304B\u305B\u3088\u3046\uFF01"
+          feedback: "大正解！夜の不審者には近づかず、明るい安全な場所から警察にまかせよう！"
         },
         {
           id: "a2",
-          label: "\u8FD1\u304F\u307E\u3067\u884C\u3063\u3066\u300C\u3069\u306A\u305F\u3067\u3059\u304B\uFF1F\u300D\u3068\u5927\u58F0\u3067\u8A71\u3057\u304B\u3051\u308B",
+          label: "近くまで行って「どなたですか？」と大声で話しかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u76F8\u624B\u304C\u9006\u4E0A\u3057\u3066\u8972\u3063\u3066\u304F\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！相手が逆上して襲ってくる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u3053\u3063\u305D\u308A\u5F8C\u308D\u3092\u3064\u3051\u3066\u9854\u3092\u30B9\u30DE\u30DB\u3067\u64AE\u308D\u3046\u3068\u3059\u308B",
+          label: "こっそり後ろをつけて顔をスマホで撮ろうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6697\u3044\u591C\u9053\u3067\u8FD1\u3065\u304F\u306E\u306F\u3068\u3066\u3082\u5371\u967A\u3002\u9060\u304F\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u901A\u5831\u3057\u3088\u3046\u3002"
+          feedback: "きけん！暗い夜道で近づくのはとても危険。遠くの安全な場所から通報しよう。"
         }
       ],
-      explanation: "\u591C\u306E\u4F4F\u5B85\u8857\u3067\u7559\u5B88\u306E\u5BB6\u306E\u7A93\u3084\u7384\u95A2\u3092\u8ABF\u3079\u308B\u4E0D\u5BE9\u8005\u3092\u898B\u305F\u3089\u3001\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u7279\u5FB4\u3068\u5834\u6240\u3092110\u756A\u3067\u4F1D\u3048\u307E\u3057\u3087\u3046\u3002"
+      explanation: "夜の住宅街で留守の家の窓や玄関を調べる不審者を見たら、絶対に近づかず、安全な場所から特徴と場所を110番で伝えましょう。"
     },
     {
       id: "wt_night_lamp_hazard",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "night_streetlamp_out",
       onlyTimes: ["night"],
-      title: "\u591C\u306E\u901A\u5B66\u8DEF\u3067\u8857\u706F\u304C\u6D88\u3048\u3001\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u304C\u5012\u308C\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5B66\u6821\u306E\u524D\u306E\u9053\u3067\u8857\u706F\u304C\u30C1\u30AB\u30C1\u30AB\u3057\u3066\u6D88\u3048\u3066\u771F\u3063\u6697\u306B\u306A\u3063\u3066\u3044\u307E\u3059\uFF01\u3057\u304B\u3082\u3059\u3050\u4E0B\u306B\u5012\u308C\u305F\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u304C\u9053\u3092\u3075\u3055\u3044\u3067\u3044\u3066\u3001\u901A\u308B\u4EBA\u3084\u81EA\u8EE2\u8ECA\u304C\u3064\u307E\u305A\u304D\u305D\u3046\u3067\u3059\u3002",
+      title: "夜の通学路で街灯が消え、ガードレールが倒れている！",
+      sceneDesc: "学校の前の道で街灯がチカチカして消えて真っ暗になっています！しかもすぐ下に倒れたガードレールが道をふさいでいて、通る人や自転車がつまずきそうです。",
       correctNumber: "110",
-      numberHint: "\u9053\u8DEF\u306E\u5371\u967A\u306A\u969C\u5BB3\u7269\u3067\u901A\u884C\u304C\u5371\u306A\u3044\u3068\u304D\u306F\u3001\u5B89\u5168\u78BA\u4FDD\u306E\u305F\u3081\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "道路の危険な障害物で通行が危ないときは、安全確保のため警察の「110番」に知らせよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u8857\u706F\u304C\u6D88\u3048\u3066\u771F\u3063\u6697\u306A\u9053\u306B\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u304C\u5012\u308C\u3066\u5371\u967A", required: true },
-        { id: "r2", label: "\u5B66\u6821\u306E\u524D\u3092\u901A\u308B\u9053\u8DEF", required: true },
-        { id: "r3", label: "\u6697\u304F\u3066\u898B\u3048\u305A\u3001\u4EBA\u3084\u81EA\u8EE2\u8ECA\u304C\u3076\u3064\u304B\u308A\u305D\u3046", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5B66\u6821\u306E\u30C1\u30E3\u30A4\u30E0\u306E\u97F3\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "街灯が消えて真っ暗な道にガードレールが倒れて危険", required: true },
+        { id: "r2", label: "学校の前を通る道路", required: true },
+        { id: "r3", label: "暗くて見えず、人や自転車がぶつかりそう", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "学校のチャイムの音を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6697\u3044\u5834\u6240\u306B\u306F\u8FD1\u3065\u304B\u305A\u3001\u660E\u308B\u3044\u6B69\u9053\u304B\u3089110\u756A\u3057\u3066\u5468\u308A\u306E\u5927\u4EBA\u306B\u3082\u77E5\u3089\u305B\u308B",
+          label: "暗い場所には近づかず、明るい歩道から110番して周りの大人にも知らせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u6697\u304C\u308A\u306E\u9053\u8DEF\u306B\u306F\u98DB\u3073\u51FA\u3055\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8B66\u5BDF\u306B\u5B89\u5168\u78BA\u4FDD\u3092\u304A\u9858\u3044\u3057\u3088\u3046\u3002"
+          feedback: "正解！暗がりの道路には飛び出さず、安全な場所から警察に安全確保をお願いしよう。"
         },
         {
           id: "a2",
-          label: "\u6697\u3044\u9053\u8DEF\u306B\u5165\u3063\u3066\u81EA\u5206\u3067\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u3092\u6301\u3061\u4E0A\u3052\u3066\u76F4\u3059",
+          label: "暗い道路に入って自分でガードレールを持ち上げて直す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u91CD\u304F\u3066\u3051\u304C\u3092\u3059\u308B\u3046\u3048\u3001\u6697\u304F\u3066\u8ECA\u304B\u3089\u898B\u3048\u305A\u306F\u306D\u3089\u308C\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！重くてけがをするうえ、暗くて車から見えずはねられる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u96FB\u67F1\u3092\u305F\u305F\u3044\u3066\u8857\u706F\u304C\u3064\u304F\u304B\u305F\u3081\u3059",
+          label: "電柱をたたいて街灯がつくかためす",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6545\u969C\u3057\u305F\u96FB\u67F1\u3084\u8857\u706F\u306B\u3055\u308F\u308B\u3068\u611F\u96FB\u306E\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！故障した電柱や街灯にさわると感電のおそれがあるよ。"
         }
       ],
-      explanation: "\u591C\u306B\u8857\u706F\u304C\u6D88\u3048\u3066\u9053\u8DEF\u306B\u969C\u5BB3\u7269\u304C\u3042\u308B\u3068\u3001\u6B69\u884C\u8005\u3082\u8ECA\u3082\u6C17\u3065\u304D\u306B\u304F\u304F\u4E8B\u6545\u306E\u3082\u3068\u306B\u306A\u308A\u307E\u3059\u3002\u3055\u308F\u3089\u305A\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u8B66\u5BDF\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "夜に街灯が消えて道路に障害物があると、歩行者も車も気づきにくく事故のもとになります。さわらず安全な場所から警察へ連絡しましょう。"
     },
     {
       id: "wt_evening_lost_child",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "evening_lost_child",
       onlyTimes: ["evening"],
-      title: "\u5915\u66AE\u308C\u306E\u516C\u5712\u3067\u3072\u3068\u308A\u6CE3\u3044\u3066\u3044\u308B\u5C0F\u3055\u306A\u5B50\u3069\u3082",
-      sceneDesc: "\u5915\u713C\u3051\u3067\u3060\u3093\u3060\u3093\u6697\u304F\u306A\u3063\u3066\u304D\u305F\u516C\u5712\u306B\u3001\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u3072\u3068\u308A\u307C\u3063\u3061\u3067\u30E9\u30F3\u30C9\u30BB\u30EB\u3092\u80CC\u8CA0\u3063\u305F\u307E\u307E\u6CE3\u3044\u3066\u3044\u307E\u3059\u3002\u300C\u304A\u3046\u3061\u304C\u308F\u304B\u3089\u306A\u3044\u2026\u300D\u3068\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50\u3067\u3059\u3002",
+      title: "夕暮れの公園でひとり泣いている小さな子ども",
+      sceneDesc: "夕焼けでだんだん暗くなってきた公園に、小さな子どもがひとりぼっちでランドセルを背負ったまま泣いています。「おうちがわからない…」と困っている様子です。",
       correctNumber: "110",
-      numberHint: "\u8FF7\u5B50\u306B\u306A\u3063\u3066\u4FDD\u8B77\u304C\u5FC5\u8981\u306A\u5B50\u3069\u3082\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u76F8\u8AC7\u30FB\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "迷子になって保護が必要な子どもを見つけたときは、警察の「110番」に相談・通報しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5915\u65B9\u306E\u516C\u5712\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u8FF7\u5B50\u306B\u306A\u3063\u3066\u6CE3\u3044\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u5074\u306B\u3042\u308B\u516C\u5712\u306E\u30D9\u30F3\u30C1\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u3044\u304C\u3001\u3072\u3068\u308A\u3067\u5BB6\u304C\u308F\u304B\u3089\u305A\u56F0\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306E\u3059\u3079\u308A\u53F0\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "夕方の公園で小さな子どもが迷子になって泣いている", required: true },
+        { id: "r2", label: "街の南側にある公園のベンチ付近", required: true },
+        { id: "r3", label: "けがはないが、ひとりで家がわからず困っている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園のすべり台の色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u660E\u308B\u3044\u5834\u6240\u3067\u4ED8\u304D\u6DFB\u3044\u3001\u8B66\u5BDF\u5B98\u304C\u6765\u308B\u307E\u3067\u5B89\u5FC3\u3055\u305B\u3066\u5F85\u3064",
+          label: "近くの大人と一緒に明るい場所で付き添い、警察官が来るまで安心させて待つ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5915\u65B9\u306F\u3059\u3050\u306B\u6697\u304F\u306A\u308B\u304B\u3089\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u8B66\u5BDF\u3092\u5F85\u3068\u3046\u306D\u3002"
+          feedback: "大正解！夕方はすぐに暗くなるから、大人と一緒に安全な場所で警察を待とうね。"
         },
         {
           id: "a2",
-          label: "\u5B50\u3069\u3082\u3060\u3051\u3067\u5BB6\u3092\u63A2\u3057\u3066\u3042\u3052\u3088\u3046\u3068\u3001\u6697\u3044\u88CF\u9053\u3078\u6B69\u3044\u3066\u884C\u304F",
+          label: "子どもだけで家を探してあげようと、暗い裏道へ歩いて行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5915\u65B9\u304B\u3089\u591C\u306B\u304B\u3051\u3066\u5B50\u3069\u3082\u3060\u3051\u3067\u6B69\u304D\u56DE\u308B\u3068\u3001\u3055\u3089\u306B\u8FF7\u3063\u305F\u308A\u5371\u967A\u306B\u906D\u3046\u3088\u3002"
+          feedback: "きけん！夕方から夜にかけて子どもだけで歩き回ると、さらに迷ったり危険に遭うよ。"
         },
         {
           id: "a3",
-          label: "\u300C\u305D\u306E\u3046\u3061\u304A\u8FCE\u3048\u304C\u6765\u308B\u3088\u300D\u3068\u8A00\u3063\u3066\u305D\u306E\u307E\u307E\u5E30\u3063\u3066\u3057\u307E\u3046",
+          label: "「そのうちお迎えが来るよ」と言ってそのまま帰ってしまう",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6697\u304F\u306A\u308B\u516C\u5712\u306B\u5C0F\u3055\u306A\u5B50\u3069\u3082\u3092\u3072\u3068\u308A\u3067\u6B8B\u3057\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "きけん！暗くなる公園に小さな子どもをひとりで残してはいけないよ。"
         }
       ],
-      explanation: "\u5915\u65B9\u306F\u3042\u3063\u3068\u3044\u3046\u9593\u306B\u6697\u304F\u306A\u308A\u307E\u3059\u3002\u8FF7\u5B50\u306E\u5B50\u3069\u3082\u3092\u898B\u3064\u3051\u305F\u3089\u3072\u3068\u308A\u306B\u305B\u305A\u3001\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5168\u306A\u5834\u6240\u3067\u8B66\u5BDF\u306B\u5F15\u304D\u7D99\u304E\u307E\u3057\u3087\u3046\u3002"
+      explanation: "夕方はあっという間に暗くなります。迷子の子どもを見つけたらひとりにせず、近くの大人と一緒に安全な場所で警察に引き継ぎましょう。"
     },
     {
       id: "wt_evening_elderly",
       category: "comprehensive",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "wandering_elderly",
       onlyTimes: ["evening"],
-      title: "\u5915\u66AE\u308C\u306E\u5546\u5E97\u8857\u3067\u5E30\u308A\u9053\u304C\u308F\u304B\u3089\u306A\u304F\u306A\u3063\u305F\u304A\u5E74\u5BC4\u308A",
-      sceneDesc: "\u5915\u65B9\u3067\u8584\u6697\u304F\u306A\u3063\u3066\u304D\u305F\u5546\u5E97\u8857\u306E\u306F\u3057\u3067\u3001\u304A\u5E74\u5BC4\u308A\u304C\u300C\u3042\u308C\u3001\u5BB6\u306F\u3069\u3063\u3061\u3060\u3063\u305F\u304B\u306A\u2026\u300D\u3068\u4F55\u5EA6\u3082\u540C\u3058\u9053\u3092\u5F80\u5FA9\u3057\u3066\u4E0D\u5B89\u305D\u3046\u306B\u7ACB\u3061\u6B62\u307E\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "夕暮れの商店街で帰り道がわからなくなったお年寄り",
+      sceneDesc: "夕方で薄暗くなってきた商店街のはしで、お年寄りが「あれ、家はどっちだったかな…」と何度も同じ道を往復して不安そうに立ち止まっています。",
       correctNumber: "110",
-      numberHint: "\u9053\u306B\u8FF7\u3063\u3066\u4FDD\u8B77\u304C\u5FC5\u8981\u306A\u304A\u5E74\u5BC4\u308A\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u306B\u9023\u7D61\u3057\u3088\u3046\uFF01",
+      numberHint: "道に迷って保護が必要なお年寄りを見つけたときは、警察の「110番」に連絡しよう！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u5E30\u308A\u9053\u304C\u308F\u304B\u3089\u305A\u56F0\u3063\u3066\u3044\u308B\u304A\u5E74\u5BC4\u308A\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u5165\u308A\u53E3\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u3055\u305D\u3046\u3060\u304C\u3001\u5915\u65B9\u3067\u6697\u304F\u306A\u308A\u4E0D\u5B89\u305D\u3046\u306B\u3057\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5546\u5E97\u8857\u306E\u7279\u58F2\u30BB\u30FC\u30EB\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "帰り道がわからず困っているお年寄りがいる", required: true },
+        { id: "r2", label: "商店街の入り口付近", required: true },
+        { id: "r3", label: "けがはなさそうだが、夕方で暗くなり不安そうにしている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "商店街の特売セールの値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u304A\u5E97\u306E\u4EBA\u306B\u58F0\u3092\u304B\u3051\u3066\u4E00\u7DD2\u306B\u660E\u308B\u3044\u5E97\u5148\u3067\u4F11\u3093\u3067\u3082\u3089\u3044\u3001\u8B66\u5BDF\u306E\u5230\u7740\u3092\u5F85\u3064",
+          label: "お店の人に声をかけて一緒に明るい店先で休んでもらい、警察の到着を待つ",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\u5BFE\u5FDC\uFF01\u5927\u4EBA\u3084\u304A\u5E97\u306E\u4EBA\u3068\u5354\u529B\u3057\u3066\u3001\u5B89\u5168\u3067\u660E\u308B\u3044\u5834\u6240\u3067\u5F85\u3066\u3070\u5B89\u5FC3\u3060\u306D\u3002"
+          feedback: "すばらしい対応！大人やお店の人と協力して、安全で明るい場所で待てば安心だね。"
         },
         {
           id: "a2",
-          label: "\u6697\u304F\u306A\u308A\u59CB\u3081\u305F\u8ECA\u9053\u306E\u305D\u3070\u3092\u3072\u3068\u308A\u3067\u6848\u5185\u3057\u3066\u6B69\u304F",
+          label: "暗くなり始めた車道のそばをひとりで案内して歩く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5915\u65B9\u306F\u8ECA\u304B\u3089\u6B69\u884C\u8005\u304C\u898B\u3048\u306B\u304F\u304F\u3001\u4E8B\u6545\u306E\u5371\u967A\u304C\u9AD8\u307E\u308B\u3088\u3002"
+          feedback: "きけん！夕方は車から歩行者が見えにくく、事故の危険が高まるよ。"
         },
         {
           id: "a3",
-          label: "\u5C11\u3057\u69D8\u5B50\u3092\u898B\u3066\u305D\u306E\u307E\u307E\u901A\u308A\u3059\u304E\u308B",
+          label: "少し様子を見てそのまま通りすぎる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u591C\u306B\u306A\u308B\u3068\u3055\u3089\u306B\u5371\u967A\u304C\u5897\u3048\u308B\u306E\u3067\u3001\u65E9\u3081\u306B\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+          feedback: "きけん！夜になるとさらに危険が増えるので、早めに大人や警察に知らせよう。"
         }
       ],
-      explanation: "\u5915\u66AE\u308C\u6642\u306B\u9053\u306B\u8FF7\u3063\u3066\u3044\u308B\u304A\u5E74\u5BC4\u308A\u3092\u898B\u304B\u3051\u305F\u3089\u3001\u304A\u5E97\u306E\u4EBA\u306A\u3069\u8FD1\u304F\u306E\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u58F0\u3092\u304B\u3051\u3001\u5B89\u5168\u306B\u4FDD\u8B77\u3067\u304D\u308B\u3088\u3046\u8B66\u5BDF\u3078\u9023\u7D61\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "夕暮れ時に道に迷っているお年寄りを見かけたら、お店の人など近くの大人と一緒に声をかけ、安全に保護できるよう警察へ連絡しましょう。"
     },
     {
       id: "wt_morning_school_cross",
       category: "traffic",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "reckless_car",
       onlyTimes: ["morning"],
-      title: "\u671D\u306E\u901A\u5B66\u8DEF\u3067\u4FE1\u53F7\u7121\u8996\u306E\u8ECA\u304C\u66B4\u8D70\u3057\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u671D\u306E\u901A\u5B66\u6642\u9593\u5E2F\u306B\u3001\u8D64\u4FE1\u53F7\u3092\u7121\u8996\u3057\u3066\u30B9\u30D4\u30FC\u30C9\u3092\u51FA\u3057\u305F\u8ECA\u304C\u4EA4\u5DEE\u70B9\u3078\u7A81\u3063\u8FBC\u307F\u3001\u6A2A\u65AD\u6B69\u9053\u306E\u8FD1\u304F\u3067\u6025\u30D6\u30EC\u30FC\u30AD\u3092\u304B\u3051\u306A\u304C\u3089\u30B8\u30B0\u30B6\u30B0\u8D70\u3063\u3066\u3044\u307E\u3059\uFF01",
+      title: "朝の通学路で信号無視の車が暴走している！",
+      sceneDesc: "朝の通学時間帯に、赤信号を無視してスピードを出した車が交差点へ突っ込み、横断歩道の近くで急ブレーキをかけながらジグザグ走っています！",
       correctNumber: "110",
-      numberHint: "\u4FE1\u53F7\u7121\u8996\u3084\u5371\u967A\u306A\u66B4\u8D70\u8ECA\u3092\u898B\u3064\u3051\u305F\u3068\u304D\u306F\u3001\u3059\u3050\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "信号無視や危険な暴走車を見つけたときは、すぐ警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u4FE1\u53F7\u7121\u8996\u3092\u3057\u3066\u5371\u967A\u306A\u904B\u8EE2\u3092\u3057\u3066\u3044\u308B\u8ECA\u304C\u3042\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u592E\u306E\u4EA4\u5DEE\u70B9\uFF08\u901A\u5B66\u8DEF\uFF09", required: true },
-        { id: "r3", label: "\u8ECA\u306E\u8272\u3084\u5411\u304B\u3063\u305F\u65B9\u5411\u3001\u307E\u3060\u3051\u304C\u4EBA\u306F\u3044\u306A\u3044\u3053\u3068", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4ECA\u65E5\u306E\u7D66\u98DF\u306E\u30E1\u30CB\u30E5\u30FC\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "信号無視をして危険な運転をしている車がある", required: true },
+        { id: "r2", label: "街の中央の交差点（通学路）", required: true },
+        { id: "r3", label: "車の色や向かった方向、まだけが人はいないこと", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "今日の給食のメニューを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6A2A\u65AD\u6B69\u9053\u304B\u3089\u4E0B\u304C\u3063\u3066\u30AC\u30FC\u30C9\u30EC\u30FC\u30EB\u306E\u5185\u5074\u306B\u5165\u308A\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u300C\u5371\u306A\u3044\uFF01\u300D\u3068\u77E5\u3089\u305B\u308B",
+          label: "横断歩道から下がってガードレールの内側に入り、周りの人にも「危ない！」と知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u307E\u305A\u306F\u8ECA\u304B\u3089\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u3078\u4E0B\u304C\u308A\u3001\u8B66\u5BDF\u306B\u3059\u3050\u901A\u5831\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！まずは車から離れた安全な場所へ下がり、警察にすぐ通報しよう！"
         },
         {
           id: "a2",
-          label: "\u8ECA\u306E\u30CA\u30F3\u30D0\u30FC\u3092\u8AAD\u3080\u305F\u3081\u3001\u8ECA\u9053\u3078\u8FD1\u3065\u3044\u3066\u8FFD\u3044\u304B\u3051\u308B",
+          label: "車のナンバーを読むため、車道へ近づいて追いかける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u66B4\u8D70\u8ECA\u306B\u8FD1\u3065\u304F\u3068\u5DFB\u304D\u8FBC\u307E\u308C\u3066\u5927\u3051\u304C\u3092\u3059\u308B\u3088\u3002"
+          feedback: "きけん！暴走車に近づくと巻き込まれて大けがをするよ。"
         },
         {
           id: "a3",
-          label: "\u9752\u4FE1\u53F7\u3060\u304B\u3089\u3068\u6C17\u306B\u305B\u305A\u305D\u306E\u307E\u307E\u6A2A\u65AD\u6B69\u9053\u3092\u6E21\u308B",
+          label: "青信号だからと気にせずそのまま横断歩道を渡る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u9752\u4FE1\u53F7\u3067\u3082\u5371\u967A\u306A\u8ECA\u304C\u6765\u3066\u3044\u308B\u3068\u304D\u306F\u6B62\u307E\u3063\u3066\u5B89\u5168\u3092\u78BA\u304B\u3081\u3088\u3046\u3002"
+          feedback: "きけん！青信号でも危険な車が来ているときは止まって安全を確かめよう。"
         }
       ],
-      explanation: "\u671D\u306E\u901A\u5B66\u6642\u9593\u306F\u6025\u3050\u8ECA\u3082\u591A\u304F\u306A\u308A\u307E\u3059\u3002\u9752\u4FE1\u53F7\u3067\u3082\u5DE6\u53F3\u3092\u3088\u304F\u78BA\u8A8D\u3057\u3001\u5371\u967A\u306A\u8ECA\u3092\u898B\u305F\u3089\u3059\u3050\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3066110\u756A\u3057\u307E\u3057\u3087\u3046\u3002"
+      explanation: "朝の通学時間は急ぐ車も多くなります。青信号でも左右をよく確認し、危険な車を見たらすぐ安全な場所へ避難して110番しましょう。"
     },
     {
       id: "wt_morning_collapse",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "collapsed_person",
       onlyTimes: ["morning"],
-      title: "\u671D\u306E\u516C\u5712\u3067\u30B8\u30E7\u30AE\u30F3\u30B0\u4E2D\u306E\u4EBA\u304C\u6025\u306B\u5012\u308C\u305F\uFF01",
-      sceneDesc: "\u671D\u306E\u516C\u5712\u306E\u904A\u6B69\u9053\u3067\u3001\u30B8\u30E7\u30AE\u30F3\u30B0\u3092\u3057\u3066\u3044\u305F\u4EBA\u304C\u6025\u306B\u80F8\u3092\u62BC\u3055\u3048\u3066\u3046\u305A\u304F\u307E\u308A\u3001\u305D\u306E\u307E\u307E\u5730\u9762\u306B\u5012\u308C\u3066\u3057\u307E\u3044\u307E\u3057\u305F\uFF01\u547C\u3073\u304B\u3051\u3066\u3082\u8FD4\u4E8B\u304C\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "朝の公園でジョギング中の人が急に倒れた！",
+      sceneDesc: "朝の公園の遊歩道で、ジョギングをしていた人が急に胸を押さえてうずくまり、そのまま地面に倒れてしまいました！呼びかけても返事がありません。",
       correctNumber: "119",
-      numberHint: "\u6025\u306B\u5012\u308C\u3066\u53CD\u5FDC\u304C\u306A\u3044\u6025\u75C5\u4EBA\u3092\u898B\u305F\u3089\u3001\u3059\u3050\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "急に倒れて反応がない急病人を見たら、すぐ救急車の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30B8\u30E7\u30AE\u30F3\u30B0\u4E2D\u306E\u4EBA\u304C\u6025\u306B\u5012\u308C\u3066\u610F\u8B58\u304C\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u5074\u306B\u3042\u308B\u516C\u5712\u306E\u904A\u6B69\u9053", required: true },
-        { id: "r3", label: "\u547C\u3073\u304B\u3051\u3066\u3082\u8FD4\u4E8B\u304C\u306A\u3044\u72B6\u614B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u516C\u5712\u306B\u54B2\u3044\u3066\u3044\u308B\u82B1\u306E\u540D\u524D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ジョギング中の人が急に倒れて意識がない", required: true },
+        { id: "r2", label: "街の南側にある公園の遊歩道", required: true },
+        { id: "r3", label: "呼びかけても返事がない状態", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "公園に咲いている花の名前を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u5927\u58F0\u3067\u5468\u308A\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001AED\u3084\u6551\u6025\u8ECA\u306E\u8A98\u5C0E\u3092\u624B\u4F1D\u3046",
+          label: "すぐ大声で周りの大人を呼び、AEDや救急車の誘導を手伝う",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF011\u52061\u79D2\u304C\u5927\u5207\u306A\u306E\u3067\u3001\u5927\u4EBA\u3092\u547C\u3093\u3067119\u756A\u3068AED\u306E\u624B\u914D\u3092\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！1分1秒が大切なので、大人を呼んで119番とAEDの手配をしよう！"
         },
         {
           id: "a2",
-          label: "\u75B2\u308C\u3066\u3044\u308B\u3060\u3051\u3068\u601D\u3044\u3001\u6C34\u3092\u98F2\u307E\u305B\u3088\u3046\u3068\u3059\u308B",
+          label: "疲れているだけと思い、水を飲ませようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u610F\u8B58\u304C\u306A\u3044\u4EBA\u306B\u6C34\u3092\u98F2\u307E\u305B\u308B\u3068\u306E\u3069\u306B\u3064\u307E\u3063\u3066\u5927\u5909\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！意識がない人に水を飲ませるとのどにつまって大変危険だよ。"
         },
         {
           id: "a3",
-          label: "\u30D9\u30F3\u30C1\u307E\u3067\u3072\u3068\u308A\u3067\u5F15\u304D\u305A\u3063\u3066\u904B\u307C\u3046\u3068\u3059\u308B",
+          label: "ベンチまでひとりで引きずって運ぼうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5012\u308C\u305F\u4EBA\u3092\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u3001\u3059\u3050\u5927\u4EBA\u3068\u6551\u6025\u8ECA\u3092\u547C\u307C\u3046\u3002"
+          feedback: "きけん！倒れた人を無理に動かさず、すぐ大人と救急車を呼ぼう。"
         }
       ],
-      explanation: "\u6025\u306B\u5012\u308C\u3066\u53CD\u5FDC\u304C\u306A\u3044\u3068\u304D\u306F\u547D\u306B\u304B\u304B\u308F\u308B\u7DCA\u6025\u4E8B\u614B\u3067\u3059\u3002\u3059\u3050\u306B119\u756A\u3057\u3001\u5927\u58F0\u3067\u5927\u4EBA\u3092\u547C\u3093\u3067AED\u3084\u5FDC\u6025\u624B\u5F53\u306B\u3064\u306A\u3052\u307E\u3057\u3087\u3046\u3002"
+      explanation: "急に倒れて反応がないときは命にかかわる緊急事態です。すぐに119番し、大声で大人を呼んでAEDや応急手当につなげましょう。"
     }
   ];
 
@@ -5036,593 +5036,593 @@
     {
       id: "season_spring_hanami_fire",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "spring_hanami_fire",
       onlySeasons: ["spring"],
-      title: "\u304A\u82B1\u898B\u306E\u30B3\u30F3\u30ED\u304B\u3089\u67AF\u308C\u8349\u306B\u706B\u304C\u71C3\u3048\u79FB\u3063\u305F\uFF01",
-      sceneDesc: "\u6625\u306E\u5F37\u3044\u98A8\u306B\u5439\u304B\u308C\u3066\u3001\u304A\u82B1\u898B\u3067\u4F7F\u3063\u3066\u3044\u305F\u30B3\u30F3\u30ED\u306E\u706B\u306E\u7C89\u304C\u8FD1\u304F\u306E\u67AF\u308C\u8349\u306B\u98DB\u3073\u706B\u3057\u3001\u30AA\u30EC\u30F3\u30B8\u8272\u306E\u708E\u3068\u7159\u304C\u5E83\u304C\u308A\u59CB\u3081\u3066\u3044\u307E\u3059\uFF01",
+      title: "お花見のコンロから枯れ草に火が燃え移った！",
+      sceneDesc: "春の強い風に吹かれて、お花見で使っていたコンロの火の粉が近くの枯れ草に飛び火し、オレンジ色の炎と煙が広がり始めています！",
       correctNumber: "119",
-      numberHint: "\u706B\u304C\u5E83\u304C\u3063\u3066\u706B\u4E8B\u306B\u306A\u308A\u305D\u3046\u306A\u3068\u304D\u306F\u3001\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "火が広がって火事になりそうなときは、すぐ消防の「119番」に通報しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u304A\u82B1\u898B\u306E\u30B3\u30F3\u30ED\u304B\u3089\u67AF\u308C\u8349\u306B\u706B\u304C\u71C3\u3048\u79FB\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u5074\u306B\u3042\u308B\u516C\u5712\u306E\u685C\u306E\u6728\u306E\u4E0B", required: true },
-        { id: "r3", label: "\u98A8\u306B\u3042\u304A\u3089\u308C\u3066\u708E\u3068\u7159\u304C\u5E83\u304C\u308A\u305D\u3046\u3001\u3051\u304C\u4EBA\u306F\u307E\u3060\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304A\u82B1\u898B\u306E\u304A\u5F01\u5F53\u306E\u304A\u304B\u305A\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "お花見のコンロから枯れ草に火が燃え移っている", required: true },
+        { id: "r2", label: "街の南側にある公園の桜の木の下", required: true },
+        { id: "r3", label: "風にあおられて炎と煙が広がりそう、けが人はまだいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "お花見のお弁当のおかずを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u98A8\u4E0A\uFF08\u7159\u306E\u6765\u306A\u3044\u65B9\uFF09\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u5468\u308A\u306E\u4EBA\u306B\u3082\u300C\u706B\u4E8B\u3060\uFF01\u300D\u3068\u77E5\u3089\u305B\u308B",
+          label: "風上（煙の来ない方）の安全な場所へ離れ、周りの人にも「火事だ！」と知らせる",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u6625\u306F\u98A8\u304C\u5F37\u304F\u3066\u706B\u304C\u5E83\u304C\u308A\u3084\u3059\u3044\u304B\u3089\u3001\u307E\u305A\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3057\u3066\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！春は風が強くて火が広がりやすいから、まず安全な場所へ避難して助けを呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u81EA\u5206\u306E\u4E0A\u7740\u3067\u71C3\u3048\u3066\u3044\u308B\u67AF\u308C\u8349\u3092\u305F\u305F\u3044\u3066\u6D88\u305D\u3046\u3068\u3059\u308B",
+          label: "自分の上着で燃えている枯れ草をたたいて消そうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u670D\u306B\u706B\u304C\u71C3\u3048\u79FB\u3063\u305F\u308A\u3001\u7159\u3092\u5438\u3044\u8FBC\u3093\u3067\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！服に火が燃え移ったり、煙を吸い込んでしまうおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u685C\u306E\u6728\u306E\u4E0B\u306B\u3068\u3069\u307E\u3063\u3066\u706B\u304C\u6D88\u3048\u308B\u307E\u3067\u898B\u5B88\u308B",
+          label: "桜の木の下にとどまって火が消えるまで見守る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u98A8\u5411\u304D\u304C\u5909\u308F\u308B\u3068\u6025\u306B\u708E\u3084\u7159\u304C\u8FD1\u3065\u3044\u3066\u304F\u308B\u3053\u3068\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！風向きが変わると急に炎や煙が近づいてくることがあるよ。"
         }
       ],
-      explanation: "\u6625\u306F\u7A7A\u6C17\u304C\u4E7E\u71E5\u3057\u3066\u98A8\u304C\u5F37\u3044\u65E5\u304C\u591A\u304F\u3001\u5C0F\u3055\u306A\u706B\u306E\u7C89\u3067\u3082\u67AF\u308C\u8349\u3078\u4E00\u6C17\u306B\u71C3\u3048\u5E83\u304C\u308A\u307E\u3059\u3002\u706B\u4E8B\u3092\u898B\u3064\u3051\u305F\u3089\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050119\u756A\u3068\u5468\u308A\u306E\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "春は空気が乾燥して風が強い日が多く、小さな火の粉でも枯れ草へ一気に燃え広がります。火事を見つけたら近づかず、すぐ119番と周りの大人に知らせよう。"
     },
     {
       id: "season_spring_bee_sting",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "spring_bee_sting",
       onlySeasons: ["spring"],
-      title: "\u6625\u306E\u516C\u5712\u3067\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u82E6\u3057\u305D\u3046\u306B\u5012\u308C\u305F\u4EBA",
-      sceneDesc: "\u82B1\u58C7\u306E\u8FD1\u304F\u3067\u30CF\u30C1\u306B\u523A\u3055\u308C\u305F\u4EBA\u304C\u3001\u6025\u306B\u9854\u304C\u8D64\u304F\u816B\u308C\u3066\u606F\u82E6\u3057\u305D\u3046\u306B\u3057\u3083\u304C\u307F\u8FBC\u307F\u3001\u305D\u306E\u307E\u307E\u5730\u9762\u306B\u3050\u3063\u305F\u308A\u5012\u308C\u3066\u3057\u307E\u3044\u307E\u3057\u305F\uFF01",
+      title: "春の公園でハチに刺されて苦しそうに倒れた人",
+      sceneDesc: "花壇の近くでハチに刺された人が、急に顔が赤く腫れて息苦しそうにしゃがみ込み、そのまま地面にぐったり倒れてしまいました！",
       correctNumber: "119",
-      numberHint: "\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u606F\u82E6\u3057\u304F\u306A\u3063\u305F\u308A\u5012\u308C\u305F\u308A\u3057\u305F\u3068\u304D\u306F\u3001\u547D\u306B\u304B\u304B\u308F\u308B\u304B\u3089\u3059\u3050\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "ハチに刺されて息苦しくなったり倒れたりしたときは、命にかかわるからすぐ救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30CF\u30C1\u306B\u523A\u3055\u308C\u305F\u4EBA\u304C\u606F\u82E6\u3057\u305D\u3046\u306B\u5012\u308C\u3066\u3057\u307E\u3063\u305F", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u82B1\u58C7\u306E\u8FD1\u304F", required: true },
-        { id: "r3", label: "\u9854\u304C\u8D64\u304F\u306A\u308A\u3001\u3050\u3063\u305F\u308A\u3057\u3066\u82E6\u3057\u305D\u3046\u306A\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u82B1\u58C7\u306B\u54B2\u3044\u3066\u3044\u308B\u30C1\u30E5\u30FC\u30EA\u30C3\u30D7\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ハチに刺された人が息苦しそうに倒れてしまった", required: true },
+        { id: "r2", label: "公園の花壇の近く", required: true },
+        { id: "r3", label: "顔が赤くなり、ぐったりして苦しそうな様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "花壇に咲いているチューリップの色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u30CF\u30C1\u304C\u3044\u306A\u3044\u304B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u5927\u58F0\u3067\u5927\u4EBA\u3092\u547C\u3073\u3001\u6551\u6025\u8ECA\u304C\u6765\u3084\u3059\u3044\u3088\u3046\u306B\u6848\u5185\u3059\u308B",
+          label: "ハチがいないか気をつけながら大声で大人を呼び、救急車が来やすいように案内する",
           verdict: "safe",
-          feedback: "\u30D0\u30C3\u30C1\u30EA\uFF01\u30CF\u30C1\u306B\u523A\u3055\u308C\u3066\u4F53\u8ABF\u304C\u6025\u5909\u3057\u305F\u3068\u304D\u306F1\u52061\u79D2\u304C\u5927\u5207\u3002\u5927\u4EBA\u3068\u6551\u6025\u968A\u306B\u3059\u3050\u3064\u306A\u3054\u3046\uFF01"
+          feedback: "バッチリ！ハチに刺されて体調が急変したときは1分1秒が大切。大人と救急隊にすぐつなごう！"
         },
         {
           id: "a2",
-          label: "\u30CF\u30C1\u3092\u8FFD\u3044\u6255\u3046\u305F\u3081\u3001\u624B\u3067\u30D6\u30F3\u30D6\u30F3\u632F\u308A\u56DE\u3057\u306A\u304C\u3089\u82B1\u58C7\u306B\u8FD1\u3065\u304F",
+          label: "ハチを追い払うため、手でブンブン振り回しながら花壇に近づく",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u624B\u3092\u632F\u308A\u56DE\u3059\u3068\u30CF\u30C1\u304C\u6012\u3063\u3066\u81EA\u5206\u307E\u3067\u523A\u3055\u308C\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！手を振り回すとハチが怒って自分まで刺されてしまうよ。"
         },
         {
           id: "a3",
-          label: "\u3057\u3070\u3089\u304F\u4F11\u3081\u3070\u6CBB\u308B\u3068\u601D\u3063\u3066\u69D8\u5B50\u3092\u898B\u308B\u3060\u3051\u306B\u3059\u308B",
+          label: "しばらく休めば治ると思って様子を見るだけにする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5F37\u3044\u30A2\u30EC\u30EB\u30AE\u30FC\u53CD\u5FDC\uFF08\u30A2\u30CA\u30D5\u30A3\u30E9\u30AD\u30B7\u30FC\uFF09\u306F\u3059\u3050\u6551\u6025\u8ECA\u304C\u5FC5\u8981\u3060\u3088\u3002"
+          feedback: "きけん！強いアレルギー反応（アナフィラキシー）はすぐ救急車が必要だよ。"
         }
       ],
-      explanation: "\u6625\u304B\u3089\u79CB\u306B\u304B\u3051\u3066\u30CF\u30C1\u306E\u6D3B\u52D5\u304C\u5897\u3048\u307E\u3059\u3002\u523A\u3055\u308C\u305F\u3042\u3068\u306B\u606F\u82E6\u3057\u3055\u30FB\u3081\u307E\u3044\u30FB\u3050\u3063\u305F\u308A\u3059\u308B\u75C7\u72B6\u304C\u51FA\u305F\u3089\u3001\u6025\u3044\u3067119\u756A\u3057\u3066\u5927\u4EBA\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "春から秋にかけてハチの活動が増えます。刺されたあとに息苦しさ・めまい・ぐったりする症状が出たら、急いで119番して大人を呼びましょう。"
     },
     {
       id: "season_spring_new_student_lost",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "school",
-      locationName: "\u5B66\u6821",
+      locationName: "学校",
       visualType: "spring_new_student_lost",
       onlySeasons: ["spring"],
-      title: "\u5165\u5B66\u3057\u305F\u3070\u304B\u308A\u306E\u65B01\u5E74\u751F\u304C\u5E30\u308A\u9053\u306B\u8FF7\u3063\u3066\u6CE3\u3044\u3066\u3044\u308B",
-      sceneDesc: "\u5B66\u6821\u306E\u5C11\u3057\u5148\u3067\u3001\u30D4\u30AB\u30D4\u30AB\u306E\u9EC4\u8272\u3044\u30AB\u30D0\u30FC\u304C\u3064\u3044\u305F\u30E9\u30F3\u30C9\u30BB\u30EB\u3092\u80CC\u8CA0\u3063\u305F\u65B01\u5E74\u751F\u304C\u3001\u3072\u3068\u308A\u307C\u3063\u3061\u3067\u300C\u304A\u3046\u3061\u306E\u9053\u304C\u308F\u304B\u3089\u306A\u3044\u3088\u2026\u300D\u3068\u6CE3\u3044\u3066\u3044\u307E\u3059\u3002",
+      title: "入学したばかりの新1年生が帰り道に迷って泣いている",
+      sceneDesc: "学校の少し先で、ピカピカの黄色いカバーがついたランドセルを背負った新1年生が、ひとりぼっちで「おうちの道がわからないよ…」と泣いています。",
       correctNumber: "110",
-      numberHint: "\u8FF7\u5B50\u306B\u306A\u3063\u3066\u5E30\u308C\u306A\u304F\u306A\u3063\u305F\u5B50\u3069\u3082\u3092\u5B89\u5168\u306B\u4FDD\u8B77\u3057\u3066\u3082\u3089\u3046\u306B\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "迷子になって帰れなくなった子どもを安全に保護してもらうには、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u65B01\u5E74\u751F\u306E\u5B50\u3069\u3082\u304C\u5E30\u308A\u9053\u306B\u8FF7\u3063\u3066\u6CE3\u3044\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5B66\u6821\u306E\u6821\u9580\u304B\u3089\u3059\u3050\u8FD1\u304F\u306E\u6B69\u9053", required: true },
-        { id: "r3", label: "\u3051\u304C\u306F\u306A\u3044\u304C\u3001\u3072\u3068\u308A\u3067\u56F0\u3063\u3066\u3044\u308B\u69D8\u5B50", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u81EA\u5206\u306E\u597D\u304D\u306A\u7D66\u98DF\u306E\u30E1\u30CB\u30E5\u30FC\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "新1年生の子どもが帰り道に迷って泣いている", required: true },
+        { id: "r2", label: "学校の校門からすぐ近くの歩道", required: true },
+        { id: "r3", label: "けがはないが、ひとりで困っている様子", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "自分の好きな給食のメニューを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5B66\u6821\u306E\u5148\u751F\u3084\u8FD1\u304F\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u5B89\u5168\u306A\u5834\u6240\u3067\u4E00\u7DD2\u306B\u8B66\u5BDF\u306E\u5230\u7740\u3092\u5F85\u3064",
+          label: "学校の先生や近くの大人を呼び、安全な場所で一緒に警察の到着を待つ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5148\u751F\u3084\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u5B89\u5FC3\u3055\u305B\u3066\u5F85\u3066\u3070\u3001\u8FF7\u5B50\u306E\u5B50\u3082\u307B\u3063\u3068\u3067\u304D\u308B\u306D\uFF01"
+          feedback: "大正解！先生や大人と一緒に安心させて待てば、迷子の子もほっとできるね！"
         },
         {
           id: "a2",
-          label: "\u300C\u3053\u3063\u3061\u3060\u3088\u300D\u3068\u5B50\u3069\u3082\u3060\u3051\u3067\u77E5\u3089\u306A\u3044\u4F4F\u5B85\u8857\u3092\u63A2\u3057\u56DE\u308B",
+          label: "「こっちだよ」と子どもだけで知らない住宅街を探し回る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5B50\u3069\u3082\u3060\u3051\u3067\u6B69\u304D\u56DE\u308B\u3068\u3001\u3055\u3089\u306B\u8FF7\u3063\u305F\u308A\u4EA4\u901A\u4E8B\u6545\u306B\u906D\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！子どもだけで歩き回ると、さらに迷ったり交通事故に遭う危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u305D\u306E\u3046\u3061\u601D\u3044\u51FA\u3059\u3060\u308D\u3046\u3068\u58F0\u3092\u304B\u3051\u305A\u306B\u901A\u308A\u3059\u304E\u308B",
+          label: "そのうち思い出すだろうと声をかけずに通りすぎる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u3072\u3068\u308A\u3067\u3044\u308B\u3068\u5371\u967A\u306B\u5DFB\u304D\u8FBC\u307E\u308C\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！小さな子どもがひとりでいると危険に巻き込まれるおそれがあるよ。"
         }
       ],
-      explanation: "\u6625\u306E\u65B0\u5B66\u671F\u306F\u901A\u5B66\u8DEF\u306B\u6163\u308C\u3066\u3044\u306A\u30441\u5E74\u751F\u304C\u9053\u306B\u8FF7\u3044\u3084\u3059\u3044\u6642\u671F\u3067\u3059\u3002\u8FF7\u5B50\u3092\u898B\u3064\u3051\u305F\u3089\u3072\u3068\u308A\u306B\u305B\u305A\u3001\u5148\u751F\u3084\u5927\u4EBA\u30FB\u8B66\u5BDF\u306B\u52A9\u3051\u3092\u6C42\u3081\u3088\u3046\u3002"
+      explanation: "春の新学期は通学路に慣れていない1年生が道に迷いやすい時期です。迷子を見つけたらひとりにせず、先生や大人・警察に助けを求めよう。"
     },
     // ===================== 夏・夏祭り (Summer Festival) =====================
     {
       id: "season_summer_stall_oil_fire",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "shopping",
-      locationName: "\u5546\u5E97\u8857",
+      locationName: "商店街",
       visualType: "summer_stall_oil_fire",
       onlySeasons: ["summer"],
-      title: "\u590F\u796D\u308A\u306E\u5C4B\u53F0\u3067\u63DA\u3052\u7269\u306E\u6CB9\u304B\u3089\u708E\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B\uFF01",
-      sceneDesc: "\u5546\u5E97\u8857\u306E\u590F\u796D\u308A\u5C4B\u53F0\u3067\u3001\u63DA\u3052\u7269\u3092\u3057\u3066\u3044\u305F\u5927\u304D\u306A\u934B\u306E\u6CB9\u306B\u706B\u304C\u3064\u304D\u3001\u9AD8\u3044\u708E\u3068\u9ED2\u3044\u7159\u304C\u4E0A\u304C\u3063\u3066\u3044\u307E\u3059\uFF01\u5468\u308A\u306E\u63D0\u706F\u3084\u30C6\u30F3\u30C8\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046\u3067\u3059\uFF01",
+      title: "夏祭りの屋台で揚げ物の油から炎が上がっている！",
+      sceneDesc: "商店街の夏祭り屋台で、揚げ物をしていた大きな鍋の油に火がつき、高い炎と黒い煙が上がっています！周りの提灯やテントに燃え移りそうです！",
       correctNumber: "119",
-      numberHint: "\u5C4B\u53F0\u306E\u6CB9\u706B\u707D\u306F\u3042\u3063\u3068\u3044\u3046\u9593\u306B\u5E83\u304C\u308B\u3088\uFF01\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "屋台の油火災はあっという間に広がるよ！すぐ消防の「119番」に通報しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u590F\u796D\u308A\u306E\u5C4B\u53F0\u3067\u6CB9\u304B\u3089\u706B\u304C\u51FA\u3066\u708E\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u5546\u5E97\u8857\u306E\u590F\u796D\u308A\u4F1A\u5834\u306E\u5C4B\u53F0\u4ED8\u8FD1", required: true },
-        { id: "r3", label: "\u5468\u308A\u306E\u30C6\u30F3\u30C8\u3084\u63D0\u706F\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046\u3067\u4EBA\u304C\u305F\u304F\u3055\u3093\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5C4B\u53F0\u306E\u713C\u304D\u305D\u3070\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "夏祭りの屋台で油から火が出て炎が上がっている", required: true },
+        { id: "r2", label: "商店街の夏祭り会場の屋台付近", required: true },
+        { id: "r3", label: "周りのテントや提灯に燃え移りそうで人がたくさんいる", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "屋台の焼きそばの値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5C4B\u53F0\u304B\u3089\u3059\u3050\u96E2\u308C\u3066\u5468\u308A\u306E\u4EBA\u306B\u3082\u300C\u706B\u4E8B\u3060\u3088\u3001\u96E2\u308C\u3066\uFF01\u300D\u3068\u4F1D\u3048\u3001\u5B89\u5168\u306A\u5834\u6240\u3078\u907F\u96E3\u3059\u308B",
+          label: "屋台からすぐ離れて周りの人にも「火事だよ、離れて！」と伝え、安全な場所へ避難する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u6CB9\u306E\u706B\u306F\u3068\u3066\u3082\u5371\u967A\u3060\u304B\u3089\u3001\u8FD1\u3065\u304B\u305A\u306B\u3059\u3050\u907F\u96E3\u3057\u3066\u6D88\u9632\u968A\u306B\u307E\u304B\u305B\u3088\u3046\uFF01"
+          feedback: "大正解！油の火はとても危険だから、近づかずにすぐ避難して消防隊にまかせよう！"
         },
         {
           id: "a2",
-          label: "\u30D0\u30B1\u30C4\u306E\u6C34\u3092\u71C3\u3048\u3066\u3044\u308B\u6CB9\u306E\u934B\u306B\u52E2\u3044\u3088\u304F\u304B\u3051\u308B",
+          label: "バケツの水を燃えている油の鍋に勢いよくかける",
           verdict: "danger",
-          feedback: "\u3060\u3044\u304D\u3051\u3093\uFF01\u71C3\u3048\u3066\u3044\u308B\u6CB9\u306B\u6C34\u3092\u304B\u3051\u308B\u3068\u7206\u767A\u306E\u3088\u3046\u306B\u708E\u304C\u98DB\u3073\u6563\u3063\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "だいきけん！燃えている油に水をかけると爆発のように炎が飛び散ってしまうよ！"
         },
         {
           id: "a3",
-          label: "\u5C4B\u53F0\u306E\u3059\u3050\u524D\u3067\u30B9\u30DE\u30DB\u306E\u5199\u771F\u3092\u64AE\u3063\u3066\u898B\u3066\u3044\u308B",
+          label: "屋台のすぐ前でスマホの写真を撮って見ている",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6CB9\u304C\u306F\u306D\u305F\u308A\u7159\u3092\u5438\u3063\u305F\u308A\u3001\u907F\u96E3\u306E\u3058\u3083\u307E\u306B\u3082\u306A\u308B\u3088\u3002"
+          feedback: "きけん！油がはねたり煙を吸ったり、避難のじゃまにもなるよ。"
         }
       ],
-      explanation: "\u6CB9\u706B\u707D\u306B\u6C34\u3092\u304B\u3051\u308B\u3068\u708E\u304C\u4E00\u6C17\u306B\u5927\u304D\u304F\u71C3\u3048\u4E0A\u304C\u3063\u3066\u5927\u5909\u5371\u967A\u3067\u3059\u3002\u5C4B\u53F0\u3067\u706B\u4E8B\u3092\u898B\u305F\u3089\u7D76\u5BFE\u306B\u8FD1\u3065\u304B\u305A\u3001\u3059\u3050\u907F\u96E3\u3057\u3066119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "油火災に水をかけると炎が一気に大きく燃え上がって大変危険です。屋台で火事を見たら絶対に近づかず、すぐ避難して119番しよう。"
     },
     {
       id: "season_summer_festival_lost_child",
       category: "comprehensive",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "summer_festival_lost_child",
       onlySeasons: ["summer"],
-      title: "\u590F\u796D\u308A\u306E\u4EBA\u3054\u307F\u3067\u306F\u3050\u308C\u3066\u6CE3\u3044\u3066\u3044\u308B\u6D74\u8863\u306E\u8FF7\u5B50",
-      sceneDesc: "\u516C\u5712\u306E\u590F\u796D\u308A\u4F1A\u5834\u3067\u3001\u6D74\u8863\u3092\u7740\u305F\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u304A\u7236\u3055\u3093\u30FB\u304A\u6BCD\u3055\u3093\u3068\u306F\u3050\u308C\u3066\u3057\u307E\u3044\u3001\u4EBA\u3054\u307F\u306E\u4E2D\u3067\u4E0D\u5B89\u305D\u3046\u306B\u7ACB\u3061\u5C3D\u304F\u3057\u3066\u6CE3\u3044\u3066\u3044\u307E\u3059\u3002",
+      title: "夏祭りの人ごみではぐれて泣いている浴衣の迷子",
+      sceneDesc: "公園の夏祭り会場で、浴衣を着た小さな子どもがお父さん・お母さんとはぐれてしまい、人ごみの中で不安そうに立ち尽くして泣いています。",
       correctNumber: "110",
-      numberHint: "\u304A\u796D\u308A\u306E\u4EBA\u3054\u307F\u3067\u8FF7\u5B50\u306B\u306A\u3063\u305F\u5B50\u3069\u3082\u3092\u5B89\u5168\u306B\u4FDD\u8B77\u3057\u3066\u3082\u3089\u3046\u306B\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "お祭りの人ごみで迷子になった子どもを安全に保護してもらうには、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u590F\u796D\u308A\u4F1A\u5834\u3067\u5C0F\u3055\u306A\u5B50\u3069\u3082\u304C\u8FF7\u5B50\u306B\u306A\u3063\u3066\u6CE3\u3044\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u516C\u5712\u306E\u590F\u796D\u308A\u4F1A\u5834\uFF08\u3084\u3050\u3089\u306E\u8FD1\u304F\uFF09", required: true },
-        { id: "r3", label: "\u6D74\u8863\u3092\u7740\u3066\u3044\u3066\u3051\u304C\u306F\u306A\u3044\u304C\u3001\u4FDD\u8B77\u8005\u3068\u306F\u3050\u308C\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u4F1A\u5834\u3067\u6D41\u308C\u3066\u3044\u308B\u592A\u9F13\u306E\u66F2\u540D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "夏祭り会場で小さな子どもが迷子になって泣いている", required: true },
+        { id: "r2", label: "公園の夏祭り会場（やぐらの近く）", required: true },
+        { id: "r3", label: "浴衣を着ていてけがはないが、保護者とはぐれている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "会場で流れている太鼓の曲名を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8FD1\u304F\u306E\u5927\u4EBA\u3084\u304A\u796D\u308A\u306E\u30B9\u30BF\u30C3\u30D5\u3068\u4E00\u7DD2\u306B\u660E\u308B\u3044\u5834\u6240\u3067\u4ED8\u304D\u6DFB\u3044\u3001\u8B66\u5BDF\u306E\u5230\u7740\u3092\u5F85\u3064",
+          label: "近くの大人やお祭りのスタッフと一緒に明るい場所で付き添い、警察の到着を待つ",
           verdict: "safe",
-          feedback: "\u3059\u3070\u3089\u3057\u3044\uFF01\u304A\u796D\u308A\u306E\u4EBA\u3054\u307F\u3067\u306F\u5834\u6240\u3092\u52D5\u304B\u305A\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u8B66\u5BDF\u3084\u672C\u90E8\u3078\u3064\u306A\u3054\u3046\uFF01"
+          feedback: "すばらしい！お祭りの人ごみでは場所を動かず、大人と一緒に警察や本部へつなごう！"
         },
         {
           id: "a2",
-          label: "\u5B50\u3069\u3082\u3060\u3051\u3067\u624B\u3092\u3064\u306A\u3044\u3067\u4EBA\u3054\u307F\u306E\u5546\u5E97\u8857\u307E\u3067\u63A2\u3057\u306B\u884C\u304F",
+          label: "子どもだけで手をつないで人ごみの商店街まで探しに行く",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u3054\u307F\u3092\u52D5\u304D\u56DE\u308B\u3068\u3001\u63A2\u3057\u3066\u3044\u308B\u304A\u3046\u3061\u306E\u4EBA\u3068\u3059\u308C\u9055\u3063\u305F\u308A\u81EA\u5206\u3082\u8FF7\u3046\u3088\u3002"
+          feedback: "きけん！人ごみを動き回ると、探しているおうちの人とすれ違ったり自分も迷うよ。"
         },
         {
           id: "a3",
-          label: "\u300C\u304A\u796D\u308A\u3092\u697D\u3057\u3093\u3067\u3044\u308C\u3070\u898B\u3064\u304B\u308B\u3088\u300D\u3068\u305D\u306E\u307E\u307E\u96E2\u308C\u308B",
+          label: "「お祭りを楽しんでいれば見つかるよ」とそのまま離れる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u3054\u307F\u306E\u4E2D\u306B\u5C0F\u3055\u306A\u5B50\u3069\u3082\u3092\u3072\u3068\u308A\u3067\u6B8B\u3057\u3066\u306F\u3044\u3051\u306A\u3044\u3088\u3002"
+          feedback: "きけん！人ごみの中に小さな子どもをひとりで残してはいけないよ。"
         }
       ],
-      explanation: "\u590F\u796D\u308A\u306E\u4EBA\u3054\u307F\u3067\u306F\u3042\u3063\u3068\u3044\u3046\u9593\u306B\u5BB6\u65CF\u3068\u306F\u3050\u308C\u3066\u3057\u307E\u3044\u307E\u3059\u3002\u8FF7\u5B50\u3092\u898B\u3064\u3051\u305F\u3089\u3080\u3084\u307F\u306B\u79FB\u52D5\u305B\u305A\u3001\u304A\u796D\u308A\u306E\u30B9\u30BF\u30C3\u30D5\u3084\u5927\u4EBA\u30FB\u8B66\u5BDF\u306B\u3059\u3050\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "夏祭りの人ごみではあっという間に家族とはぐれてしまいます。迷子を見つけたらむやみに移動せず、お祭りのスタッフや大人・警察にすぐ知らせよう。"
     },
     {
       id: "season_summer_heatstroke_park",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "summer_heatstroke_park",
       onlySeasons: ["summer"],
-      title: "\u590F\u306E\u516C\u5712\u3067\u71B1\u4E2D\u75C7\u306B\u306A\u308A\u3050\u3063\u305F\u308A\u5012\u308C\u3066\u3044\u308B\u4EBA",
-      sceneDesc: "\u590F\u306E\u5F37\u3044\u65E5\u5DEE\u3057\u306E\u4E0B\u3001\u516C\u5712\u3067\u904A\u3093\u3067\u3044\u305F\u4EBA\u304C\u9854\u304C\u771F\u3063\u8D64\u306B\u306A\u3063\u3066\u5927\u91CF\u306E\u6C57\u3092\u304B\u304D\u3001\u3075\u3089\u3075\u3089\u3057\u3066\u5730\u9762\u306B\u5012\u308C\u3066\u3057\u307E\u3044\u307E\u3057\u305F\uFF01\u547C\u3073\u304B\u3051\u3066\u3082\u307C\u3093\u3084\u308A\u3057\u3066\u8FD4\u4E8B\u304C\u306F\u3063\u304D\u308A\u3057\u307E\u305B\u3093\u3002",
+      title: "夏の公園で熱中症になりぐったり倒れている人",
+      sceneDesc: "夏の強い日差しの下、公園で遊んでいた人が顔が真っ赤になって大量の汗をかき、ふらふらして地面に倒れてしまいました！呼びかけてもぼんやりして返事がはっきりしません。",
       correctNumber: "119",
-      numberHint: "\u71B1\u4E2D\u75C7\u3067\u5012\u308C\u3066\u8FD4\u4E8B\u304C\u306F\u3063\u304D\u308A\u3057\u306A\u3044\u3068\u304D\u306F\u3001\u3059\u3050\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3092\u547C\u307C\u3046\uFF01",
+      numberHint: "熱中症で倒れて返事がはっきりしないときは、すぐ救急車の「119番」を呼ぼう！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u71B1\u4E2D\u75C7\u306E\u3088\u3046\u306A\u75C7\u72B6\u3067\u4EBA\u304C\u5012\u308C\u3001\u8FD4\u4E8B\u304C\u306F\u3063\u304D\u308A\u3057\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u5074\u306B\u3042\u308B\u516C\u5712\u306E\u5E83\u5834", required: true },
-        { id: "r3", label: "\u9854\u304C\u8D64\u304F\u3050\u3063\u305F\u308A\u3057\u3066\u3044\u3066\u81EA\u5206\u3067\u6C34\u3092\u98F2\u3081\u306A\u3044\u72B6\u614B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u304B\u304D\u6C37\u306E\u30B7\u30ED\u30C3\u30D7\u306E\u5473\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "熱中症のような症状で人が倒れ、返事がはっきりしない", required: true },
+        { id: "r2", label: "街の南側にある公園の広場", required: true },
+        { id: "r3", label: "顔が赤くぐったりしていて自分で水を飲めない状態", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "かき氷のシロップの味を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u3059\u3050\u5927\u58F0\u3067\u5468\u308A\u306E\u5927\u4EBA\u3092\u547C\u3073\u3001\u65E5\u9670\u3078\u79FB\u3059\u624B\u4F1D\u3044\u3084\u3046\u3061\u308F\u3067\u3042\u304A\u3050\u306A\u3069\u5927\u4EBA\u3068\u5354\u529B\u3059\u308B",
+          label: "すぐ大声で周りの大人を呼び、日陰へ移す手伝いやうちわであおぐなど大人と協力する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u71B1\u4E2D\u75C7\u3067\u610F\u8B58\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u3068\u304D\u306F\u3059\u3050119\u756A\u3057\u3066\u3001\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u6DBC\u3057\u304F\u3057\u3088\u3046\uFF01"
+          feedback: "大正解！熱中症で意識がぼんやりしているときはすぐ119番して、大人と一緒に涼しくしよう！"
         },
         {
           id: "a2",
-          label: "\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u4EBA\u306E\u53E3\u306B\u7121\u7406\u3084\u308A\u51B7\u305F\u3044\u6C34\u3092\u6D41\u3057\u8FBC\u3080",
+          label: "ぼんやりしている人の口に無理やり冷たい水を流し込む",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u610F\u8B58\u304C\u306F\u3063\u304D\u308A\u3057\u306A\u3044\u4EBA\u306B\u7121\u7406\u306B\u6C34\u3092\u98F2\u307E\u305B\u308B\u3068\u306E\u3069\u306B\u3064\u307E\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！意識がはっきりしない人に無理に水を飲ませるとのどにつまるおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u65E5\u306A\u305F\u306B\u5BDD\u304B\u305B\u305F\u307E\u307E\u300C\u3057\u3070\u3089\u304F\u5F85\u3068\u3046\u300D\u3068\u4F55\u3082\u3057\u306A\u3044",
+          label: "日なたに寝かせたまま「しばらく待とう」と何もしない",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6691\u3044\u65E5\u306A\u305F\u306B\u7F6E\u3044\u305F\u307E\u307E\u3060\u3068\u4F53\u6E29\u304C\u4E0A\u304C\u308A\u7D9A\u3051\u3066\u3068\u3066\u3082\u5371\u967A\u3060\u3088\u3002"
+          feedback: "きけん！暑い日なたに置いたままだと体温が上がり続けてとても危険だよ。"
         }
       ],
-      explanation: "\u590F\u306E\u71B1\u4E2D\u75C7\u306F\u547D\u306B\u304B\u304B\u308F\u308B\u3053\u3068\u304C\u3042\u308A\u307E\u3059\u3002\u3075\u3089\u3064\u304D\u30FB\u5410\u304D\u6C17\u30FB\u8FD4\u4E8B\u304C\u307C\u3093\u3084\u308A\u3057\u3066\u3044\u308B\u4EBA\u3092\u898B\u305F\u3089\u3001\u8FF7\u308F\u305A119\u756A\u3057\u3066\u5927\u4EBA\u3092\u547C\u3073\u307E\u3057\u3087\u3046\u3002"
+      explanation: "夏の熱中症は命にかかわることがあります。ふらつき・吐き気・返事がぼんやりしている人を見たら、迷わず119番して大人を呼びましょう。"
     },
     {
       id: "season_summer_fireworks_hazard",
       category: "fire",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "river",
-      locationName: "\u5DDD\u30FB\u6A4B",
+      locationName: "川・橋",
       visualType: "summer_fireworks_hazard",
       onlySeasons: ["summer"],
-      title: "\u6CB3\u5DDD\u6577\u3067\u6253\u3061\u4E0A\u3052\u82B1\u706B\u304C\u5012\u308C\u3066\u8349\u3080\u3089\u306B\u706B\u304C\u3064\u3044\u305F\uFF01",
-      sceneDesc: "\u6CB3\u5DDD\u6577\u3067\u82B1\u706B\u3092\u3057\u3066\u3044\u305F\u30B0\u30EB\u30FC\u30D7\u306E\u82B1\u706B\u7B52\u304C\u6A2A\u5012\u3057\u306B\u306A\u308A\u3001\u706B\u82B1\u304C\u4E7E\u3044\u305F\u8349\u3080\u3089\u306B\u98DB\u3093\u3067\u30D1\u30C1\u30D1\u30C1\u3068\u708E\u304C\u71C3\u3048\u5E83\u304C\u308A\u59CB\u3081\u3066\u3044\u307E\u3059\uFF01\u6C34\u30D0\u30B1\u30C4\u3082\u8FD1\u304F\u306B\u3042\u308A\u307E\u305B\u3093\u3002",
+      title: "河川敷で打ち上げ花火が倒れて草むらに火がついた！",
+      sceneDesc: "河川敷で花火をしていたグループの花火筒が横倒しになり、火花が乾いた草むらに飛んでパチパチと炎が燃え広がり始めています！水バケツも近くにありません。",
       correctNumber: "119",
-      numberHint: "\u82B1\u706B\u306E\u706B\u304C\u8349\u3080\u3089\u306B\u71C3\u3048\u79FB\u3063\u3066\u706B\u4E8B\u306B\u306A\u308A\u305D\u3046\u306A\u3068\u304D\u306F\u3001\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "花火の火が草むらに燃え移って火事になりそうなときは、すぐ消防の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u82B1\u706B\u306E\u706B\u82B1\u304C\u8349\u3080\u3089\u306B\u98DB\u3093\u3067\u706B\u304C\u71C3\u3048\u5E83\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u6771\u306E\u5DDD\u3001\u6A4B\u306E\u8FD1\u304F\u306E\u6CB3\u5DDD\u6577", required: true },
-        { id: "r3", label: "\u8349\u3080\u3089\u304C\u71C3\u3048\u3066\u7159\u304C\u51FA\u3066\u3044\u308B\u3001\u3051\u304C\u4EBA\u306F\u307E\u3060\u3044\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u82B1\u706B\u30BB\u30C3\u30C8\u306E\u5024\u6BB5\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "花火の火花が草むらに飛んで火が燃え広がっている", required: true },
+        { id: "r2", label: "街の南東の川、橋の近くの河川敷", required: true },
+        { id: "r3", label: "草むらが燃えて煙が出ている、けが人はまだいない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "花火セットの値段を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u307E\u3060\u706B\u304C\u3064\u304F\u304B\u3082\u3057\u308C\u306A\u3044\u82B1\u706B\u3084\u708E\u304B\u3089\u5341\u5206\u96E2\u308C\u3001\u5824\u9632\u306E\u4E0A\u306A\u3069\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u901A\u5831\u3059\u308B",
+          label: "まだ火がつくかもしれない花火や炎から十分離れ、堤防の上など安全な場所から通報する",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u6A2A\u5012\u3057\u306B\u306A\u3063\u305F\u82B1\u706B\u306F\u307E\u305F\u98DB\u3073\u51FA\u3059\u3053\u3068\u304C\u3042\u308B\u304B\u3089\u3001\u3059\u3050\u5B89\u5168\u306A\u8DDD\u96E2\u3092\u3068\u308D\u3046\uFF01"
+          feedback: "大正解！横倒しになった花火はまた飛び出すことがあるから、すぐ安全な距離をとろう！"
         },
         {
           id: "a2",
-          label: "\u5012\u308C\u305F\u82B1\u706B\u7B52\u3092\u306E\u305E\u304D\u8FBC\u3093\u3067\u706B\u304C\u6D88\u3048\u305F\u304B\u78BA\u304B\u3081\u308B",
+          label: "倒れた花火筒をのぞき込んで火が消えたか確かめる",
           verdict: "danger",
-          feedback: "\u3060\u3044\u304D\u3051\u3093\uFF01\u9045\u308C\u3066\u82B1\u706B\u304C\u98DB\u3073\u51FA\u3057\u3066\u9854\u306B\u5F53\u305F\u308B\u3068\u5927\u3051\u304C\u3092\u3059\u308B\u3088\uFF01"
+          feedback: "だいきけん！遅れて花火が飛び出して顔に当たると大けがをするよ！"
         },
         {
           id: "a3",
-          label: "\u30B5\u30F3\u30C0\u30EB\u3070\u304D\u306E\u307E\u307E\u71C3\u3048\u3066\u3044\u308B\u8349\u3092\u8DB3\u3067\u8E0F\u307F\u6D88\u3059",
+          label: "サンダルばきのまま燃えている草を足で踏み消す",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8DB3\u306B\u3084\u3051\u3069\u3092\u3057\u305F\u308A\u3001\u670D\u306B\u706B\u304C\u71C3\u3048\u79FB\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！足にやけどをしたり、服に火が燃え移る危険があるよ。"
         }
       ],
-      explanation: "\u82B1\u706B\u3092\u3059\u308B\u3068\u304D\u306F\u5FC5\u305A\u5927\u4EBA\u3068\u4E00\u7DD2\u306B\u884C\u3044\u3001\u6C34\u306E\u5165\u3063\u305F\u30D0\u30B1\u30C4\u3092\u7528\u610F\u3057\u307E\u3059\u3002\u3082\u3057\u8349\u3080\u3089\u306B\u71C3\u3048\u79FB\u3063\u305F\u308A\u82B1\u706B\u304C\u66B4\u767A\u3057\u305F\u3089\u8FD1\u3065\u304B\u305A119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "花火をするときは必ず大人と一緒に行い、水の入ったバケツを用意します。もし草むらに燃え移ったり花火が暴発したら近づかず119番しよう。"
     },
     // ===================== 秋 (Autumn) =====================
     {
       id: "season_autumn_bonfire_hazard",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "autumn_bonfire_hazard",
       onlySeasons: ["autumn"],
-      title: "\u88CF\u5C71\u306E\u305D\u3070\u3067\u843D\u3061\u8449\u306E\u305F\u304D\u706B\u304C\u98A8\u306B\u5439\u304B\u308C\u3066\u5E83\u304C\u308A\u305D\u3046\uFF01",
-      sceneDesc: "\u88CF\u5C71\u306E\u3075\u3082\u3068\u3067\u8AB0\u304B\u304C\u70B9\u3051\u305F\u843D\u3061\u8449\u306E\u305F\u304D\u706B\u304C\u3001\u4E7E\u3044\u305F\u79CB\u98A8\u306B\u3042\u304A\u3089\u308C\u3066\u5927\u304D\u306A\u706B\u67F1\u3068\u7159\u306B\u306A\u308A\u3001\u3059\u3050\u5F8C\u308D\u306E\u96D1\u6728\u6797\u3078\u71C3\u3048\u79FB\u308A\u305D\u3046\u3067\u3059\uFF01\u8FD1\u304F\u306B\u4EBA\u306F\u898B\u3048\u307E\u305B\u3093\u3002",
+      title: "裏山のそばで落ち葉のたき火が風に吹かれて広がりそう！",
+      sceneDesc: "裏山のふもとで誰かが点けた落ち葉のたき火が、乾いた秋風にあおられて大きな火柱と煙になり、すぐ後ろの雑木林へ燃え移りそうです！近くに人は見えません。",
       correctNumber: "119",
-      numberHint: "\u305F\u304D\u706B\u304C\u6797\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046\u306A\u5C71\u706B\u4E8B\u306E\u5371\u967A\u306F\u3001\u3059\u3050\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "たき火が林に燃え移りそうな山火事の危険は、すぐ消防の「119番」に通報しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u843D\u3061\u8449\u306E\u305F\u304D\u706B\u304C\u98A8\u3067\u5927\u304D\u304F\u306A\u308A\u6797\u306B\u71C3\u3048\u79FB\u308A\u305D\u3046", required: true },
-        { id: "r2", label: "\u8857\u306E\u5317\u897F\u306B\u3042\u308B\u88CF\u5C71\u30FB\u6797\u306E\u3075\u3082\u3068", required: true },
-        { id: "r3", label: "\u8FD1\u304F\u306B\u7BA1\u7406\u3057\u3066\u3044\u308B\u4EBA\u306F\u304A\u3089\u305A\u3001\u7159\u3068\u708E\u304C\u5E83\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u7D05\u8449\u3057\u3066\u3044\u308B\u8449\u3063\u3071\u306E\u7A2E\u985E\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "落ち葉のたき火が風で大きくなり林に燃え移りそう", required: true },
+        { id: "r2", label: "街の北西にある裏山・林のふもと", required: true },
+        { id: "r3", label: "近くに管理している人はおらず、煙と炎が広がっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "紅葉している葉っぱの種類を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u88CF\u5C71\u306B\u306F\u5165\u3089\u305A\u3001\u9053\u8DEF\u5074\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3066\u5927\u4EBA\u3068\u6D88\u9632\u306B\u77E5\u3089\u305B\u308B",
+          label: "裏山には入らず、道路側の安全な場所へ離れて大人と消防に知らせる",
           verdict: "safe",
-          feedback: "\u30D0\u30C3\u30C1\u30EA\uFF01\u79CB\u306E\u4E7E\u3044\u305F\u843D\u3061\u8449\u306F\u4E00\u6C17\u306B\u5C71\u706B\u4E8B\u306B\u306A\u308B\u304B\u3089\u3001\u8FD1\u3065\u304B\u305A\u3059\u3050119\u756A\u3057\u3088\u3046\uFF01"
+          feedback: "バッチリ！秋の乾いた落ち葉は一気に山火事になるから、近づかずすぐ119番しよう！"
         },
         {
           id: "a2",
-          label: "\u6728\u306E\u679D\u3092\u62FE\u3063\u3066\u71C3\u3048\u3066\u3044\u308B\u843D\u3061\u8449\u3092\u304B\u304D\u5206\u3051\u308B",
+          label: "木の枝を拾って燃えている落ち葉をかき分ける",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u706B\u306E\u7C89\u304C\u821E\u3044\u4E0A\u304C\u3063\u3066\u670D\u3084\u5468\u308A\u306E\u843D\u3061\u8449\u306B\u3055\u3089\u306B\u71C3\u3048\u79FB\u308B\u3088\u3002"
+          feedback: "きけん！火の粉が舞い上がって服や周りの落ち葉にさらに燃え移るよ。"
         },
         {
           id: "a3",
-          label: "\u305F\u304D\u706B\u3060\u304B\u3089\u305D\u306E\u3046\u3061\u6D88\u3048\u308B\u3068\u601D\u3063\u3066\u305D\u306E\u307E\u307E\u306B\u3059\u308B",
+          label: "たき火だからそのうち消えると思ってそのままにする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u4EBA\u306E\u3044\u306A\u3044\u305F\u304D\u706B\u3092\u653E\u7F6E\u3059\u308B\u3068\u5927\u304D\u306A\u5C71\u706B\u4E8B\u306B\u306A\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！人のいないたき火を放置すると大きな山火事になってしまうよ。"
         }
       ],
-      explanation: "\u79CB\u306F\u843D\u3061\u8449\u304C\u305F\u304F\u3055\u3093\u7A4D\u3082\u308A\u3001\u7A7A\u6C17\u304C\u4E7E\u71E5\u3057\u3066\u706B\u304C\u3064\u304D\u3084\u3059\u304F\u306A\u308A\u307E\u3059\u3002\u7BA1\u7406\u3055\u308C\u3066\u3044\u306A\u3044\u305F\u304D\u706B\u3084\u7159\u3092\u898B\u305F\u3089\u8FD1\u3065\u304B\u305A\u3059\u3050119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "秋は落ち葉がたくさん積もり、空気が乾燥して火がつきやすくなります。管理されていないたき火や煙を見たら近づかずすぐ119番しよう。"
     },
     {
       id: "season_autumn_mountain_slip",
       category: "medical",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "mountain",
-      locationName: "\u88CF\u5C71\u30FB\u6797",
+      locationName: "裏山・林",
       visualType: "autumn_mountain_slip",
       onlySeasons: ["autumn"],
-      title: "\u88CF\u5C71\u3067\u843D\u3061\u8449\u306B\u8DB3\u3092\u3068\u3089\u308C\u3066\u8EE2\u3073\u3001\u52D5\u3051\u306A\u3044\u4EBA\u304C\u3044\u308B",
-      sceneDesc: "\u88CF\u5C71\u306E\u30CF\u30A4\u30AD\u30F3\u30B0\u30B3\u30FC\u30B9\u3067\u3001\u306C\u308C\u305F\u843D\u3061\u8449\u306E\u4E0A\u3067\u3059\u3079\u3063\u3066\u8EE2\u3093\u3060\u4EBA\u304C\u8DB3\u9996\u3092\u62BC\u3055\u3048\u3066\u52D5\u3051\u306A\u304F\u306A\u308A\u3001\u300C\u52A9\u3051\u3066\uFF01\u300D\u3068\u624B\u3092\u632F\u3063\u3066\u3044\u307E\u3059\u3002",
+      title: "裏山で落ち葉に足をとられて転び、動けない人がいる",
+      sceneDesc: "裏山のハイキングコースで、ぬれた落ち葉の上ですべって転んだ人が足首を押さえて動けなくなり、「助けて！」と手を振っています。",
       correctNumber: "119",
-      numberHint: "\u5C71\u9053\u3067\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u3092\u52A9\u3051\u3066\u3082\u3089\u3046\u306E\u306F\u3001\u6D88\u9632\u30FB\u6551\u6025\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "山道でけがをして動けない人を助けてもらうのは、消防・救急の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u30CF\u30A4\u30AD\u30F3\u30B0\u4E2D\u306E\u4EBA\u304C\u843D\u3061\u8449\u3067\u3059\u3079\u3063\u3066\u8DB3\u3092\u3051\u304C\u3057\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u5317\u897F\u306E\u88CF\u5C71\u30FB\u30CF\u30A4\u30AD\u30F3\u30B0\u30B3\u30FC\u30B9\u306E\u9014\u4E2D", required: true },
-        { id: "r3", label: "\u610F\u8B58\u306F\u3042\u3063\u3066\u52A9\u3051\u3092\u547C\u3093\u3067\u3044\u308B\u304C\u3001\u81EA\u529B\u3067\u6B69\u3051\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u62FE\u3063\u305F\u3069\u3093\u3050\u308A\u306E\u6570\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "ハイキング中の人が落ち葉ですべって足をけがし動けない", required: true },
+        { id: "r2", label: "街の北西の裏山・ハイキングコースの途中", required: true },
+        { id: "r3", label: "意識はあって助けを呼んでいるが、自力で歩けない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "拾ったどんぐりの数を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u8DB3\u5143\u306E\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u300C\u4ECA\u3059\u3050\u52A9\u3051\u3092\u547C\u3076\u304B\u3089\u306D\uFF01\u300D\u3068\u58F0\u3092\u304B\u3051\u3001\u5927\u4EBA\u3068119\u756A\u306B\u3064\u306A\u3050",
+          label: "足元の安全な場所から「今すぐ助けを呼ぶからね！」と声をかけ、大人と119番につなぐ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u306C\u308C\u305F\u843D\u3061\u8449\u306F\u3068\u3066\u3082\u3059\u3079\u308A\u3084\u3059\u3044\u306E\u3067\u3001\u81EA\u5206\u3082\u8EE2\u3070\u306A\u3044\u3088\u3046\u306B\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！ぬれた落ち葉はとてもすべりやすいので、自分も転ばないように安全な場所から助けを呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u6025\u306A\u659C\u9762\u3092\u99C6\u3051\u4E0B\u308A\u3066\u3001\u3072\u3068\u308A\u3067\u305D\u306E\u4EBA\u3092\u80CC\u8CA0\u3063\u3066\u4E0B\u308D\u305D\u3046\u3068\u3059\u308B",
+          label: "急な斜面を駆け下りて、ひとりでその人を背負って下ろそうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u843D\u3061\u8449\u3067\u3059\u3079\u3063\u30662\u4EBA\u3068\u3082\u3055\u3089\u306B\u5927\u3051\u304C\u3092\u3057\u3066\u3057\u307E\u3046\u304A\u305D\u308C\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！落ち葉ですべって2人ともさらに大けがをしてしまうおそれがあるよ。"
         },
         {
           id: "a3",
-          label: "\u6697\u304F\u306A\u308B\u307E\u3067\u5F85\u3063\u3066\u8AB0\u304B\u901A\u308A\u304B\u304B\u308B\u306E\u3092\u5F85\u3064",
+          label: "暗くなるまで待って誰か通りかかるのを待つ",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u79CB\u306F\u65E5\u304C\u66AE\u308C\u308B\u306E\u304C\u65E9\u304F\u51B7\u3048\u8FBC\u3080\u306E\u3067\u3001\u3059\u3050119\u756A\u3057\u3066\u6551\u52A9\u3092\u547C\u307C\u3046\u3002"
+          feedback: "きけん！秋は日が暮れるのが早く冷え込むので、すぐ119番して救助を呼ぼう。"
         }
       ],
-      explanation: "\u79CB\u306E\u5C71\u9053\u306F\u843D\u3061\u8449\u306E\u4E0B\u306B\u77F3\u3084\u306C\u304B\u308B\u307F\u304C\u96A0\u308C\u3066\u3044\u3066\u3059\u3079\u308A\u3084\u3059\u304F\u306A\u308A\u307E\u3059\u3002\u3051\u304C\u3092\u3057\u3066\u52D5\u3051\u306A\u3044\u4EBA\u3092\u898B\u3064\u3051\u305F\u3089\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u3059\u3050119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "秋の山道は落ち葉の下に石やぬかるみが隠れていてすべりやすくなります。けがをして動けない人を見つけたら、安全な場所からすぐ119番しよう。"
     },
     {
       id: "season_autumn_dusk_bike",
       category: "traffic",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "autumn_dusk_bike",
       onlySeasons: ["autumn"],
-      title: "\u79CB\u306E\u4EA4\u5DEE\u70B9\u3067\u6025\u306B\u98DB\u3073\u51FA\u3057\u305F\u81EA\u8EE2\u8ECA\u304C\u8ECA\u3068\u63A5\u89E6\u3057\u305D\u3046\uFF01",
-      sceneDesc: "\u79CB\u306F\u65E5\u304C\u50BE\u304F\u306E\u304C\u65E9\u304F\u898B\u901A\u3057\u304C\u60AA\u304F\u306A\u3063\u3066\u3044\u307E\u3059\u3002\u4EA4\u5DEE\u70B9\u3067\u4E00\u6642\u505C\u6B62\u3092\u7121\u8996\u3057\u3066\u98DB\u3073\u51FA\u3057\u305F\u81EA\u8EE2\u8ECA\u304C\u3001\u8ECA\u3068\u63A5\u89E6\u3057\u305D\u3046\u306B\u306A\u3063\u3066\u9053\u8DEF\u306E\u771F\u3093\u4E2D\u3067\u8EE2\u3073\u304B\u3051\u3066\u3044\u307E\u3059\uFF01",
+      title: "秋の交差点で急に飛び出した自転車が車と接触しそう！",
+      sceneDesc: "秋は日が傾くのが早く見通しが悪くなっています。交差点で一時停止を無視して飛び出した自転車が、車と接触しそうになって道路の真ん中で転びかけています！",
       correctNumber: "110",
-      numberHint: "\u4EA4\u5DEE\u70B9\u3067\u306E\u5371\u967A\u306A\u98DB\u3073\u51FA\u3057\u3084\u4EA4\u901A\u30C8\u30E9\u30D6\u30EB\u306E\u5B89\u5168\u5BFE\u5FDC\u306F\u3001\u8B66\u5BDF\u306E\u300C110\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "交差点での危険な飛び出しや交通トラブルの安全対応は、警察の「110番」だよ！",
       dispatchUnit: "police",
       reportOptions: [
-        { id: "r1", label: "\u4EA4\u5DEE\u70B9\u3067\u4E00\u6642\u505C\u6B62\u3092\u7121\u8996\u3057\u305F\u81EA\u8EE2\u8ECA\u3068\u8ECA\u304C\u63A5\u89E6\u3057\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u592E\u306E\u4EA4\u5DEE\u70B9", required: true },
-        { id: "r3", label: "\u3051\u304C\u4EBA\u306F\u307E\u3060\u3044\u306A\u3044\u304C\u3001\u9053\u8DEF\u304C\u5371\u967A\u306A\u72B6\u614B\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8FD1\u304F\u306E\u304A\u5E97\u306E\u713C\u304D\u3044\u3082\u306E\u306B\u304A\u3044\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "交差点で一時停止を無視した自転車と車が接触しそうで危険", required: true },
+        { id: "r2", label: "街の中央の交差点", required: true },
+        { id: "r3", label: "けが人はまだいないが、道路が危険な状態になっている", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "近くのお店の焼きいものにおいを伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u6B69\u9053\u306E\u5B89\u5168\u306A\u5834\u6240\u306B\u3068\u3069\u307E\u308A\u3001\u5468\u308A\u306E\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3066\u5B89\u5168\u78BA\u4FDD\u3092\u307E\u304B\u305B\u308B",
+          label: "歩道の安全な場所にとどまり、周りの大人や警察に知らせて安全確保をまかせる",
           verdict: "safe",
-          feedback: "\u6B63\u89E3\uFF01\u898B\u901A\u3057\u306E\u60AA\u3044\u4EA4\u5DEE\u70B9\u306B\u98DB\u3073\u51FA\u3055\u305A\u3001\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01"
+          feedback: "正解！見通しの悪い交差点に飛び出さず、安全な歩道から大人や警察に知らせよう！"
         },
         {
           id: "a2",
-          label: "\u8ECA\u9053\u306B\u51FA\u3066\u8ECA\u3092\u4E21\u624B\u3067\u6B62\u3081\u3088\u3046\u3068\u3059\u308B",
+          label: "車道に出て車を両手で止めようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u8D70\u3063\u3066\u304F\u308B\u8ECA\u306B\u6C17\u3065\u304B\u308C\u305A\u306F\u306D\u3089\u308C\u3066\u3057\u307E\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！走ってくる車に気づかれずはねられてしまう危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u6025\u3044\u3067\u3044\u308B\u304B\u3089\u3068\u4FE1\u53F7\u3092\u78BA\u8A8D\u305B\u305A\u81EA\u5206\u3082\u8D70\u3063\u3066\u6E21\u308B",
+          label: "急いでいるからと信号を確認せず自分も走って渡る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u79CB\u306E\u5915\u65B9\u3084\u898B\u901A\u3057\u306E\u60AA\u3044\u6642\u9593\u5E2F\u3053\u305D\u3001\u3057\u3063\u304B\u308A\u6B62\u307E\u3063\u3066\u5DE6\u53F3\u3092\u78BA\u8A8D\u3057\u3088\u3046\u3002"
+          feedback: "きけん！秋の夕方や見通しの悪い時間帯こそ、しっかり止まって左右を確認しよう。"
         }
       ],
-      explanation: "\u79CB\u306F\u65E5\u6CA1\u304C\u65E9\u307E\u308A\u3001\u4EA4\u5DEE\u70B9\u3067\u8ECA\u3068\u81EA\u8EE2\u8ECA\u306E\u4E8B\u6545\u304C\u5897\u3048\u308B\u5B63\u7BC0\u3067\u3059\u3002\u5371\u967A\u306A\u72B6\u6CC1\u3092\u898B\u305F\u3089\u8ECA\u9053\u306B\u51FA\u305A\u3001\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u5927\u4EBA\u3084\u8B66\u5BDF\u306B\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "秋は日没が早まり、交差点で車と自転車の事故が増える季節です。危険な状況を見たら車道に出ず、安全な場所から大人や警察に知らせよう。"
     },
     // ===================== 冬・雪景色 (Winter Snow) =====================
     {
       id: "season_winter_ice_slip",
       category: "medical",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "intersection",
-      locationName: "\u4EA4\u5DEE\u70B9",
+      locationName: "交差点",
       visualType: "winter_ice_slip",
       onlySeasons: ["winter"],
-      title: "\u51CD\u3063\u305F\u9053\u3067\u3059\u3079\u3063\u3066\u8EE2\u3073\u3001\u982D\u3092\u6253\u3063\u3066\u52D5\u3051\u306A\u3044\u4EBA\uFF01",
-      sceneDesc: "\u51AC\u306E\u5BD2\u3055\u3067\u30C4\u30EB\u30C4\u30EB\u306B\u51CD\u3063\u305F\u6A2A\u65AD\u6B69\u9053\u306E\u305D\u3070\u3067\u3001\u6B69\u884C\u8005\u304C\u8DB3\u3092\u3059\u3079\u3089\u305B\u3066\u4EF0\u5411\u3051\u306B\u8EE2\u5012\u3057\u307E\u3057\u305F\uFF01\u982D\u3092\u62BC\u3055\u3048\u3066\u3046\u305A\u304F\u307E\u308A\u3001\u7ACB\u3061\u4E0A\u304C\u308C\u307E\u305B\u3093\u3002",
+      title: "凍った道ですべって転び、頭を打って動けない人！",
+      sceneDesc: "冬の寒さでツルツルに凍った横断歩道のそばで、歩行者が足をすべらせて仰向けに転倒しました！頭を押さえてうずくまり、立ち上がれません。",
       correctNumber: "119",
-      numberHint: "\u51CD\u3063\u305F\u9053\u3067\u8EE2\u3093\u3067\u982D\u3092\u6253\u3061\u3001\u52D5\u3051\u306A\u3044\u3051\u304C\u4EBA\u304C\u3044\u308B\u3068\u304D\u306F\u6551\u6025\u8ECA\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "凍った道で転んで頭を打ち、動けないけが人がいるときは救急車の「119番」だよ！",
       dispatchUnit: "ambulance",
       reportOptions: [
-        { id: "r1", label: "\u51CD\u3063\u305F\u9053\u3067\u4EBA\u304C\u3059\u3079\u3063\u3066\u8EE2\u3073\u3001\u982D\u3092\u6253\u3063\u3066\u52D5\u3051\u306A\u3044", required: true },
-        { id: "r2", label: "\u8857\u306E\u4E2D\u592E\u306E\u4EA4\u5DEE\u70B9\u30FB\u6A2A\u65AD\u6B69\u9053\u306E\u305D\u3070", required: true },
-        { id: "r3", label: "1\u4EBA\u304C\u3046\u305A\u304F\u307E\u3063\u3066\u7ACB\u3061\u4E0A\u304C\u308C\u306A\u3044\u72B6\u614B", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u8EE2\u3093\u3060\u4EBA\u306E\u30DE\u30D5\u30E9\u30FC\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "凍った道で人がすべって転び、頭を打って動けない", required: true },
+        { id: "r2", label: "街の中央の交差点・横断歩道のそば", required: true },
+        { id: "r3", label: "1人がうずくまって立ち上がれない状態", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "転んだ人のマフラーの色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u3082\u3059\u3079\u3089\u306A\u3044\u3088\u3046\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u5927\u4EBA\u3092\u547C\u3073\u3001\u6551\u6025\u8ECA\u306E\u5230\u7740\u3092\u5F85\u3064",
+          label: "自分もすべらないよう気をつけながら安全な歩道から大人を呼び、救急車の到着を待つ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u51CD\u3063\u305F\u9053\u306F\u8ECA\u3082\u6025\u306B\u6B62\u307E\u308C\u306A\u3044\u304B\u3089\u3001\u5B89\u5168\u306A\u6B69\u9053\u304B\u3089\u5927\u4EBA\u3068\u5354\u529B\u3057\u3066\u52A9\u3051\u3088\u3046\uFF01"
+          feedback: "大正解！凍った道は車も急に止まれないから、安全な歩道から大人と協力して助けよう！"
         },
         {
           id: "a2",
-          label: "\u51CD\u3063\u305F\u8ECA\u9053\u3078\u8D70\u3063\u3066\u98DB\u3073\u51FA\u3057\u3001\u3072\u3068\u308A\u3067\u62B1\u3048\u4E0A\u3052\u3088\u3046\u3068\u3059\u308B",
+          label: "凍った車道へ走って飛び出し、ひとりで抱え上げようとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u81EA\u5206\u3082\u3059\u3079\u3063\u3066\u8EE2\u3093\u3060\u308A\u3001\u30B9\u30EA\u30C3\u30D7\u3057\u305F\u8ECA\u306B\u3076\u3064\u304B\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！自分もすべって転んだり、スリップした車にぶつかる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u5BD2\u3044\u304B\u3089\u3068\u982D\u3092\u6253\u3063\u305F\u4EBA\u3092\u7121\u7406\u306B\u7ACB\u305F\u305B\u3066\u6B69\u304B\u305B\u308B",
+          label: "寒いからと頭を打った人を無理に立たせて歩かせる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u982D\u3084\u8170\u3092\u6253\u3063\u3066\u3044\u308B\u3068\u304D\u306F\u7121\u7406\u306B\u52D5\u304B\u3055\u305A\u3001\u6551\u6025\u968A\u306E\u5230\u7740\u3092\u5F85\u3068\u3046\u3002"
+          feedback: "きけん！頭や腰を打っているときは無理に動かさず、救急隊の到着を待とう。"
         }
       ],
-      explanation: "\u51AC\u306E\u51CD\u3063\u305F\u9053\u8DEF\uFF08\u30A2\u30A4\u30B9\u30D0\u30FC\u30F3\uFF09\u306F\u4EBA\u3082\u8ECA\u3082\u3068\u3066\u3082\u3059\u3079\u308A\u3084\u3059\u304F\u306A\u308A\u307E\u3059\u3002\u8EE2\u3093\u3067\u52D5\u3051\u306A\u3044\u4EBA\u3092\u898B\u305F\u3089\u3001\u8ECA\u3068\u8DB3\u5143\u306B\u6C17\u3092\u3064\u3051\u306A\u304C\u3089\u3059\u3050119\u756A\u3057\u3088\u3046\u3002"
+      explanation: "冬の凍った道路（アイスバーン）は人も車もとてもすべりやすくなります。転んで動けない人を見たら、車と足元に気をつけながらすぐ119番しよう。"
     },
     {
       id: "season_winter_roof_snow_hazard",
       category: "water_disaster",
-      difficulty: "\u6A19\u6E96",
+      difficulty: "標準",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "winter_roof_snow_hazard",
       onlySeasons: ["winter"],
-      title: "\u5C4B\u6839\u306E\u5927\u304D\u306A\u96EA\u306E\u304B\u305F\u307E\u308A\u304C\u6B69\u9053\u3078\u843D\u3061\u305D\u3046\uFF01",
-      sceneDesc: "\u4F4F\u5B85\u306E\u5C4B\u6839\u306B\u7A4D\u3082\u3063\u305F\u5206\u539A\u3044\u96EA\u306E\u304B\u305F\u307E\u308A\u3068\u5927\u304D\u306A\u3064\u3089\u3089\u304C\u4ECA\u306B\u3082\u305A\u308A\u843D\u3061\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u307E\u3059\uFF01\u3057\u304B\u3082\u3001\u3059\u3050\u4E0B\u306E\u8ED2\u5148\u8FD1\u304F\u306B\u6C17\u3065\u304B\u305A\u4EBA\u304C\u7ACB\u3063\u3066\u3044\u3066\u5927\u5909\u5371\u967A\u3067\u3059\u3002",
+      title: "屋根の大きな雪のかたまりが歩道へ落ちそう！",
+      sceneDesc: "住宅の屋根に積もった分厚い雪のかたまりと大きなつららが今にもずり落ちそうになっています！しかも、すぐ下の軒先近くに気づかず人が立っていて大変危険です。",
       correctNumber: "119",
-      numberHint: "\u843D\u96EA\u3067\u4EBA\u304C\u4E0B\u6577\u304D\u306B\u306A\u308B\u304A\u305D\u308C\u304C\u3042\u308B\u7DCA\u6025\u306E\u5371\u967A\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01",
+      numberHint: "落雪で人が下敷きになるおそれがある緊急の危険は、消防・救助隊の「119番」に知らせよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u5C4B\u6839\u306E\u5927\u304D\u306A\u96EA\u306E\u304B\u305F\u307E\u308A\u304C\u4ECA\u306B\u3082\u843D\u3061\u305D\u3046\u3067\u4E0B\u306B\u4EBA\u304C\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u897F\u306E\u4F4F\u5B85\u8857\u306E\u6B69\u9053\u6CBF\u3044", required: true },
-        { id: "r3", label: "\u5927\u304D\u306A\u3064\u3089\u3089\u3068\u96EA\u304C\u305A\u308A\u843D\u3061\u3066\u304D\u3066\u3044\u308B\u5371\u967A\u306A\u72B6\u6CC1", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u5C4B\u6839\u74E6\u306E\u8272\u3084\u5F62\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "屋根の大きな雪のかたまりが今にも落ちそうで下に人がいる", required: true },
+        { id: "r2", label: "街の南西の住宅街の歩道沿い", required: true },
+        { id: "r3", label: "大きなつららと雪がずり落ちてきている危険な状況", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "屋根瓦の色や形を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u5C4B\u6839\u306E\u4E0B\u306B\u306F\u7D76\u5BFE\u306B\u5165\u3089\u305A\u3001\u96E2\u308C\u305F\u5B89\u5168\u306A\u5834\u6240\u304B\u3089\u300C\u4E0A\u3092\u898B\u3066\uFF01\u5371\u306A\u3044\u3088\uFF01\u300D\u3068\u58F0\u3092\u304B\u3051\u308B",
+          label: "屋根の下には絶対に入らず、離れた安全な場所から「上を見て！危ないよ！」と声をかける",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u5C4B\u6839\u304B\u3089\u306E\u843D\u96EA\u306F\u3068\u3066\u3082\u91CD\u304F\u3066\u5371\u967A\u3060\u304B\u3089\u3001\u96E2\u308C\u305F\u5834\u6240\u304B\u3089\u77E5\u3089\u305B\u3066\u52A9\u3051\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！屋根からの落雪はとても重くて危険だから、離れた場所から知らせて助けを呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u5C4B\u6839\u306E\u771F\u4E0B\u307E\u3067\u8D70\u3063\u3066\u884C\u3063\u3066\u3001\u305D\u306E\u4EBA\u306E\u624B\u3092\u5F15\u3063\u5F35\u308B",
+          label: "屋根の真下まで走って行って、その人の手を引っ張る",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u3061\u3087\u3046\u3069\u96EA\u304C\u843D\u3061\u3066\u304D\u3066\u4E00\u7DD2\u306B\u4E0B\u6577\u304D\u306B\u306A\u308B\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！ちょうど雪が落ちてきて一緒に下敷きになる危険があるよ。"
         },
         {
           id: "a3",
-          label: "\u96EA\u7389\u3092\u6295\u3052\u3066\u5C4B\u6839\u306E\u96EA\u3092\u5148\u306B\u843D\u3068\u305D\u3046\u3068\u3059\u308B",
+          label: "雪玉を投げて屋根の雪を先に落とそうとする",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u6025\u306B\u5927\u91CF\u306E\u96EA\u304C\u843D\u3061\u3066\u304D\u3066\u4E0B\u306E\u4EBA\u306B\u5F53\u305F\u3063\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！急に大量の雪が落ちてきて下の人に当たってしまうよ。"
         }
       ],
-      explanation: "\u51AC\u306F\u5C4B\u6839\u306B\u7A4D\u3082\u3063\u305F\u96EA\u3084\u3064\u3089\u3089\u304C\u3001\u5C11\u3057\u6696\u304B\u304F\u306A\u308B\u3068\u4E00\u6C17\u306B\u305A\u308A\u843D\u3061\u3066\u304D\u307E\u3059\u3002\u8ED2\u5148\u306E\u4E0B\u306F\u6B69\u304B\u305A\u3001\u5371\u967A\u306A\u843D\u96EA\u3092\u898B\u3064\u3051\u305F\u3089\u96E2\u308C\u3066\u77E5\u3089\u305B\u3088\u3046\u3002"
+      explanation: "冬は屋根に積もった雪やつららが、少し暖かくなると一気にずり落ちてきます。軒先の下は歩かず、危険な落雪を見つけたら離れて知らせよう。"
     },
     {
       id: "season_winter_heater_fire",
       category: "fire",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "residential",
-      locationName: "\u4F4F\u5B85\u8857",
+      locationName: "住宅街",
       visualType: "winter_heater_fire",
       onlySeasons: ["winter"],
-      title: "\u30B9\u30C8\u30FC\u30D6\u304B\u3089\u706B\u304C\u51FA\u305F\uFF01\uFF1F\u51AC\u306E\u4F4F\u5B85\u304B\u3089\u9ED2\u3044\u7159\uFF01",
-      sceneDesc: "\u4F4F\u5B85\u306E\u7A93\u304B\u3089\u30E2\u30AF\u30E2\u30AF\u3068\u9ED2\u3044\u7159\u3068\u8D64\u3044\u708E\u304C\u898B\u3048\u307E\u3059\uFF01\u3069\u3046\u3084\u3089\u90E8\u5C4B\u3067\u4E7E\u304B\u3057\u3066\u3044\u305F\u6D17\u6FEF\u7269\u304C\u30B9\u30C8\u30FC\u30D6\u306E\u4E0A\u306B\u843D\u3061\u3066\u706B\u304C\u3064\u3044\u305F\u3088\u3046\u3067\u3059\u3002",
+      title: "ストーブから火が出た！？冬の住宅から黒い煙！",
+      sceneDesc: "住宅の窓からモクモクと黒い煙と赤い炎が見えます！どうやら部屋で乾かしていた洗濯物がストーブの上に落ちて火がついたようです。",
       correctNumber: "119",
-      numberHint: "\u5BB6\u306E\u4E2D\u304B\u3089\u9ED2\u3044\u7159\u3068\u708E\u304C\u898B\u3048\u305F\u3089\u706B\u4E8B\u3060\u3088\uFF01\u8FF7\u308F\u305A\u6D88\u9632\u306E\u300C119\u756A\u300D\u306B\u901A\u5831\u3057\u3088\u3046\uFF01",
+      numberHint: "家の中から黒い煙と炎が見えたら火事だよ！迷わず消防の「119番」に通報しよう！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u4F4F\u5B85\u306E\u90E8\u5C4B\u304B\u3089\u706B\u304C\u51FA\u3066\u9ED2\u3044\u7159\u3068\u708E\u304C\u4E0A\u304C\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u897F\u306E\u4F4F\u5B85\u8857", required: true },
-        { id: "r3", label: "\u7A93\u304B\u3089\u708E\u304C\u898B\u3048\u3066\u3044\u3066\u3001\u5BB6\u306E\u4E2D\u306B\u4EBA\u304C\u3044\u308B\u304B\u3082\u3057\u308C\u306A\u3044", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u30B9\u30C8\u30FC\u30D6\u306E\u30E1\u30FC\u30AB\u30FC\u540D\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "住宅の部屋から火が出て黒い煙と炎が上がっている", required: true },
+        { id: "r2", label: "街の南西の住宅街", required: true },
+        { id: "r3", label: "窓から炎が見えていて、家の中に人がいるかもしれない", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "ストーブのメーカー名を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u7159\u3092\u5438\u308F\u306A\u3044\u3088\u3046\u98A8\u4E0A\u306E\u5B89\u5168\u306A\u5834\u6240\u3078\u96E2\u308C\u3001\u5927\u58F0\u3067\u8FD1\u6240\u306E\u5927\u4EBA\u306B\u300C\u706B\u4E8B\u3060\uFF01\u300D\u3068\u77E5\u3089\u305B\u308B",
+          label: "煙を吸わないよう風上の安全な場所へ離れ、大声で近所の大人に「火事だ！」と知らせる",
           verdict: "safe",
-          feedback: "\u30D0\u30C3\u30C1\u30EA\uFF01\u51AC\u306F\u30B9\u30C8\u30FC\u30D6\u706B\u707D\u304C\u591A\u3044\u5B63\u7BC0\u3002\u8FD1\u3065\u304B\u305A\u3059\u3050119\u756A\u3068\u5927\u4EBA\u306B\u77E5\u3089\u305B\u3088\u3046\uFF01"
+          feedback: "バッチリ！冬はストーブ火災が多い季節。近づかずすぐ119番と大人に知らせよう！"
         },
         {
           id: "a2",
-          label: "\u5BB6\u306E\u7384\u95A2\u3092\u958B\u3051\u3066\u4E2D\u306B\u5165\u308A\u3001\u81EA\u5206\u3067\u30B9\u30C8\u30FC\u30D6\u3092\u6B62\u3081\u306B\u884C\u304F",
+          label: "家の玄関を開けて中に入り、自分でストーブを止めに行く",
           verdict: "danger",
-          feedback: "\u3060\u3044\u304D\u3051\u3093\uFF01\u5BB6\u306E\u4E2D\u306F\u6709\u6BD2\u306A\u7159\u304C\u5145\u6E80\u3057\u3066\u3044\u3066\u3001\u606F\u304C\u3067\u304D\u306A\u304F\u306A\u3063\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "だいきけん！家の中は有毒な煙が充満していて、息ができなくなってしまうよ！"
         },
         {
           id: "a3",
-          label: "\u96EA\u3092\u4E21\u624B\u3067\u3059\u304F\u3063\u3066\u7A93\u304B\u3089\u6295\u3052\u5165\u308C\u308B",
+          label: "雪を両手ですくって窓から投げ入れる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u706B\u306E\u52E2\u3044\u306B\u306F\u307E\u3063\u305F\u304F\u52B9\u304B\u305A\u3001\u3084\u3051\u3069\u3084\u7159\u3092\u5438\u3046\u5371\u967A\u304C\u3042\u308B\u3088\u3002"
+          feedback: "きけん！火の勢いにはまったく効かず、やけどや煙を吸う危険があるよ。"
         }
       ],
-      explanation: "\u51AC\u306F\u30B9\u30C8\u30FC\u30D6\u306E\u8FD1\u304F\u306B\u6D17\u6FEF\u7269\u3084\u5E03\u56E3\u3092\u7F6E\u3044\u305F\u3053\u3068\u304C\u539F\u56E0\u306E\u706B\u4E8B\u304C\u3068\u3066\u3082\u591A\u304F\u306A\u308A\u307E\u3059\u3002\u7159\u3084\u708E\u3092\u898B\u305F\u3089\u4E2D\u306B\u5165\u3089\u305A\u3001\u3059\u3050119\u756A\u3057\u3066\u907F\u96E3\u3057\u3088\u3046\u3002"
+      explanation: "冬はストーブの近くに洗濯物や布団を置いたことが原因の火事がとても多くなります。煙や炎を見たら中に入らず、すぐ119番して避難しよう。"
     },
     {
       id: "season_winter_frozen_pond_child",
       category: "water_disaster",
-      difficulty: "\u57FA\u672C",
+      difficulty: "基本",
       locationId: "park",
-      locationName: "\u516C\u5712",
+      locationName: "公園",
       visualType: "winter_frozen_pond_child",
       onlySeasons: ["winter"],
-      title: "\u51CD\u3063\u305F\u516C\u5712\u306E\u6C60\u306E\u4E0A\u306B\u5B50\u3069\u3082\u304C\u4E57\u3063\u3066\u6C37\u304C\u5272\u308C\u305D\u3046\uFF01",
-      sceneDesc: "\u51AC\u306E\u5BD2\u3055\u3067\u8584\u304F\u51CD\u3063\u305F\u516C\u5712\u306E\u6C60\u306E\u4E0A\u306B\u3001\u5B50\u3069\u3082\u304C\u4E57\u3063\u3066\u6B69\u3044\u3066\u3057\u307E\u3044\u3001\u8DB3\u5143\u306E\u6C37\u306B\u30DF\u30B7\u30DF\u30B7\u3068\u30D2\u30D3\u304C\u5165\u3063\u3066\u4ECA\u306B\u3082\u51B7\u305F\u3044\u6C34\u3078\u843D\u3061\u305D\u3046\u3067\u3059\uFF01",
+      title: "凍った公園の池の上に子どもが乗って氷が割れそう！",
+      sceneDesc: "冬の寒さで薄く凍った公園の池の上に、子どもが乗って歩いてしまい、足元の氷にミシミシとヒビが入って今にも冷たい水へ落ちそうです！",
       correctNumber: "119",
-      numberHint: "\u51CD\u3063\u305F\u6C60\u306B\u843D\u3061\u305D\u3046\u306A\u7DCA\u6025\u306E\u6551\u52A9\u306F\u3001\u6D88\u9632\u30FB\u6551\u52A9\u968A\u306E\u300C119\u756A\u300D\u3060\u3088\uFF01",
+      numberHint: "凍った池に落ちそうな緊急の救助は、消防・救助隊の「119番」だよ！",
       dispatchUnit: "fire",
       reportOptions: [
-        { id: "r1", label: "\u51CD\u3063\u305F\u6C60\u306E\u4E0A\u306B\u5B50\u3069\u3082\u304C\u4E57\u3063\u3066\u6C37\u304C\u5272\u308C\u305D\u3046\u306B\u306A\u3063\u3066\u3044\u308B", required: true },
-        { id: "r2", label: "\u8857\u306E\u5357\u5074\u306B\u3042\u308B\u516C\u5712\u306E\u6C60", required: true },
-        { id: "r3", label: "\u6C37\u306B\u30D2\u30D3\u304C\u5165\u3063\u3066\u304A\u308A\u3001\u51B7\u305F\u3044\u6C34\u306B\u843D\u3061\u305D\u3046\u3067\u5371\u967A", required: true },
-        { id: "r4", label: "\u81EA\u5206\u306E\u540D\u524D\u3068\u9023\u7D61\u5148\u3092\u4F1D\u3048\u308B", required: true },
-        { id: "r5", label: "\u96EA\u3060\u308B\u307E\u306E\u5E3D\u5B50\u306E\u8272\u3092\u4F1D\u3048\u308B", required: false }
+        { id: "r1", label: "凍った池の上に子どもが乗って氷が割れそうになっている", required: true },
+        { id: "r2", label: "街の南側にある公園の池", required: true },
+        { id: "r3", label: "氷にヒビが入っており、冷たい水に落ちそうで危険", required: true },
+        { id: "r4", label: "自分の名前と連絡先を伝える", required: true },
+        { id: "r5", label: "雪だるまの帽子の色を伝える", required: false }
       ],
       actionOptions: [
         {
           id: "a1",
-          label: "\u81EA\u5206\u306F\u7D76\u5BFE\u306B\u6C37\u306E\u4E0A\u306B\u4E57\u3089\u305A\u3001\u6C60\u306E\u3075\u3061\u304B\u3089\u96E2\u308C\u3066\u300C\u52D5\u304B\u306A\u3044\u3067\uFF01\u300D\u3068\u58F0\u3092\u304B\u3051\u3001\u5927\u4EBA\u3068119\u756A\u3092\u547C\u3076",
+          label: "自分は絶対に氷の上に乗らず、池のふちから離れて「動かないで！」と声をかけ、大人と119番を呼ぶ",
           verdict: "safe",
-          feedback: "\u5927\u6B63\u89E3\uFF01\u52A9\u3051\u3088\u3046\u3068\u3057\u3066\u6C37\u306E\u4E0A\u306B\u4E57\u308B\u30682\u4EBA\u3068\u3082\u843D\u3061\u3066\u3057\u307E\u3046\u304B\u3089\u3001\u5B89\u5168\u306A\u9678\u304B\u3089\u6551\u52A9\u3092\u547C\u307C\u3046\uFF01"
+          feedback: "大正解！助けようとして氷の上に乗ると2人とも落ちてしまうから、安全な陸から救助を呼ぼう！"
         },
         {
           id: "a2",
-          label: "\u6025\u3044\u3067\u81EA\u5206\u3082\u6C37\u306E\u4E0A\u3092\u6B69\u3044\u3066\u884C\u3063\u3066\u624B\u3092\u3064\u304B\u3080",
+          label: "急いで自分も氷の上を歩いて行って手をつかむ",
           verdict: "danger",
-          feedback: "\u3060\u3044\u304D\u3051\u3093\uFF01\u4F53\u91CD\u304C\u5897\u3048\u3066\u4E00\u6C17\u306B\u6C37\u304C\u5272\u308C\u3001\u4E00\u7DD2\u306B\u51B7\u305F\u3044\u6C60\u3078\u843D\u3061\u3066\u3057\u307E\u3046\u3088\uFF01"
+          feedback: "だいきけん！体重が増えて一気に氷が割れ、一緒に冷たい池へ落ちてしまうよ！"
         },
         {
           id: "a3",
-          label: "\u6C37\u306E\u5F37\u3055\u3092\u78BA\u304B\u3081\u308B\u305F\u3081\u3001\u6C60\u306E\u3075\u3061\u3067\u30B8\u30E3\u30F3\u30D7\u3057\u3066\u307F\u308B",
+          label: "氷の強さを確かめるため、池のふちでジャンプしてみる",
           verdict: "danger",
-          feedback: "\u304D\u3051\u3093\uFF01\u632F\u52D5\u3067\u6C37\u306E\u30D2\u30D3\u304C\u5E83\u304C\u3063\u3066\u5272\u308C\u3066\u3057\u307E\u3046\u3088\u3002"
+          feedback: "きけん！振動で氷のヒビが広がって割れてしまうよ。"
         }
       ],
-      explanation: "\u51AC\u306E\u6C60\u3084\u5DDD\u306E\u6C37\u306F\u898B\u305F\u76EE\u3088\u308A\u305A\u3063\u3068\u8584\u304F\u3001\u4E57\u308B\u3068\u7C21\u5358\u306B\u5272\u308C\u3066\u3057\u307E\u3044\u307E\u3059\u3002\u7D76\u5BFE\u306B\u6C37\u306E\u4E0A\u306B\u306F\u4E57\u3089\u305A\u3001\u5371\u306A\u3044\u4EBA\u3092\u898B\u305F\u3089\u3059\u3050119\u756A\u3068\u5927\u4EBA\u3092\u547C\u307C\u3046\u3002"
+      explanation: "冬の池や川の氷は見た目よりずっと薄く、乗ると簡単に割れてしまいます。絶対に氷の上には乗らず、危ない人を見たらすぐ119番と大人を呼ぼう。"
     }
   ];
 
@@ -5737,35 +5737,35 @@
     "night"
   ];
   var SEASON_LABELS = {
-    spring: { label: "\u6625", shortLabel: "\u6625", icon: "\u{1F338}" },
-    summer: { label: "\u590F\u30FB\u590F\u796D\u308A", shortLabel: "\u590F\u796D\u308A", icon: "\u{1F3EE}" },
-    autumn: { label: "\u79CB", shortLabel: "\u79CB", icon: "\u{1F341}" },
-    winter: { label: "\u51AC\u30FB\u96EA\u666F\u8272", shortLabel: "\u51AC\u30FB\u96EA", icon: "\u2744\uFE0F" }
+    spring: { label: "春", shortLabel: "春", icon: "🌸" },
+    summer: { label: "夏・夏祭り", shortLabel: "夏祭り", icon: "🏮" },
+    autumn: { label: "秋", shortLabel: "秋", icon: "🍁" },
+    winter: { label: "冬・雪景色", shortLabel: "冬・雪", icon: "❄️" }
   };
   var TIME_OF_DAY_LABELS = {
-    morning: { label: "\u671D", icon: "\u{1F305}" },
-    day: { label: "\u663C", icon: "\u2600\uFE0F" },
-    evening: { label: "\u5915\u65B9", icon: "\u{1F307}" },
-    night: { label: "\u591C", icon: "\u{1F319}" }
+    morning: { label: "朝", icon: "🌅" },
+    day: { label: "昼", icon: "☀️" },
+    evening: { label: "夕方", icon: "🌇" },
+    night: { label: "夜", icon: "🌙" }
   };
   var WEATHER_LABELS = {
-    sunny: { label: "\u6674\u308C", icon: "\u2600\uFE0F" },
-    rainy: { label: "\u96E8", icon: "\u2614" }
+    sunny: { label: "晴れ", icon: "☀️" },
+    rainy: { label: "雨", icon: "☔" }
   };
   function formatEnvironmentBadge(env) {
     const s = SEASON_LABELS[env.season];
     const t = TIME_OF_DAY_LABELS[env.timeOfDay];
-    const wIcon = env.weather === "rainy" ? env.season === "winter" ? "\u{1F328}\uFE0F" : "\u2614" : env.timeOfDay === "night" ? "\u2728" : "\u{1F324}\uFE0F";
-    const wLabel = env.weather === "rainy" && env.season === "winter" ? "\u96EA" : WEATHER_LABELS[env.weather].label;
-    return `${s.icon} ${s.shortLabel}\u30FB${t.icon} ${t.label}\u30FB${wIcon} ${wLabel}`;
+    const wIcon = env.weather === "rainy" ? env.season === "winter" ? "🌨️" : "☔" : env.timeOfDay === "night" ? "✨" : "🌤️";
+    const wLabel = env.weather === "rainy" && env.season === "winter" ? "雪" : WEATHER_LABELS[env.weather].label;
+    return `${s.icon} ${s.shortLabel}・${t.icon} ${t.label}・${wIcon} ${wLabel}`;
   }
   var CATEGORY_LABELS = {
-    fire: "\u706B\u707D",
-    medical: "\u6551\u6025",
-    traffic: "\u4EA4\u901A\u4E8B\u6545",
-    crime: "\u72AF\u7F6A\u30FB\u9632\u72AF",
-    water_disaster: "\u6C34\u30FB\u81EA\u7136\u707D\u5BB3",
-    comprehensive: "\u7DCF\u5408\u5224\u65AD"
+    fire: "火災",
+    medical: "救急",
+    traffic: "交通事故",
+    crime: "犯罪・防犯",
+    water_disaster: "水・自然災害",
+    comprehensive: "総合判断"
   };
   var ALL_CATEGORIES = [
     "fire",
@@ -5861,9 +5861,9 @@
     ).length;
     if (save.missionsCleared >= 8 && save.correctReports >= 15 && save.safeActions >= 15 && coveredCategories >= 5) {
       return {
-        rank: "\u8857\u306E\u5B89\u5168\u30DE\u30B9\u30BF\u30FC",
-        badge: "\u2605",
-        nextGoalText: "\u6700\u9AD8\u30E9\u30F3\u30AF\u9054\u6210\uFF01\u3053\u308C\u304B\u3089\u3082\u8857\u3092\u898B\u5B88\u308D\u3046",
+        rank: "街の安全マスター",
+        badge: "★",
+        nextGoalText: "最高ランク達成！これからも街を見守ろう",
         progressPct: 100
       };
     }
@@ -5874,9 +5874,9 @@
       const pC = Math.min(1, coveredCategories / 5);
       const pct2 = Math.round((pM2 + pR2 + pA2 + pC) / 4 * 100);
       return {
-        rank: "\u4E00\u4EBA\u524D\u306E\u76E3\u8996\u54E1",
-        badge: "\u25C6",
-        nextGoalText: `\u300C\u8857\u306E\u5B89\u5168\u30DE\u30B9\u30BF\u30FC\u300D\u307E\u3067\uFF1A\u4EFB\u52D98\u56DE\u30FB\u6B63\u3057\u3044\u901A\u583115\u56DE\u30FB5\u5206\u91CE\u4EE5\u4E0A\u30AF\u30EA\u30A2`,
+        rank: "一人前の監視員",
+        badge: "◆",
+        nextGoalText: `「街の安全マスター」まで：任務8回・正しい通報15回・5分野以上クリア`,
         progressPct: pct2
       };
     }
@@ -5885,9 +5885,9 @@
     const pA = Math.min(1, save.safeActions / 5);
     const pct = Math.round((pM + pR + pA) / 3 * 100);
     return {
-      rank: "\u898B\u7FD2\u3044\u76E3\u8996\u54E1",
-      badge: "\u25CF",
-      nextGoalText: `\u300C\u4E00\u4EBA\u524D\u306E\u76E3\u8996\u54E1\u300D\u307E\u3067\uFF1A\u4EFB\u52D93\u56DE\u30FB\u6B63\u3057\u3044\u901A\u58315\u56DE\u30FB\u5B89\u5168\u884C\u52D55\u56DE`,
+      rank: "見習い監視員",
+      badge: "●",
+      nextGoalText: `「一人前の監視員」まで：任務3回・正しい通報5回・安全行動5回`,
       progressPct: pct
     };
   }
@@ -5920,7 +5920,7 @@
       if (recentIds.has(s.id)) {
         weight *= 0.15;
       }
-      if (save.missionsCleared === 0 && s.difficulty === "\u57FA\u672C") {
+      if (save.missionsCleared === 0 && s.difficulty === "基本") {
         weight *= 2.5;
       }
       if (env) {
@@ -5976,7 +5976,7 @@
   var LANDMARKS = {
     mountain: {
       id: "mountain",
-      name: "\u88CF\u5C71\u30FB\u6797",
+      name: "裏山・林",
       x: 40,
       y: 40,
       w: 330,
@@ -5992,7 +5992,7 @@
     },
     station: {
       id: "station",
-      name: "\u99C5",
+      name: "駅",
       x: 425,
       y: 48,
       w: 440,
@@ -6008,7 +6008,7 @@
     },
     police_station: {
       id: "police_station",
-      name: "\u8B66\u5BDF\u7F72",
+      name: "警察署",
       x: 925,
       y: 55,
       w: 280,
@@ -6020,7 +6020,7 @@
     },
     fire_station: {
       id: "fire_station",
-      name: "\u6D88\u9632\u7F72",
+      name: "消防署",
       x: 1245,
       y: 55,
       w: 305,
@@ -6032,7 +6032,7 @@
     },
     school: {
       id: "school",
-      name: "\u5B66\u6821",
+      name: "学校",
       x: 55,
       y: 315,
       w: 390,
@@ -6048,7 +6048,7 @@
     },
     intersection: {
       id: "intersection",
-      name: "\u4EA4\u5DEE\u70B9",
+      name: "交差点",
       x: 515,
       y: 325,
       w: 350,
@@ -6064,7 +6064,7 @@
     },
     shopping: {
       id: "shopping",
-      name: "\u5546\u5E97\u8857",
+      name: "商店街",
       x: 930,
       y: 315,
       w: 380,
@@ -6080,7 +6080,7 @@
     },
     residential: {
       id: "residential",
-      name: "\u4F4F\u5B85\u8857",
+      name: "住宅街",
       x: 55,
       y: 665,
       w: 440,
@@ -6097,7 +6097,7 @@
     },
     park: {
       id: "park",
-      name: "\u516C\u5712",
+      name: "公園",
       x: 555,
       y: 665,
       w: 400,
@@ -6113,7 +6113,7 @@
     },
     river: {
       id: "river",
-      name: "\u5DDD\u30FB\u6A4B",
+      name: "川・橋",
       x: 1010,
       y: 650,
       w: 545,
@@ -6515,7 +6515,7 @@
         endR: 62,
         color: accent
       });
-      const label = unit === "fire" ? "\u{1F692} \u51FA\u52D5\uFF01" : unit === "ambulance" ? "\u{1F691} \u51FA\u52D5\uFF01" : "\u{1F693} \u51FA\u52D5\uFF01";
+      const label = unit === "fire" ? "🚒 出動！" : unit === "ambulance" ? "🚑 出動！" : "🚓 出動！";
       this.thankBubbles.push({
         x,
         y: y - 34,
@@ -6567,10 +6567,10 @@
         });
       }
     }
-    spawnCelebration(x, y, text = "\u3042\u308A\u304C\u3068\u3046\uFF01") {
+    spawnCelebration(x, y, text = "ありがとう！") {
       this.spawnResolutionEffect(x, y, "none", text);
     }
-    spawnResolutionEffect(x, y, unit, text = "\u3042\u308A\u304C\u3068\u3046\uFF01", vehicleX, vehicleY) {
+    spawnResolutionEffect(x, y, unit, text = "ありがとう！", vehicleX, vehicleY) {
       const confettiColors = [
         "#ffcf4a",
         "#ff7b6b",
@@ -8856,7 +8856,7 @@
           ctx.fillStyle = "#38bdf8";
           ctx.font = "bold 10px sans-serif";
           ctx.textAlign = "center";
-          ctx.fillText("\u266A", hr.x, iy + 3);
+          ctx.fillText("♪", hr.x, iy + 3);
         }
         ctx.restore();
       }
@@ -9450,7 +9450,7 @@
       this.drawVisualCue(ctx, decoy.scene.visualType, x, y, false, zoomRatio);
       if (decoy.checked) {
         if (zoomRatio >= 1.2) {
-          const label = "\u2713 \u3042\u3093\u3057\u3093";
+          const label = "✓ あんしん";
           ctx.font = 'bold 11px "VarelaRound", "IPAPGothic", sans-serif';
           const tw = ctx.measureText(label).width;
           const pw = tw + 14;
@@ -9467,7 +9467,7 @@
           ctx.fillText(label, x, y + 28);
         }
       } else if (zoomRatio >= 1.45 && !isFocused) {
-        const label = "\u{1F50D} \u8ABF\u3079\u308B";
+        const label = "🔍 調べる";
         ctx.font = 'bold 12px "VarelaRound", "IPAPGothic", sans-serif';
         const tw = ctx.measureText(label).width;
         const pw = tw + 16;
@@ -9499,7 +9499,7 @@
       const showAlert = !inc.scenario.subtle || zoomRatio >= 1.35 || isFocused;
       this.drawVisualCue(ctx, inc.scenario.visualType, x, y, showAlert, zoomRatio);
       if (zoomRatio >= 1.45 && inc.status === "active") {
-        const label = "\u{1F50D} \u8ABF\u3079\u308B";
+        const label = "🔍 調べる";
         ctx.font = 'bold 12px "VarelaRound", "IPAPGothic", sans-serif';
         const tw = ctx.measureText(label).width;
         const pw = tw + 16;
@@ -10818,6 +10818,8 @@
       __publicField(this, "recentScenarioIds", /* @__PURE__ */ new Set());
       // Per-mission stats
       __publicField(this, "missionFound", 0);
+      __publicField(this, "missionFoundTitles", []);
+      __publicField(this, "missionSafeTitles", []);
       __publicField(this, "missionCorrectReports", 0);
       __publicField(this, "missionSafeActions", 0);
       __publicField(this, "score", 0);
@@ -11152,6 +11154,8 @@
       this.activeDecoyIndex = -1;
       this.dispatches = [];
       this.missionFound = 0;
+      this.missionFoundTitles = [];
+      this.missionSafeTitles = [];
       this.missionCorrectReports = 0;
       this.missionSafeActions = 0;
       const missionEnv = this.pickMissionEnvironment();
@@ -11261,15 +11265,15 @@
       const remaining = this.incidents.filter((i) => i.status !== "resolved").length;
       const total = this.incidents.length;
       if (remaining > 0) {
-        this.missionPillText.textContent = `\u62E1\u5927\u3057\u3066\u89B3\u5BDF\u3057\u3088\u3046\uFF01 \u306E\u3053\u308A\u78BA\u8A8D\uFF1A${remaining} / ${total}`;
+        this.missionPillText.textContent = `拡大して観察しよう！ のこり確認：${remaining} / ${total}`;
       } else {
-        this.missionPillText.textContent = `\u3059\u3079\u3066\u306E\u78BA\u8A8D\u304C\u5B8C\u4E86\u3057\u307E\u3057\u305F\uFF01`;
+        this.missionPillText.textContent = `すべての確認が完了しました！`;
       }
     }
     updateMuteButtons() {
       const muted = this.sfx.isMuted();
       this.muteButtons.forEach((btn) => {
-        btn.textContent = muted ? "\u{1F507} \u6D88\u97F3" : "\u{1F50A} \u97F3\u3042\u308A";
+        btn.textContent = muted ? "🔇 消音" : "🔊 音あり";
         btn.setAttribute("aria-pressed", String(muted));
       });
     }
@@ -11324,24 +11328,24 @@
       <div class="call-btn-row">
         <button class="btn-call btn-110" id="btn-call-110" type="button">
           <div class="call-art-row">
-            <img class="call-art-img" src="${SPRITE_ART.unitPolice}" alt="\u30D1\u30C8\u30AB\u30FC">
+            <img class="call-art-img" src="${SPRITE_ART.unitPolice}" alt="パトカー">
           </div>
-          <span class="call-num">110\u756A</span>
-          <span class="call-sub">\u8B66\u5BDF\uFF08\u4E8B\u4EF6\u30FB\u9632\u72AF\u30FB\u4EA4\u901A\uFF09</span>
+          <span class="call-num">110番</span>
+          <span class="call-sub">警察（事件・防犯・交通）</span>
         </button>
         <button class="btn-call btn-119" id="btn-call-119" type="button">
           <div class="call-art-row">
-            <img class="call-art-img" src="${SPRITE_ART.unitFire}" alt="\u6D88\u9632\u8ECA">
-            <img class="call-art-img" src="${SPRITE_ART.unitAmbulance}" alt="\u6551\u6025\u8ECA">
+            <img class="call-art-img" src="${SPRITE_ART.unitFire}" alt="消防車">
+            <img class="call-art-img" src="${SPRITE_ART.unitAmbulance}" alt="救急車">
           </div>
-          <span class="call-num">119\u756A</span>
-          <span class="call-sub">\u6D88\u9632\u30FB\u6551\u6025\uFF08\u706B\u4E8B\u30FB\u6025\u75C5\u30FB\u6551\u52A9\uFF09</span>
+          <span class="call-num">119番</span>
+          <span class="call-sub">消防・救急（火事・急病・救助）</span>
         </button>
         <button class="btn-call btn-none" id="btn-call-none" type="button">
-          <img class="call-art-img" src="${SPRITE_ART.iconSafeCheck}" alt="\u5B89\u5168\u306A\u65E5\u5E38\u306E\u78BA\u8A8D">
+          <img class="call-art-img" src="${SPRITE_ART.iconSafeCheck}" alt="安全な日常の確認">
           <span class="btn-none-text">
-            <span class="call-num">\u901A\u5831\u3057\u306A\u3044\uFF08\u69D8\u5B50\u898B\u30FB\u5B89\u5168\u306A\u65E5\u5E38\uFF09</span>
-            <span class="call-sub">\u7DCA\u6025\u3067\u306F\u306A\u3044\u30FB\u5B89\u5168\u306A\u65E5\u5E38\u306E\u98A8\u666F</span>
+            <span class="call-num">通報しない（様子見・安全な日常）</span>
+            <span class="call-sub">緊急ではない・安全な日常の風景</span>
           </span>
         </button>
       </div>
@@ -11364,18 +11368,18 @@
         this.panelSlot.classList.remove("hidden");
         if (this.step === "decoy_check") {
           this.panelSlot.innerHTML = `
-          <div class="inv-card" role="dialog" aria-label="\u8857\u306E\u69D8\u5B50\u306E\u78BA\u8A8D">
+          <div class="inv-card" role="dialog" aria-label="街の様子の確認">
             <div class="scene-visual-wrap ${envCls}">
               <img class="scene-visual-img" src="${artSrc2}" alt="${sc2.title}">
               <div class="scene-overlay-top">
-                <span class="pill-cat">\u{1F50D} \u89B3\u5BDF\u30C1\u30A7\u30C3\u30AF</span>
-                <span class="pill-loc">\u{1F4CD} ${sc2.locationName}</span>
-                <button class="btn-close-sm" id="btn-inv-close" type="button" aria-label="\u9589\u3058\u308B">\u2715</button>
+                <span class="pill-cat">🔍 観察チェック</span>
+                <span class="pill-loc">📍 ${sc2.locationName}</span>
+                <button class="btn-close-sm" id="btn-inv-close" type="button" aria-label="閉じる">✕</button>
               </div>
               <div class="scene-caption-bar">${sc2.title}</div>
             </div>
             <p class="inv-desc">${sc2.sceneDesc}</p>
-            <div class="inv-question">\u7D75\u3092\u3088\u304F\u898B\u3066\u8003\u3048\u3088\u3046\uFF01\u901A\u5831\u306F\u5FC5\u8981\u304B\u306A\uFF1F</div>
+            <div class="inv-question">絵をよく見て考えよう！通報は必要かな？</div>
             ${this.renderFeedbackBox()}
             ${this.renderCallButtonsHtml()}
           </div>
@@ -11390,23 +11394,23 @@
           return;
         }
         this.panelSlot.innerHTML = `
-        <div class="inv-card inv-resolved" role="dialog" aria-label="\u89B3\u5BDF\u30C1\u30A7\u30C3\u30AF\u5B8C\u4E86">
+        <div class="inv-card inv-resolved" role="dialog" aria-label="観察チェック完了">
           <div class="scene-visual-wrap compact ${envCls}">
             <img class="scene-visual-img" src="${artSrc2}" alt="${sc2.title}">
             <div class="scene-overlay-top">
-              <span class="pill-good">\u2713 \u5B89\u5FC3\u78BA\u8A8D\uFF01</span>
-              <span class="pill-loc">\u{1F4CD} ${sc2.locationName}</span>
+              <span class="pill-good">✓ 安心確認！</span>
+              <span class="pill-loc">📍 ${sc2.locationName}</span>
             </div>
           </div>
           <div class="resolved-hero-row">
-            <img class="resolved-unit-img" src="${SPRITE_ART.iconSafeCheck}" alt="\u5B89\u5FC3\u78BA\u8A8D">
+            <img class="resolved-unit-img" src="${SPRITE_ART.iconSafeCheck}" alt="安心確認">
             <h2 class="inv-title">${sc2.safeFeedback}</h2>
           </div>
           <div class="explain-box">
-            <div class="explain-label">\u89B3\u5BDF\u306E\u30DD\u30A4\u30F3\u30C8</div>
+            <div class="explain-label">観察のポイント</div>
             <p class="explain-text">${sc2.explanation}</p>
           </div>
-          <button type="button" class="btn-primary btn-full" id="btn-decoy-done">\u8857\u306E\u898B\u56DE\u308A\u3092\u7D9A\u3051\u308B</button>
+          <button type="button" class="btn-primary btn-full" id="btn-decoy-done">街の見回りを続ける</button>
         </div>
       `;
         this.panelSlot.querySelector("#btn-decoy-done")?.addEventListener("click", () => {
@@ -11423,19 +11427,19 @@
       this.panelSlot.classList.remove("hidden");
       if (this.step === "choose_number") {
         this.panelSlot.innerHTML = `
-        <div class="inv-card" role="dialog" aria-label="\u72B6\u6CC1\u306E\u78BA\u8A8D\u3068\u901A\u5831\u5224\u65AD">
+        <div class="inv-card" role="dialog" aria-label="状況の確認と通報判断">
           <div class="scene-visual-wrap ${envCls}">
             <img class="scene-visual-img" src="${artSrc}" alt="${sc.title}">
             <div class="scene-overlay-top">
               <span class="pill-cat">${CATEGORY_LABELS[sc.category]}</span>
               <span class="pill-diff">${sc.difficulty}</span>
-              <span class="pill-loc">\u{1F4CD} ${sc.locationName}</span>
-              <button class="btn-close-sm" id="btn-inv-close" type="button" aria-label="\u9589\u3058\u308B">\u2715</button>
+              <span class="pill-loc">📍 ${sc.locationName}</span>
+              <button class="btn-close-sm" id="btn-inv-close" type="button" aria-label="閉じる">✕</button>
             </div>
             <div class="scene-caption-bar">${sc.title}</div>
           </div>
           <p class="inv-desc">${sc.sceneDesc}</p>
-          <div class="inv-question">\u7D75\u3092\u3088\u304F\u898B\u3066\u8003\u3048\u3088\u3046\uFF01\u3069\u3053\u306B\u901A\u5831\u3059\u308B\uFF1F</div>
+          <div class="inv-question">絵をよく見て考えよう！どこに通報する？</div>
           ${this.renderFeedbackBox()}
           ${this.renderCallButtonsHtml()}
         </div>
@@ -11450,31 +11454,31 @@
         return;
       }
       if (this.step === "report_info") {
-        const numLabel = sc.correctNumber === "110" ? "110\u756A\uFF08\u8B66\u5BDF\uFF09" : "119\u756A\uFF08\u6D88\u9632\u30FB\u6551\u6025\uFF09";
+        const numLabel = sc.correctNumber === "110" ? "110番（警察）" : "119番（消防・救急）";
         const optionsHtml = this.currentReportOptions.map((opt) => {
           const checked = this.selectedReportIds.has(opt.id);
           return `
             <button type="button" class="report-opt ${checked ? "selected" : ""}" data-opt-id="${opt.id}" aria-pressed="${checked}">
-              <span class="check-box">${checked ? "\u2713" : ""}</span>
+              <span class="check-box">${checked ? "✓" : ""}</span>
               <span class="opt-text">${opt.label}</span>
             </button>
           `;
         }).join("");
         this.panelSlot.innerHTML = `
-        <div class="inv-card" role="dialog" aria-label="\u6A21\u64EC\u901A\u5831">
+        <div class="inv-card" role="dialog" aria-label="模擬通報">
           <div class="scene-visual-wrap compact">
             <img class="scene-visual-img" src="${artSrc}" alt="${sc.title}">
             <div class="scene-overlay-top">
-              <span class="pill-num ${sc.correctNumber === "110" ? "p110" : "p119"}">\u{1F4DE} ${numLabel}</span>
-              <span class="pill-loc">\u{1F4CD} ${sc.locationName}</span>
+              <span class="pill-num ${sc.correctNumber === "110" ? "p110" : "p119"}">📞 ${numLabel}</span>
+              <span class="pill-loc">📍 ${sc.locationName}</span>
             </div>
             <div class="scene-caption-bar">${sc.title}</div>
           </div>
-          <h2 class="inv-title">\u5FC5\u8981\u306A\u60C5\u5831\u3092\u3059\u3079\u3066\u9078\u307C\u3046\uFF01</h2>
-          <p class="inv-sub">\u300C\u4F55\u304C\u30FB\u3069\u3053\u3067\u30FB\u3051\u304C\u4EBA/\u72B6\u6CC1\u30FB\u81EA\u5206\u306E\u540D\u524D\u3084\u9023\u7D61\u5148\u300D\u3092\u4F1D\u3048\u3088\u3046\uFF08\u8907\u6570\u9078\u629E\uFF09</p>
+          <h2 class="inv-title">必要な情報をすべて選ぼう！</h2>
+          <p class="inv-sub">「何が・どこで・けが人/状況・自分の名前や連絡先」を伝えよう（複数選択）</p>
           ${this.renderFeedbackBox()}
           <div class="report-list">${optionsHtml}</div>
-          <button type="button" class="btn-primary btn-full" id="btn-submit-report">\u3053\u306E\u5185\u5BB9\u3067\u901A\u5831\u3059\u308B</button>
+          <button type="button" class="btn-primary btn-full" id="btn-submit-report">この内容で通報する</button>
         </div>
       `;
         this.panelSlot.querySelectorAll(".report-opt").forEach((btn) => {
@@ -11502,19 +11506,19 @@
           </button>
         `
         ).join("");
-        const badgeText = sc.correctNumber === "none" ? "\u2713 \u901A\u5831\u4E0D\u8981\u3092\u898B\u629C\u3044\u305F\uFF01" : "\u2713 \u901A\u5831\u5B8C\u4E86\uFF01";
+        const badgeText = sc.correctNumber === "none" ? "✓ 通報不要を見抜いた！" : "✓ 通報完了！";
         this.panelSlot.innerHTML = `
-        <div class="inv-card" role="dialog" aria-label="\u81EA\u5206\u306E\u5B89\u5168\u884C\u52D5\u3092\u9078\u629E">
+        <div class="inv-card" role="dialog" aria-label="自分の安全行動を選択">
           <div class="scene-visual-wrap compact">
             <img class="scene-visual-img" src="${artSrc}" alt="${sc.title}">
             <div class="scene-overlay-top">
               <span class="pill-good">${badgeText}</span>
-              <span class="pill-loc">\u{1F4CD} ${sc.locationName}</span>
+              <span class="pill-loc">📍 ${sc.locationName}</span>
             </div>
             <div class="scene-caption-bar">${sc.title}</div>
           </div>
-          <h2 class="inv-title">\u3064\u304E\u306B\u3001\u81EA\u5206\u306F\u3069\u3046\u884C\u52D5\u3059\u308B\uFF1F</h2>
-          <p class="inv-sub">\u7D75\u306E\u72B6\u6CC1\u3092\u898B\u3066\u3001\u3044\u3061\u3070\u3093\u5B89\u5168\u306A\u884C\u52D5\u3092\u9078\u307C\u3046\uFF01</p>
+          <h2 class="inv-title">つぎに、自分はどう行動する？</h2>
+          <p class="inv-sub">絵の状況を見て、いちばん安全な行動を選ぼう！</p>
           ${this.renderFeedbackBox()}
           <div class="action-list">${actionsHtml}</div>
         </div>
@@ -11529,24 +11533,24 @@
       }
       if (this.step === "resolved") {
         const remaining = this.incidents.filter((i) => i.status !== "resolved").length;
-        const nextLabel = remaining > 0 ? "\u6B21\u306E\u5834\u6240\u3092\u3055\u304C\u3059" : "\u4EFB\u52D9\u306E\u7D50\u679C\u3092\u898B\u308B";
+        const nextLabel = remaining > 0 ? "次の場所をさがす" : "任務の結果を見る";
         const unitArt = getUnitSpritePath(sc.dispatchUnit);
-        const titleText = sc.dispatchUnit === "none" ? "\u5B89\u5168\u306A\u65E5\u5E38\u3092\u3057\u3063\u304B\u308A\u898B\u6975\u3081\u3089\u308C\u305F\u3088\uFF01" : `${sc.dispatchUnit === "fire" ? "\u6D88\u9632\u968A" : sc.dispatchUnit === "ambulance" ? "\u6551\u6025\u968A" : "\u8B66\u5BDF\u5B98"}\u304C\u5230\u7740\u3057\u3001\u5B89\u5168\u3092\u5B88\u308C\u305F\u3088\uFF01`;
+        const titleText = sc.dispatchUnit === "none" ? "安全な日常をしっかり見極められたよ！" : `${sc.dispatchUnit === "fire" ? "消防隊" : sc.dispatchUnit === "ambulance" ? "救急隊" : "警察官"}が到着し、安全を守れたよ！`;
         this.panelSlot.innerHTML = `
-        <div class="inv-card inv-resolved" role="dialog" aria-label="\u89E3\u6C7A\u30EC\u30DD\u30FC\u30C8">
+        <div class="inv-card inv-resolved" role="dialog" aria-label="解決レポート">
           <div class="scene-visual-wrap compact">
             <img class="scene-visual-img" src="${artSrc}" alt="${sc.title}">
             <div class="scene-overlay-top">
-              <span class="pill-good">${sc.dispatchUnit === "none" ? "\u2605 \u5B89\u5FC3\u78BA\u8A8D\uFF01" : "\u2605 \u89E3\u6C7A\uFF01"}</span>
-              <span class="pill-loc">\u{1F4CD} ${sc.locationName}</span>
+              <span class="pill-good">${sc.dispatchUnit === "none" ? "★ 安心確認！" : "★ 解決！"}</span>
+              <span class="pill-loc">📍 ${sc.locationName}</span>
             </div>
           </div>
           <div class="resolved-hero-row">
-            <img class="resolved-unit-img" src="${unitArt}" alt="\u5BFE\u5FDC\u30E6\u30CB\u30C3\u30C8">
+            <img class="resolved-unit-img" src="${unitArt}" alt="対応ユニット">
             <h2 class="inv-title">${titleText}</h2>
           </div>
           <div class="explain-box">
-            <div class="explain-label">\u5B89\u5168\u306E\u30DD\u30A4\u30F3\u30C8</div>
+            <div class="explain-label">安全のポイント</div>
             <p class="explain-text">${sc.explanation}</p>
           </div>
           <button type="button" class="btn-primary btn-full" id="btn-after-resolve">${nextLabel}</button>
@@ -11568,8 +11572,9 @@
       if (num === "none") {
         this.sfx.play("clear");
         decoy.checked = true;
+        this.missionSafeTitles.push(decoy.scene.title);
         this.score += 30;
-        this.renderer.spawnCelebration(decoy.x, decoy.y, "\u3042\u3093\u3057\u3093\uFF01");
+        this.renderer.spawnCelebration(decoy.x, decoy.y, "あんしん！");
         this.step = "decoy_resolved";
         this.feedbackMsg = "";
         this.renderInvestigationCard();
@@ -11577,7 +11582,7 @@
       } else {
         this.sfx.play("wrong");
         this.feedbackKind = "warn";
-        this.feedbackMsg = `\u30D2\u30F3\u30C8\uFF1A${decoy.scene.wrongCallHint}`;
+        this.feedbackMsg = `ヒント：${decoy.scene.wrongCallHint}`;
         this.renderInvestigationCard();
       }
     }
@@ -11595,7 +11600,7 @@
         this.sfx.play("wrong");
         inc.hadNumberMistake = true;
         this.feedbackKind = "warn";
-        this.feedbackMsg = `\u30D2\u30F3\u30C8\uFF1A${sc.numberHint}`;
+        this.feedbackMsg = `ヒント：${sc.numberHint}`;
         this.renderInvestigationCard();
       }
     }
@@ -11620,11 +11625,11 @@
         inc.hadReportMistake = true;
         this.feedbackKind = "warn";
         if (wrongSelected.length > 0 && missingRequired.length > 0) {
-          this.feedbackMsg = "\u3044\u3089\u306A\u3044\u60C5\u5831\u304C\u6DF7\u3056\u3063\u3066\u3044\u3066\u3001\u307E\u3060\u8DB3\u308A\u306A\u3044\u60C5\u5831\u3082\u3042\u308B\u3088\uFF01\u3082\u3046\u4E00\u5EA6\u3088\u304F\u898B\u3088\u3046\u3002";
+          this.feedbackMsg = "いらない情報が混ざっていて、まだ足りない情報もあるよ！もう一度よく見よう。";
         } else if (wrongSelected.length > 0) {
-          this.feedbackMsg = `\u300C${wrongSelected[0].label}\u300D\u306F\u901A\u5831\u306B\u5FC5\u8981\u306A\u3044\u60C5\u5831\u3060\u3088\u3002\u306F\u305A\u3057\u3066\u9078\u307C\u3046\uFF01`;
+          this.feedbackMsg = `「${wrongSelected[0].label}」は通報に必要ない情報だよ。はずして選ぼう！`;
         } else {
-          this.feedbackMsg = `\u307E\u3060\u4F1D\u3048\u5FD8\u308C\u3066\u3044\u308B\u5927\u4E8B\u306A\u60C5\u5831\u304C ${missingRequired.length} \u3064\u3042\u308B\u3088\uFF01\uFF08\u4F55\u304C\u30FB\u3069\u3053\u3067\u30FB\u3051\u304C\u4EBA/\u72B6\u6CC1\u30FB\u540D\u524D\u3084\u9023\u7D61\u5148\uFF09`;
+          this.feedbackMsg = `まだ伝え忘れている大事な情報が ${missingRequired.length} つあるよ！（何が・どこで・けが人/状況・名前や連絡先）`;
         }
         this.renderInvestigationCard();
       }
@@ -11645,14 +11650,14 @@
         this.sfx.play("wrong");
         inc.hadActionMistake = true;
         this.feedbackKind = "warn";
-        this.feedbackMsg = `\u26A0\uFE0F ${opt.feedback}`;
+        this.feedbackMsg = `⚠️ ${opt.feedback}`;
         this.renderInvestigationCard();
       }
     }
     resolveIncidentImmediately(incidentIndex) {
       const inc = this.incidents[incidentIndex];
       if (!inc) return;
-      this.finalizeIncident(inc, "\u3042\u3093\u3057\u3093\uFF01");
+      this.finalizeIncident(inc, "あんしん！");
     }
     beginDispatch(incidentIndex) {
       const inc = this.incidents[incidentIndex];
@@ -11687,7 +11692,7 @@
         sirenAccum: 0
       });
       this.renderer.spawnDispatchDeparture(startPt.x, startPt.y, sc.dispatchUnit);
-      const bannerLabel = sc.dispatchUnit === "fire" ? "\u{1F692} \u6D88\u9632\u8ECA\u304C\u51FA\u52D5\u3057\u307E\u3057\u305F\uFF01\u73FE\u5834\u3078\u5411\u304B\u3063\u3066\u3044\u307E\u3059\u2026" : sc.dispatchUnit === "ambulance" ? "\u{1F691} \u6551\u6025\u8ECA\u304C\u51FA\u52D5\u3057\u307E\u3057\u305F\uFF01\u73FE\u5834\u3078\u5411\u304B\u3063\u3066\u3044\u307E\u3059\u2026" : "\u{1F693} \u30D1\u30C8\u30AB\u30FC\u304C\u51FA\u52D5\u3057\u307E\u3057\u305F\uFF01\u73FE\u5834\u3078\u5411\u304B\u3063\u3066\u3044\u307E\u3059\u2026";
+      const bannerLabel = sc.dispatchUnit === "fire" ? "🚒 消防車が出動しました！現場へ向かっています…" : sc.dispatchUnit === "ambulance" ? "🚑 救急車が出動しました！現場へ向かっています…" : "🚓 パトカーが出動しました！現場へ向かっています…";
       this.dispatchBanner.textContent = bannerLabel;
       this.dispatchBanner.classList.remove("hidden");
       this.sfx.play("dispatch");
@@ -11697,7 +11702,7 @@
     onDispatchArrived(v) {
       const inc = this.incidents[v.incidentIndex];
       if (!inc) return;
-      const bubbleText = v.unit === "fire" ? inc.scenario.category === "fire" ? "\u706B\u304C\u6D88\u3048\u305F\u3088\uFF01\u3042\u308A\u304C\u3068\u3046\uFF01" : "\u52A9\u304B\u3063\u305F\u3088\uFF01\u3042\u308A\u304C\u3068\u3046\uFF01" : v.unit === "ambulance" ? "\u307B\u3063\u3068\u3057\u305F\u3088\uFF01\u3042\u308A\u304C\u3068\u3046\uFF01" : "\u5B89\u5FC3\u3057\u305F\u3088\uFF01\u3042\u308A\u304C\u3068\u3046\uFF01";
+      const bubbleText = v.unit === "fire" ? inc.scenario.category === "fire" ? "火が消えたよ！ありがとう！" : "助かったよ！ありがとう！" : v.unit === "ambulance" ? "ほっとしたよ！ありがとう！" : "安心したよ！ありがとう！";
       this.finalizeIncident(inc, bubbleText, v.x, v.y);
     }
     finalizeIncident(inc, bubbleText, vehicleX, vehicleY) {
@@ -11718,6 +11723,9 @@
       const cleanAction = !inc.hadActionMistake;
       const hadAnyMistake = !cleanReport || !cleanAction;
       this.missionFound += 1;
+      this.missionFoundTitles.push(
+        sc.correctNumber === "none" ? `${sc.title}（通報しない）` : `${sc.title}（${sc.correctNumber}番）`
+      );
       if (cleanReport) this.missionCorrectReports += 1;
       if (cleanAction) this.missionSafeActions += 1;
       this.score += 100 + (cleanReport ? 50 : 0) + (cleanAction ? 50 : 0);
@@ -11766,29 +11774,40 @@
       this.sfx.play("clear");
       this.renderer.resetCamera(false);
       const rankInfo = computeWatcherRank(this.save);
+      const reviewItems = [
+        ...this.missionFoundTitles.map((title) => `<li>見つけた異変：${title}</li>`),
+        ...this.missionSafeTitles.map(
+          (title) => `<li>安全な日常と見極めた：${title}</li>`
+        )
+      ].join("");
       this.modalSlot.classList.remove("hidden");
       this.modalSlot.innerHTML = `
       <div class="modal-backdrop">
-        <div class="modal-card mission-complete-card" role="dialog" aria-label="\u76E3\u8996\u4EFB\u52D9\u5B8C\u4E86">
-          <div class="mc-badge">\u2728 \u76E3\u8996\u4EFB\u52D9 \u30AF\u30EA\u30A2\uFF01 \u2728</div>
-          <h2 class="mc-title">\u8857\u306E\u5B89\u5168\u3092\u5B88\u308A\u304D\u308A\u307E\u3057\u305F\uFF01</h2>
+        <div class="modal-card mission-complete-card" role="dialog" aria-label="監視任務完了">
+          <div class="mc-badge">✨ 監視任務 クリア！ ✨</div>
+          <h2 class="mc-title">街の安全を守りきりました！</h2>
           <div class="mc-stats">
             <div class="stat-tile">
-              <div class="stat-val">${this.missionFound}\u4EF6</div>
-              <div class="stat-lbl">\u767A\u898B\u3057\u305F\u7570\u5909</div>
+              <div class="stat-val">${this.missionFound}件</div>
+              <div class="stat-lbl">発見した異変</div>
             </div>
             <div class="stat-tile">
-              <div class="stat-val">${this.missionCorrectReports}\u56DE</div>
-              <div class="stat-lbl">\u4E00\u767A\u3067\u6B63\u3057\u3044\u901A\u5831</div>
+              <div class="stat-val">${this.missionCorrectReports}回</div>
+              <div class="stat-lbl">一発で正しい通報</div>
             </div>
             <div class="stat-tile">
-              <div class="stat-val">${this.missionSafeActions}\u56DE</div>
-              <div class="stat-lbl">\u4E00\u767A\u3067\u5B89\u5168\u306A\u884C\u52D5</div>
+              <div class="stat-val">${this.missionSafeActions}回</div>
+              <div class="stat-lbl">一発で安全な行動</div>
             </div>
+          </div>
+          <div class="mc-review">
+            <div class="mc-review-title">今回のふりかえり</div>
+            <ul>${reviewItems}</ul>
+            <p class="mc-principle">近づかない・大人の人に知らせる・安全な場所から通報。この3つを覚えておこう。</p>
           </div>
           <div class="rank-panel">
             <div class="rank-row">
-              <span class="rank-label">\u73FE\u5728\u306E\u76E3\u8996\u54E1\u30E9\u30F3\u30AF</span>
+              <span class="rank-label">現在の監視員ランク</span>
               <span class="rank-name">${rankInfo.badge} ${rankInfo.rank}</span>
             </div>
             <div class="rank-bar-bg">
@@ -11797,9 +11816,9 @@
             <div class="rank-hint">${rankInfo.nextGoalText}</div>
           </div>
           <div class="mc-actions">
-            <button type="button" class="btn-primary" id="btn-next-mission">\u6B21\u306E\u76E3\u8996\u4EFB\u52D9\u3078</button>
-            <button type="button" class="btn-secondary" id="btn-mc-records">\u30D7\u30EC\u30A4\u8A18\u9332\u3092\u898B\u308B</button>
-            <button type="button" class="btn-ghost" id="btn-mc-title">\u30BF\u30A4\u30C8\u30EB\u3078</button>
+            <button type="button" class="btn-primary" id="btn-next-mission">次の監視任務へ</button>
+            <button type="button" class="btn-secondary" id="btn-mc-records">プレイ記録を見る</button>
+            <button type="button" class="btn-ghost" id="btn-mc-title">タイトルへ</button>
           </div>
         </div>
       </div>
@@ -11821,27 +11840,27 @@
     openRecordsModal() {
       const rankInfo = computeWatcherRank(this.save);
       const unlearned = getUnlearnedCategories(this.save);
-      const unlearnedText = unlearned.length > 0 ? unlearned.map((c) => CATEGORY_LABELS[c]).join("\u30FB") : "\u3059\u3079\u3066\u306E\u5206\u91CE\u3092\u3057\u3063\u304B\u308A\u5B66\u7FD2\u4E2D\uFF01";
+      const unlearnedText = unlearned.length > 0 ? unlearned.map((c) => CATEGORY_LABELS[c]).join("・") : "すべての分野をしっかり学習中！";
       const catRows = ALL_CATEGORIES.map((cat) => {
         const st = this.save.categoryStats[cat];
         return `
         <div class="cat-row">
           <span class="cat-name">${CATEGORY_LABELS[cat]}</span>
-          <span class="cat-val">\u89E3\u6C7A ${st.clears}\u56DE</span>
+          <span class="cat-val">解決 ${st.clears}回</span>
         </div>
       `;
       }).join("");
       this.modalSlot.classList.remove("hidden");
       this.modalSlot.innerHTML = `
       <div class="modal-backdrop" id="records-backdrop">
-        <div class="modal-card records-card" role="dialog" aria-label="\u30D7\u30EC\u30A4\u8A18\u9332">
+        <div class="modal-card records-card" role="dialog" aria-label="プレイ記録">
           <div class="rec-head">
-            <h2 class="rec-title">\u{1F4CB} \u30D7\u30EC\u30A4\u8A18\u9332</h2>
-            <button type="button" class="btn-close-sm" id="btn-close-records" aria-label="\u9589\u3058\u308B">\u2715</button>
+            <h2 class="rec-title">📋 プレイ記録</h2>
+            <button type="button" class="btn-close-sm" id="btn-close-records" aria-label="閉じる">✕</button>
           </div>
           <div class="rank-panel">
             <div class="rank-row">
-              <span class="rank-label">\u76E3\u8996\u54E1\u30E9\u30F3\u30AF</span>
+              <span class="rank-label">監視員ランク</span>
               <span class="rank-name">${rankInfo.badge} ${rankInfo.rank}</span>
             </div>
             <div class="rank-bar-bg">
@@ -11852,26 +11871,26 @@
           <div class="mc-stats">
             <div class="stat-tile">
               <div class="stat-val">${this.save.incidentsFound}</div>
-              <div class="stat-lbl">\u767A\u898B\u3057\u305F\u7570\u5909</div>
+              <div class="stat-lbl">発見した異変</div>
             </div>
             <div class="stat-tile">
               <div class="stat-val">${this.save.correctReports}</div>
-              <div class="stat-lbl">\u6B63\u3057\u3044\u901A\u5831</div>
+              <div class="stat-lbl">正しい通報</div>
             </div>
             <div class="stat-tile">
               <div class="stat-val">${this.save.safeActions}</div>
-              <div class="stat-lbl">\u5B89\u5168\u306A\u884C\u52D5</div>
+              <div class="stat-lbl">安全な行動</div>
             </div>
           </div>
           <div class="rec-section">
-            <div class="rec-sec-title">\u307E\u3060\u5B66\u7FD2\u3067\u304D\u3066\u3044\u306A\u3044\u30FB\u4F38\u3070\u305B\u308B\u5206\u91CE</div>
+            <div class="rec-sec-title">まだ学習できていない・伸ばせる分野</div>
             <div class="unlearned-pill">${unlearnedText}</div>
           </div>
           <div class="rec-section">
-            <div class="rec-sec-title">\u5206\u91CE\u5225\u306E\u8A18\u9332\uFF08\u5168${ALL_SCENARIOS.length}\u30B7\u30CA\u30EA\u30AA\u4E2D ${this.save.completedScenarioIds.length}\u4EF6\u30AF\u30EA\u30A2\uFF09</div>
+            <div class="rec-sec-title">分野別の記録（全${ALL_SCENARIOS.length}シナリオ中 ${this.save.completedScenarioIds.length}件クリア）</div>
             <div class="cat-grid">${catRows}</div>
           </div>
-          <button type="button" class="btn-primary btn-full" id="btn-ok-records">\u3068\u3058\u308B</button>
+          <button type="button" class="btn-primary btn-full" id="btn-ok-records">とじる</button>
         </div>
       </div>
     `;
@@ -11935,7 +11954,7 @@
           totalIncidents: 0,
           decoyCount: 0,
           investigationStep: "none",
-          rank: "\u898B\u7FD2\u3044\u76E3\u8996\u54E1",
+          rank: "見習い監視員",
           zoom: 1,
           season: this.currentEnv.season,
           timeOfDay: this.currentEnv.timeOfDay,

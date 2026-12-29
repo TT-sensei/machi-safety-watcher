@@ -79,6 +79,8 @@ export class MachiSafetyGame {
 
   // Per-mission stats
   private missionFound = 0;
+  private missionFoundTitles: string[] = [];
+  private missionSafeTitles: string[] = [];
   private missionCorrectReports = 0;
   private missionSafeActions = 0;
   private score = 0;
@@ -490,6 +492,8 @@ export class MachiSafetyGame {
     this.activeDecoyIndex = -1;
     this.dispatches = [];
     this.missionFound = 0;
+    this.missionFoundTitles = [];
+    this.missionSafeTitles = [];
     this.missionCorrectReports = 0;
     this.missionSafeActions = 0;
 
@@ -994,6 +998,7 @@ export class MachiSafetyGame {
     if (num === 'none') {
       this.sfx.play('clear');
       decoy.checked = true;
+      this.missionSafeTitles.push(decoy.scene.title);
       this.score += 30;
       this.renderer.spawnCelebration(decoy.x, decoy.y, 'あんしん！');
       this.step = 'decoy_resolved';
@@ -1187,6 +1192,11 @@ export class MachiSafetyGame {
     const hadAnyMistake = !cleanReport || !cleanAction;
 
     this.missionFound += 1;
+    this.missionFoundTitles.push(
+      sc.correctNumber === 'none'
+        ? `${sc.title}（通報しない）`
+        : `${sc.title}（${sc.correctNumber}番）`,
+    );
     if (cleanReport) this.missionCorrectReports += 1;
     if (cleanAction) this.missionSafeActions += 1;
     this.score += 100 + (cleanReport ? 50 : 0) + (cleanAction ? 50 : 0);
@@ -1245,6 +1255,12 @@ export class MachiSafetyGame {
     this.renderer.resetCamera(false);
 
     const rankInfo = computeWatcherRank(this.save);
+    const reviewItems = [
+      ...this.missionFoundTitles.map((title) => `<li>見つけた異変：${title}</li>`),
+      ...this.missionSafeTitles.map(
+        (title) => `<li>安全な日常と見極めた：${title}</li>`,
+      ),
+    ].join('');
     this.modalSlot.classList.remove('hidden');
     this.modalSlot.innerHTML = `
       <div class="modal-backdrop">
@@ -1264,6 +1280,11 @@ export class MachiSafetyGame {
               <div class="stat-val">${this.missionSafeActions}回</div>
               <div class="stat-lbl">一発で安全な行動</div>
             </div>
+          </div>
+          <div class="mc-review">
+            <div class="mc-review-title">今回のふりかえり</div>
+            <ul>${reviewItems}</ul>
+            <p class="mc-principle">近づかない・大人の人に知らせる・安全な場所から通報。この3つを覚えておこう。</p>
           </div>
           <div class="rank-panel">
             <div class="rank-row">

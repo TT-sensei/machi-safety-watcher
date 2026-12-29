@@ -34,5 +34,5 @@
 ## 開発メモ
 
 - ソースは `src/`（TypeScript）。公開用に `dist/bundle.js` へまとめています。
-- ビルド: `esbuild src/main.ts --bundle --format=iife --target=es2020 --outfile=dist/bundle.js`
+- ビルド: `esbuild src/main.ts --bundle --format=iife --target=es2020 --charset=utf8 --outfile=dist/bundle.js`
 - 画像の参照は `src/artAssets.ts` に集約しています（`assets/scenes/`・`assets/sprites/`・`assets/backgrounds/`）。
