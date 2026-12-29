@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>まちの安全監視員｜TT-sensei</title>
+    <meta name="description" content="ミニチュアの街を見わたして、異変と安全な日常を見極める小学3・4年生向け社会・安全学習ゲーム。110番と119番の使い分け、通報で伝えること、安全な行動を練習します。">
+    <meta name="theme-color" content="#dce7c8">
+    <style>
+      @font-face {
+        font-family: 'VarelaRound';
+        src: url('assets/fonts/VarelaRound-Regular.ttf') format('truetype');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --cream: #fffaf0;
+        --cream-soft: #f7efe0;
+        --wood: #6b4c32;
+        --ink: #2c241b;
+        --ink-soft: #5c4e3e;
+        --accent: #e67e22;
+        --accent-dark: #c96612;
+        --police: #1d4ed8;
+        --police-dark: #1e3a8a;
+        --fire: #dc2626;
+        --fire-dark: #991b1b;
+        --safe: #15803d;
+        --safe-bg: #ecfdf5;
+        --warn-bg: #fef3c7;
+        --warn-border: #d97706;
+        --shadow: 0 10px 28px rgba(44, 36, 27, 0.22);
+      }
+
+      * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100dvh;
+        overflow: hidden;
+        background: #dce7c8;
+        font-family:
+          'VarelaRound',
+          'Hiragino Maru Gothic ProN',
+          'Yu Gothic',
+          'Meiryo',
+          'IPAPGothic',
+          'Noto Sans JP',
+          sans-serif;
+        color: var(--ink);
+        user-select: none;
+      }
+
+      #town-canvas {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+        touch-action: none;
+        cursor: grab;
+      }
+
+      #town-canvas:active {
+        cursor: grabbing;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      /* Overlay container (pointer-events pass through to canvas except interactive elements) */
+      #ui-root {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      /* Title Overlay */
+      #title-overlay {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: max(16px, env(safe-area-inset-top))
+          max(16px, env(safe-area-inset-right))
+          max(16px, env(safe-area-inset-bottom))
+          max(16px, env(safe-area-inset-left));
+        background: radial-gradient(
+          circle at center,
+          rgba(255, 250, 240, 0.32) 0%,
+          rgba(44, 52, 34, 0.45) 100%
+        );
+        pointer-events: auto;
+      }
+
+      .title-card {
+        width: min(560px, 94vw);
+        max-height: 94dvh;
+        overflow-y: auto;
+        background: rgba(255, 250, 240, 0.97);
+        border: 4px solid #c99b66;
+        border-radius: 26px;
+        padding: 14px 18px 14px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        position: relative;
+      }
+
+      .title-hero-wrap {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        max-height: 196px;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 3px solid #d9b686;
+        margin-bottom: 10px;
+        box-shadow: 0 4px 14px rgba(75, 54, 33, 0.16);
+        background: #efe5d3;
+      }
+
+      .title-hero-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .title-top-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+
+      .rank-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: #fef3c7;
+        border: 2px solid #eab308;
+        color: #78350f;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+
+      /* TT-sensei header / guide */
+      .tt-meta-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 4px;
+      }
+      .tt-grade-pill {
+        background: #e8f3e2;
+        border: 2px solid #7fb069;
+        color: #2f5d2a;
+        border-radius: 999px;
+        padding: 2px 12px;
+        font-size: 12.5px;
+        font-weight: 700;
+      }
+      .tt-brand {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        color: #8b5e34;
+      }
+      .tt-guide {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-align: left;
+        background: #ffffff;
+        border: 2px solid #e3d3b8;
+        border-radius: 14px;
+        padding: 6px 12px 6px 6px;
+        margin: 0 0 9px;
+        font-size: 13px;
+        line-height: 1.45;
+        color: var(--ink-soft);
+      }
+      .tt-guide img {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex: none;
+        background: #f5ecda;
+      }
+      .tt-guide strong { color: #3d2817; }
+      .tt-note {
+        margin: 8px 0 0;
+        font-size: 11.5px;
+        color: var(--ink-soft);
+      }
+
+      .title-en {
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        color: #8b5e34;
+        font-weight: 700;
+        margin-bottom: 1px;
+      }
+
+      .title-ja {
+        margin: 0 0 4px;
+        font-size: clamp(24px, 4.4vw, 33px);
+        line-height: 1.15;
+        color: #3d2817;
+        font-weight: 800;
+      }
+
+      .title-sub {
+        margin: 0 0 9px;
+        font-size: 13.5px;
+        line-height: 1.45;
+        color: var(--ink-soft);
+      }
+
+      .title-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+
+      /* Title Season, Time & Weather Selector (optional preview/pick, defaults to おまかせ) */
+      .title-env-picker {
+        background: #f5ecda;
+        border: 2px solid #dec7a4;
+        border-radius: 14px;
+        padding: 7px 10px;
+        margin-bottom: 9px;
+        text-align: left;
+      }
+
+      .env-picker-row {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .env-picker-row + .env-picker-row {
+        margin-top: 5px;
+      }
+
+      .env-picker-lbl {
+        font-size: 12px;
+        font-weight: 800;
+        color: #6b4c32;
+        min-width: 44px;
+      }
+
+      .env-chip {
+        background: rgba(255, 250, 240, 0.92);
+        color: #4b3621;
+        border: 1.5px solid #cbb18b;
+        border-radius: 999px;
+        padding: 3px 9px;
+        min-height: 30px;
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .env-chip.active {
+        background: #e67e22;
+        border-color: #c96612;
+        color: #ffffff;
+        box-shadow: 0 2px 6px rgba(201, 102, 18, 0.28);
+      }
+
+      /* Buttons */
+      button {
+        font-family: inherit;
+        cursor: pointer;
+        border: none;
+        transition:
+          transform 0.08s ease,
+          filter 0.12s ease,
+          background-color 0.12s ease;
+      }
+
+      button:active {
+        transform: scale(0.97);
+      }
+
+      .btn-primary {
+        background: linear-gradient(180deg, #f39c12 0%, #e67e22 100%);
+        color: #ffffff;
+        font-size: 19px;
+        font-weight: 800;
+        min-height: 54px;
+        padding: 12px 24px;
+        border-radius: 16px;
+        box-shadow: 0 4px 0 #b85d0b;
+      }
+
+      .btn-primary:hover {
+        filter: brightness(1.04);
+      }
+
+      .btn-secondary {
+        background: #efe5d3;
+        color: #4b3621;
+        border: 2px solid #c9b08c;
+        font-size: 16px;
+        font-weight: 700;
+        min-height: 46px;
+        padding: 10px 18px;
+        border-radius: 14px;
+      }
+
+      .btn-ghost {
+        background: transparent;
+        color: var(--ink-soft);
+        font-size: 15px;
+        font-weight: 700;
+        min-height: 44px;
+        padding: 8px 14px;
+        border-radius: 12px;
+      }
+
+      .btn-full {
+        width: 100%;
+      }
+
+      .btn-util {
+        background: rgba(255, 250, 240, 0.94);
+        color: #4b3621;
+        border: 2px solid #c8ad85;
+        border-radius: 12px;
+        min-height: 44px;
+        min-width: 44px;
+        padding: 6px 12px;
+        font-size: 14px;
+        font-weight: 700;
+        box-shadow: 0 3px 10px rgba(44, 36, 27, 0.14);
+        pointer-events: auto;
+      }
+
+      .btn-close-sm {
+        margin-left: auto;
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: rgba(255, 250, 240, 0.92);
+        color: #5c4e3e;
+        font-size: 17px;
+        font-weight: 800;
+        flex-shrink: 0;
+        box-shadow: 0 2px 6px rgba(44, 36, 27, 0.2);
+      }
+
+      /* Minimal Persistent Gameplay HUD */
+      #hud-bar {
+        position: fixed;
+        top: max(12px, env(safe-area-inset-top));
+        left: max(56px, env(safe-area-inset-left));
+        right: max(12px, env(safe-area-inset-right));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        pointer-events: none;
+      }
+
+      .hud-left {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        pointer-events: none;
+      }
+
+      .env-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        border-radius: 999px;
+        padding: 7px 14px;
+        font-size: 14px;
+        font-weight: 800;
+        border: 2.5px solid #eab308;
+        background: rgba(255, 250, 240, 0.95);
+        color: #4b3621;
+        box-shadow: 0 4px 12px rgba(44, 36, 27, 0.16);
+        pointer-events: auto;
+        white-space: nowrap;
+      }
+
+      .env-pill.env-morning {
+        background: rgba(255, 248, 235, 0.96);
+        border-color: #f59e0b;
+        color: #78350f;
+      }
+
+      .env-pill.env-day {
+        background: rgba(255, 251, 240, 0.96);
+        border-color: #eab308;
+        color: #5c4014;
+      }
+
+      .env-pill.env-evening {
+        background: rgba(255, 237, 213, 0.96);
+        border-color: #ea580c;
+        color: #7c2d12;
+      }
+
+      .env-pill.env-night {
+        background: rgba(26, 39, 78, 0.94);
+        border-color: #fbbf24;
+        color: #fef3c7;
+      }
+
+      .mission-pill {
+        background: rgba(255, 250, 240, 0.94);
+        border: 2.5px solid #d98a2b;
+        color: #4b3621;
+        border-radius: 999px;
+        padding: 8px 16px;
+        font-size: 15px;
+        font-weight: 800;
+        box-shadow: 0 4px 12px rgba(44, 36, 27, 0.16);
+        pointer-events: auto;
+      }
+
+      .hud-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        pointer-events: auto;
+      }
+
+      /* Bottom-right Zoom Controls */
+      #zoom-bar {
+        position: fixed;
+        right: max(14px, env(safe-area-inset-right));
+        bottom: max(14px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        pointer-events: auto;
+      }
+
+      .btn-zoom {
+        background: rgba(255, 250, 240, 0.95);
+        color: #4b3621;
+        border: 2px solid #c8ad85;
+        border-radius: 14px;
+        min-height: 46px;
+        min-width: 46px;
+        padding: 8px 14px;
+        font-size: 16px;
+        font-weight: 800;
+        box-shadow: 0 4px 12px rgba(44, 36, 27, 0.16);
+      }
+
+      /* Dispatch Banner */
+      #dispatch-banner {
+        position: fixed;
+        left: 50%;
+        bottom: max(72px, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        background: rgba(30, 41, 59, 0.92);
+        color: #ffffff;
+        border: 2.5px solid #fbbf24;
+        border-radius: 999px;
+        padding: 10px 22px;
+        font-size: 16px;
+        font-weight: 800;
+        box-shadow: var(--shadow);
+        white-space: nowrap;
+        max-width: 92vw;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      /* Investigation Panel (Right side on landscape, Bottom sheet on portrait) */
+      #panel-slot {
+        position: fixed;
+        top: max(64px, env(safe-area-inset-top));
+        right: max(14px, env(safe-area-inset-right));
+        bottom: max(68px, env(safe-area-inset-bottom));
+        width: min(475px, 47vw);
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        pointer-events: none;
+      }
+
+      .inv-card {
+        width: 100%;
+        max-height: 100%;
+        overflow-y: auto;
+        background: rgba(255, 250, 240, 0.98);
+        border: 3.5px solid #c99b66;
+        border-radius: 22px;
+        padding: 14px 16px 16px;
+        box-shadow: var(--shadow);
+        pointer-events: auto;
+      }
+
+      .scene-visual-wrap {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        max-height: 225px;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 3px solid #d9b686;
+        margin-bottom: 10px;
+        background: #efe5d3;
+        box-shadow: 0 4px 12px rgba(75, 54, 33, 0.14);
+      }
+
+      .scene-visual-wrap.compact {
+        max-height: 138px;
+      }
+
+      .scene-visual-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .scene-overlay-top {
+        position: absolute;
+        top: 8px;
+        left: 8px;
+        right: 8px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .scene-caption-bar {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 18px 12px 7px;
+        background: linear-gradient(
+          to top,
+          rgba(34, 24, 15, 0.82) 0%,
+          rgba(34, 24, 15, 0.42) 60%,
+          rgba(34, 24, 15, 0) 100%
+        );
+        color: #fffdf7;
+        font-size: 16px;
+        font-weight: 800;
+        line-height: 1.3;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+      }
+
+      .resolved-hero-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: #fef9ef;
+        border: 2px solid #e7d1ae;
+        border-radius: 16px;
+        padding: 10px 14px;
+        margin-bottom: 10px;
+      }
+
+      .resolved-unit-img {
+        width: 82px;
+        height: 82px;
+        object-fit: contain;
+        flex-shrink: 0;
+        filter: drop-shadow(0 3px 6px rgba(44, 36, 27, 0.18));
+      }
+
+      .inv-header {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 8px;
+      }
+
+      .pill-cat,
+      .pill-diff,
+      .pill-loc,
+      .pill-num,
+      .pill-good {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 800;
+        box-shadow: 0 2px 6px rgba(44, 36, 27, 0.18);
+      }
+
+      .pill-cat {
+        background: #fde68a;
+        color: #78350f;
+      }
+
+      .pill-diff {
+        background: #f3f4f6;
+        color: #374151;
+      }
+
+      .pill-loc {
+        background: #e0f2fe;
+        color: #075985;
+      }
+
+      .pill-num.p110 {
+        background: #dbeafe;
+        color: #1e40af;
+      }
+
+      .pill-num.p119 {
+        background: #fee2e2;
+        color: #991b1b;
+      }
+
+      .pill-good {
+        background: #dcfce7;
+        color: #166534;
+      }
+
+      .inv-title {
+        margin: 0 0 6px;
+        font-size: 18px;
+        line-height: 1.32;
+        color: #3d2817;
+      }
+
+      .inv-desc {
+        margin: 0 0 10px;
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--ink);
+        background: #f5ecda;
+        padding: 8px 11px;
+        border-radius: 12px;
+      }
+
+      .inv-sub {
+        margin: 0 0 10px;
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+
+      .inv-question {
+        font-size: 15px;
+        font-weight: 800;
+        color: #6b4c32;
+        margin-bottom: 8px;
+      }
+
+      .feedback-box {
+        padding: 9px 11px;
+        border-radius: 12px;
+        font-size: 13.5px;
+        font-weight: 700;
+        line-height: 1.45;
+        margin-bottom: 10px;
+      }
+
+      .fb-warn {
+        background: var(--warn-bg);
+        border: 2px solid var(--warn-border);
+        color: #92400e;
+      }
+
+      .call-btn-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+      }
+
+      .btn-call {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        padding: 10px 8px;
+        min-height: 98px;
+        border-radius: 16px;
+        color: #ffffff;
+        text-align: center;
+      }
+
+      .call-art-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        height: 44px;
+      }
+
+      .call-art-img {
+        height: 44px;
+        width: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.28));
+      }
+
+      .btn-110 {
+        background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%);
+        box-shadow: 0 4px 0 #1e3a8a;
+      }
+
+      .btn-119 {
+        background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+        box-shadow: 0 4px 0 #991b1b;
+      }
+
+      .btn-none {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        gap: 10px;
+        min-height: 58px;
+        padding: 8px 14px;
+        background: linear-gradient(180deg, #16a34a 0%, #15803d 100%);
+        box-shadow: 0 4px 0 #14532d;
+        text-align: left;
+      }
+
+      .btn-none .call-art-img {
+        height: 40px;
+      }
+
+      .btn-none-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .btn-none .call-num {
+        font-size: 17px;
+      }
+
+      .call-num {
+        font-size: 22px;
+        font-weight: 900;
+        line-height: 1.1;
+      }
+
+      .call-sub {
+        font-size: 11.5px;
+        line-height: 1.25;
+        opacity: 0.95;
+      }
+
+      /* Multi-select report buttons */
+      .report-list,
+      .action-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+
+      .report-opt {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 48px;
+        padding: 10px 12px;
+        border-radius: 13px;
+        background: #ffffff;
+        border: 2.5px solid #d6c5ab;
+        color: var(--ink);
+        font-size: 15px;
+        font-weight: 700;
+        text-align: left;
+      }
+
+      .report-opt.selected {
+        background: #eff6ff;
+        border-color: #2563eb;
+        color: #1e3a8a;
+      }
+
+      .check-box {
+        width: 24px;
+        height: 24px;
+        border-radius: 7px;
+        border: 2px solid #9ca3af;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        font-weight: 900;
+        flex-shrink: 0;
+        background: #ffffff;
+      }
+
+      .report-opt.selected .check-box {
+        background: #2563eb;
+        border-color: #2563eb;
+        color: #ffffff;
+      }
+
+      .action-opt {
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: #ffffff;
+        border: 2.5px solid #d6c5ab;
+        color: var(--ink);
+        font-size: 15px;
+        font-weight: 700;
+        text-align: left;
+        line-height: 1.4;
+      }
+
+      .action-opt:hover {
+        background: #fef9ef;
+        border-color: #e67e22;
+      }
+
+      .explain-box {
+        background: var(--safe-bg);
+        border: 2px solid #86efac;
+        border-radius: 14px;
+        padding: 12px 14px;
+        margin-bottom: 14px;
+      }
+
+      .explain-label {
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--safe);
+        margin-bottom: 4px;
+      }
+
+      .explain-text {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.55;
+        color: #14532d;
+      }
+
+      /* Modals (Mission Complete & Play Records) */
+      #modal-slot {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        pointer-events: auto;
+      }
+
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(34, 40, 28, 0.56);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+      }
+
+      .modal-card {
+        width: min(540px, 95vw);
+        max-height: 90dvh;
+        overflow-y: auto;
+        background: var(--cream);
+        border: 4px solid #c99b66;
+        border-radius: 24px;
+        padding: 22px 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .mc-badge {
+        display: inline-block;
+        background: #fef3c7;
+        color: #b45309;
+        border: 2px solid #f59e0b;
+        border-radius: 999px;
+        padding: 4px 14px;
+        font-size: 14px;
+        font-weight: 800;
+        margin-bottom: 8px;
+      }
+
+      .mission-complete-card {
+        text-align: center;
+      }
+
+      .mc-title {
+        margin: 0 0 14px;
+        font-size: 24px;
+        color: #3d2817;
+      }
+
+      .mc-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 16px;
+      }
+
+      .stat-tile {
+        background: #f5ecda;
+        border-radius: 14px;
+        padding: 12px 8px;
+        text-align: center;
+      }
+
+      .stat-val {
+        font-size: 22px;
+        font-weight: 900;
+        color: #c25e00;
+      }
+
+      .stat-lbl {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--ink-soft);
+        margin-top: 2px;
+      }
+
+      .rank-panel {
+        background: #fffbeb;
+        border: 2px solid #fcd34d;
+        border-radius: 14px;
+        padding: 12px 14px;
+        margin-bottom: 16px;
+        text-align: left;
+      }
+
+      .rank-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 8px;
+      }
+
+      .rank-label {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink-soft);
+      }
+
+      .rank-name {
+        font-size: 17px;
+        font-weight: 900;
+        color: #92400e;
+      }
+
+      .rank-bar-bg {
+        height: 10px;
+        background: #fde68a;
+        border-radius: 999px;
+        overflow: hidden;
+        margin-bottom: 6px;
+      }
+
+      .rank-bar-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #f59e0b, #ea580c);
+        border-radius: 999px;
+      }
+
+      .rank-hint {
+        font-size: 12px;
+        color: #78350f;
+      }
+
+      .mc-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .rec-head {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      .rec-title {
+        margin: 0;
+        font-size: 22px;
+      }
+
+      .rec-section {
+        margin-bottom: 14px;
+      }
+
+      .rec-sec-title {
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--ink-soft);
+        margin-bottom: 6px;
+      }
+
+      .unlearned-pill {
+        background: #eff6ff;
+        border: 2px solid #93c5fd;
+        color: #1e40af;
+        border-radius: 12px;
+        padding: 8px 12px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .cat-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+
+      .cat-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #f5ecda;
+        border-radius: 10px;
+        padding: 8px 12px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .cat-val {
+        color: #b45309;
+      }
+
+      .scene-visual-wrap.env-evening::after,
+      .scene-visual-wrap.env-night::after,
+      .scene-visual-wrap.env-rainy::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+      }
+
+      .scene-visual-wrap.env-evening::after {
+        background: linear-gradient(135deg, rgba(251, 146, 60, 0.2), rgba(147, 51, 90, 0.14));
+      }
+
+      .scene-visual-wrap.env-night::after {
+        background: rgba(15, 28, 68, 0.34);
+      }
+
+      .scene-visual-wrap.env-rainy::after {
+        background: rgba(84, 118, 152, 0.16);
+      }
+
+      /* Portrait phone & narrow viewport adjustments */
+      @media (max-width: 779px) {
+        #hud-bar {
+          left: max(50px, env(safe-area-inset-left));
+          flex-wrap: wrap;
+        }
+
+        .env-pill {
+          font-size: 12.5px;
+          padding: 5px 10px;
+        }
+
+        .mission-pill {
+          font-size: 13px;
+          padding: 6px 12px;
+        }
+
+        .env-chip {
+          padding: 3px 8px;
+          font-size: 12px;
+          min-height: 30px;
+        }
+
+        #panel-slot {
+          top: auto;
+          left: 10px;
+          right: 10px;
+          bottom: max(10px, env(safe-area-inset-bottom));
+          width: auto;
+          max-height: 58dvh;
+        }
+
+        .inv-card {
+          padding: 12px 14px;
+        }
+
+        .scene-visual-wrap {
+          max-height: 148px;
+        }
+
+        .scene-visual-wrap.compact {
+          max-height: 108px;
+        }
+
+        .title-hero-wrap {
+          max-height: 150px;
+        }
+
+        .inv-title {
+          font-size: 16px;
+        }
+
+        .btn-zoom {
+          padding: 6px 10px;
+          font-size: 14px;
+        }
+      }
+
+      /* Short landscape phone viewport (e.g. 844x390): side-by-side title layout */
+      @media (max-height: 540px) and (min-width: 560px) {
+        .title-card {
+          width: min(760px, 95vw);
+          padding: 10px 14px;
+        }
+
+        .title-top-row {
+          margin-bottom: 6px;
+        }
+
+        .title-body-grid {
+          display: grid;
+          grid-template-columns: 0.95fr 1.15fr;
+          gap: 12px;
+          align-items: center;
+          text-align: left;
+        }
+
+        .title-hero-wrap {
+          margin-bottom: 0;
+          max-height: 205px;
+        }
+
+        .title-ja {
+          font-size: 22px;
+          margin-bottom: 3px;
+        }
+
+        .title-sub {
+          font-size: 12px;
+          margin-bottom: 6px;
+        }
+
+        .title-env-picker {
+          padding: 5px 8px;
+          margin-bottom: 7px;
+        }
+
+        .env-chip {
+          padding: 2px 7px;
+          min-height: 26px;
+          font-size: 11.5px;
+        }
+
+        .btn-primary {
+          min-height: 44px;
+          font-size: 15.5px;
+          padding: 7px 14px;
+        }
+
+        .btn-secondary {
+          min-height: 38px;
+          font-size: 13.5px;
+          padding: 6px 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="town-canvas" aria-label="ミニチュアの街マップ"></canvas>
+
+    <div id="ui-root">
+      <!-- Title Overlay -->
+      <div id="title-overlay">
+        <div class="title-card">
+          <div class="title-top-row">
+            <span class="rank-pill" id="title-rank-badge">● 見習い監視員</span>
+            <button type="button" class="btn-util" data-action="toggle-mute" aria-label="音のオンオフ">
+              🔊 音あり
+            </button>
+          </div>
+          <div class="title-body-grid">
+            <div class="title-hero-wrap">
+              <img class="title-hero-img" src="assets/scenes/title_hero.webp" alt="温かみのあるミニチュアの街のイラスト">
+            </div>
+            <div class="title-body-right">
+              <div class="tt-meta-row">
+                <span class="tt-grade-pill">小学3・4年生 社会</span>
+                <span class="tt-brand">TT-sensei</span>
+              </div>
+              <div class="title-en">MACHI SAFETY WATCHER</div>
+              <h1 class="title-ja">まちの安全監視員</h1>
+              <p class="title-sub">
+                ミニチュアの街を拡大して見わたし、春夏秋冬の風景や朝・昼・夕方・夜の異変を見極めよう！
+              </p>
+              <p class="tt-guide">
+                <img src="https://tt-sensei.github.io/navi-character-/assets/web/characters/tsuki/expressions/01-normal-smile.webp" alt="つき" onerror="this.style.display='none'">
+                <span><strong>つき</strong>「まずは街をぐるっと見わたしてみよう。あれ？と思ったら、近づいてよく見てね。」</span>
+              </p>
+              <div class="title-env-picker" aria-label="季節・時間帯・天気のえらび方">
+                <div class="env-picker-row">
+                  <span class="env-picker-lbl">季節</span>
+                  <button type="button" class="env-chip active" data-season-pref="auto">おまかせ</button>
+                  <button type="button" class="env-chip" data-season-pref="spring">🌸 春</button>
+                  <button type="button" class="env-chip" data-season-pref="summer">🏮 夏祭り</button>
+                  <button type="button" class="env-chip" data-season-pref="autumn">🍁 秋</button>
+                  <button type="button" class="env-chip" data-season-pref="winter">❄️ 冬・雪</button>
+                </div>
+                <div class="env-picker-row">
+                  <span class="env-picker-lbl">時間帯</span>
+                  <button type="button" class="env-chip active" data-time-pref="auto">おまかせ</button>
+                  <button type="button" class="env-chip" data-time-pref="morning">🌅 朝</button>
+                  <button type="button" class="env-chip" data-time-pref="day">☀️ 昼</button>
+                  <button type="button" class="env-chip" data-time-pref="evening">🌇 夕方</button>
+                  <button type="button" class="env-chip" data-time-pref="night">🌙 夜</button>
+                </div>
+                <div class="env-picker-row">
+                  <span class="env-picker-lbl">天気</span>
+                  <button type="button" class="env-chip active" data-weather-pref="auto">おまかせ</button>
+                  <button type="button" class="env-chip" data-weather-pref="sunny">🌤️ 晴れ</button>
+                  <button type="button" class="env-chip" data-weather-pref="rainy">☔ 雨・雪</button>
+                </div>
+              </div>
+              <div class="title-actions">
+                <button type="button" class="btn-primary" id="btn-start-mission">
+                  監視任務をはじめる
+                </button>
+                <button type="button" class="btn-secondary" data-action="open-records">
+                  📋 プレイ記録を見る
+                </button>
+              </div>
+              <p class="tt-note">記録はこの端末の中だけに保存されます。外部へ送信しません。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal Gameplay Top HUD -->
+      <div id="hud-bar" class="hidden">
+        <div class="hud-left">
+          <div class="env-pill env-day" id="env-pill" aria-label="今の季節と時間帯・天気">
+            🌸 春・☀️ 昼・🌤️ 晴れ
+          </div>
+          <div class="mission-pill" id="mission-pill-text">
+            街を見回ろう！ のこりの異変：2 / 2
+          </div>
+        </div>
+        <div class="hud-right">
+          <button type="button" class="btn-util" data-action="open-records" aria-label="プレイ記録">
+            📋 記録
+          </button>
+          <button type="button" class="btn-util" data-action="toggle-mute" aria-label="音のオンオフ">
+            🔊 音あり
+          </button>
+          <button type="button" class="btn-util" id="btn-exit-mission" aria-label="タイトルへ戻る">
+            終了
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Zoom & Hint Controls -->
+      <div id="zoom-bar" class="hidden">
+        <button type="button" class="btn-zoom" id="btn-hint" aria-label="ヒント">
+          💡 ヒント
+        </button>
+        <button type="button" class="btn-zoom" id="btn-zoom-out" aria-label="縮小">
+          －
+        </button>
+        <button type="button" class="btn-zoom" id="btn-zoom-in" aria-label="拡大">
+          ＋
+        </button>
+        <button type="button" class="btn-zoom" id="btn-reset-view" aria-label="全体に戻る">
+          全体に戻る
+        </button>
+      </div>
+
+      <!-- Dispatch Live Banner -->
+      <div id="dispatch-banner" class="hidden"></div>
+
+      <!-- Investigation Side/Bottom Panel -->
+      <div id="panel-slot" class="hidden"></div>
+
+      <!-- Modal Slot (Records / Mission Complete) -->
+      <div id="modal-slot" class="hidden"></div>
+    </div>
+
+    <script src="dist/bundle.js"></script>
+  </body>
+</html>
